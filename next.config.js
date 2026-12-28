@@ -23,6 +23,18 @@ const nextConfig = {
           { key: 'X-DNS-Prefetch-Control', value: 'off' },
         ],
       },
+      {
+        source: '/styles.css',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=3600, must-revalidate' },
+        ],
+      },
+      {
+        source: '/js/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=3600, must-revalidate' },
+        ],
+      },
     ];
   },
   async rewrites() {
