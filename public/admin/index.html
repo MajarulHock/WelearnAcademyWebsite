@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>WeLearn Academy — Admin Panel</title>
+  <link rel="icon" href="/images/We_learn_symbol.png" />
+  <style>
+    :root {
+      --navy: #0b1220;
+      --navy-2: #111c33;
+      --navy-3: #1b2a4a;
+      --accent: #f95738;
+      --accent-hover: #e04427;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --warn: #d97706;
+      --warn-bg: #fef3c7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --info: #2563eb;
+      --info-bg: #dbeafe;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, .08), 0 4px 16px rgba(15, 23, 42, .04);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+
+    /* Utilities */
+    .hidden { display: none !important; }
+    .flex { display: flex; }
+    .items-center { align-items: center; }
+    .justify-between { justify-content: space-between; }
+    .gap-2 { gap: 8px; }
+    .gap-3 { gap: 12px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12px; }
+    .truncate { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid transparent; border-radius: 9px; padding: 9px 15px;
+      font-size: 13px; font-weight: 600; cursor: pointer; transition: .15s ease;
+      background: var(--surface); color: var(--text); border-color: var(--border);
+    }
+    .btn:hover { background: #f8fafc; }
+    .btn:disabled { opacity: .6; cursor: not-allowed; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+    .btn-dark { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-dark:hover { background: var(--navy-3); }
+    .btn-danger { background: var(--danger-bg); color: var(--danger); border-color: #fecaca; }
+    .btn-danger:hover { background: #fecaca; }
+    .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 7px; }
+
+    /* Badges */
+    .badge {
+      display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; white-space: nowrap;
+      background: #e2e8f0; color: #334155;
+    }
+    .badge-green { background: var(--success-bg); color: #166534; }
+    .badge-amber { background: var(--warn-bg); color: #92400e; }
+    .badge-red { background: var(--danger-bg); color: #991b1b; }
+    .badge-blue { background: var(--info-bg); color: #1e40af; }
+
+    /* Alerts */
+    .alert {
+      padding: 11px 14px; border-radius: 10px; font-size: 13px; margin-bottom: 14px;
+      border: 1px solid transparent;
+    }
+    .alert-error { background: var(--danger-bg); color: #991b1b; border-color: #fecaca; }
+    .alert-success { background: var(--success-bg); color: #166534; border-color: #bbf7d0; }
+    .alert-info { background: var(--info-bg); color: #1e40af; border-color: #bfdbfe; }
+
+    /* Login screen */
+    .login-wrap {
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+      background: radial-gradient(circle at top right, #1e293b 0%, var(--navy) 55%, #060a14 100%);
+    }
+    .login-card {
+      width: 100%; max-width: 410px; background: var(--surface); border-radius: 18px;
+      padding: 34px 30px; box-shadow: 0 25px 60px rgba(0, 0, 0, .4);
+    }
+    .login-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .login-brand img { width: 42px; height: 42px; border-radius: 10px; background: var(--navy); padding: 6px; object-fit: contain; }
+    .login-brand h1 { margin: 0; font-size: 20px; font-weight: 800; color: var(--navy); }
+    .login-brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+
+    /* Forms */
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 5px; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 12px;
+      font-size: 13px; color: var(--text); background: #fff; outline: none; transition: .15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--accent); box-shadow: 0 0 0 3px rgba(249, 87, 56, .15);
+    }
+    .field textarea { min-height: 82px; resize: vertical; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+
+    /* App layout */
+    .app { display: flex; min-height: 100vh; }
+    .sidebar {
+      width: 248px; flex-shrink: 0; background: var(--navy); color: #e2e8f0;
+      display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh;
+    }
+    .sidebar-head {
+      padding: 20px 18px; display: flex; align-items: center; gap: 11px;
+      border-bottom: 1px solid rgba(255, 255, 255, .08);
+    }
+    .sidebar-head img { width: 34px; height: 34px; border-radius: 8px; object-fit: contain; background: rgba(255,255,255,.06); padding: 4px; }
+    .sidebar-head .title { font-size: 15px; font-weight: 800; color: #fff; line-height: 1.2; }
+    .sidebar-head .sub { font-size: 11px; color: #94a3b8; }
+    .nav { padding: 14px 10px; flex: 1; overflow-y: auto; }
+    .nav-btn {
+      width: 100%; display: flex; align-items: center; gap: 10px; border: 0; background: transparent;
+      color: #cbd5e1; padding: 11px 13px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      cursor: pointer; text-align: left; margin-bottom: 4px; transition: .15s;
+    }
+    .nav-btn:hover { background: rgba(255, 255, 255, .06); color: #fff; }
+    .nav-btn.active { background: var(--accent); color: #fff; }
+    .sidebar-foot { padding: 14px; border-top: 1px solid rgba(255, 255, 255, .08); }
+    .user-chip { font-size: 12px; color: #cbd5e1; margin-bottom: 10px; }
+    .user-chip strong { display: block; color: #fff; font-size: 13px; }
+
+    .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .topbar {
+      background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      position: sticky; top: 0; z-index: 20;
+    }
+    .topbar h2 { margin: 0; font-size: 18px; font-weight: 800; color: var(--navy); }
+    .mobile-toggle { display: none; }
+    .content { padding: 24px; max-width: 1280px; width: 100%; margin: 0 auto; }
+
+    /* Cards & stats */
+    .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 22px; }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 18px 20px; box-shadow: var(--shadow);
+    }
+    .stat-label { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .stat-value { font-size: 30px; font-weight: 800; color: var(--navy); margin-top: 6px; }
+    .stat-foot { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); overflow: hidden;
+    }
+    .card-head {
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .card-head h3 { margin: 0; font-size: 15px; font-weight: 800; }
+    .card-body { padding: 20px; }
+
+    .toolbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .toolbar input, .toolbar select {
+      border: 1px solid #cbd5e1; border-radius: 9px; padding: 8px 12px; font-size: 13px; background: #fff; outline: none;
+    }
+    .toolbar input:focus, .toolbar select:focus { border-color: var(--accent); }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    th { background: #f8fafc; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: #475569; white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    tr:hover td { background: #f8fafc; }
+    .thumb { width: 52px; height: 36px; border-radius: 6px; object-fit: cover; background: #e2e8f0; display: block; }
+    .empty { text-align: center; padding: 36px 20px; color: var(--muted); font-size: 13px; }
+
+    /* Progress bar */
+    .progress { width: 90px; height: 7px; border-radius: 99px; background: #e2e8f0; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 6px; }
+    .progress > span { display: block; height: 100%; background: var(--accent); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, .55); z-index: 60;
+      display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal {
+      background: var(--surface); border-radius: 16px; width: 100%; max-width: 680px;
+      max-height: 92vh; display: flex; flex-direction: column; box-shadow: 0 25px 60px rgba(0,0,0,.35);
+    }
+    .modal-head {
+      padding: 16px 22px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; }
+    .modal-body { padding: 20px 22px; overflow-y: auto; }
+    .modal-foot {
+      padding: 14px 22px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: flex-end; gap: 10px;
+    }
+
+    .upload-row { display: flex; gap: 8px; align-items: center; }
+    .upload-row input[type="text"] { flex: 1; }
+    .preview-img { width: 72px; height: 48px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); background: #f1f5f9; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; z-index: 100;
+      background: var(--navy); color: #fff; padding: 12px 18px; border-radius: 10px;
+      font-size: 13px; font-weight: 600; box-shadow: 0 12px 30px rgba(0,0,0,.25);
+      max-width: 360px;
+    }
+    .toast.error { background: var(--danger); }
+    .toast.success { background: var(--success); }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 780px) {
+      .sidebar { position: fixed; left: -260px; z-index: 50; transition: left .2s ease; }
+      .sidebar.open { left: 0; }
+      .mobile-toggle { display: inline-flex; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .content { padding: 16px; }
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Loading Splash -->
+  <div id="loading-view" class="login-wrap">
+    <div style="color:#cbd5e1;font-size:14px;font-weight:600;">Checking session…</div>
+  </div>
+
+  <!-- Login View -->
+  <div id="login-view" class="login-wrap hidden">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="/images/We_learn_symbol.png" alt="WeLearn" onerror="this.style.display='none'" />
+        <div>
+          <h1>WeLearn Admin</h1>
+          <p>Sign in to manage courses, students &amp; content</p>
+        </div>
+      </div>
+
+      <div id="login-error" class="alert alert-error hidden"></div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="login-username">Username or Email</label>
+          <input id="login-username" name="username" type="text" required autocomplete="username" placeholder="admin" />
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" required autocomplete="current-password" placeholder="Enter password" />
+        </div>
+        <button id="login-submit" type="submit" class="btn btn-primary" style="width:100%;padding:11px;">Sign In</button>
+      </form>
+
+      <div class="small muted" style="margin-top:18px;text-align:center;">
+        <a href="/" style="color:var(--accent);font-weight:600;">← Back to Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dashboard App View -->
+  <div id="app-view" class="app hidden">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-head">
+        <img src="/images/We_learn_symbol.png" alt="WeLearn" onerror="this.style.display='none'" />
+        <div>
+          <div class="title">WeLearn Admin</div>
+          <div class="sub">MySQL Live Control</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="dashboard">📊 Dashboard</button>
+        <button class="nav-btn" data-tab="courses">📚 Courses</button>
+        <button class="nav-btn" data-tab="students">🎓 Students &amp; Leads</button>
+        <button class="nav-btn" data-tab="bootcamps">🚀 Bootcamps</button>
+        <button class="nav-btn" data-tab="about">ℹ️ About Info</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="user-chip">
+          <strong id="sidebar-user-name">Administrator</strong>
+          <span id="sidebar-user-email">admin</span>
+        </div>
+        <div class="flex gap-2">
+          <a href="/" target="_blank" rel="noopener" class="btn btn-sm" style="flex:1;background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.15);">View Site</a>
+          <button id="logout-btn" class="btn btn-sm btn-danger" style="flex:1;">Logout</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="flex items-center gap-3">
+          <button id="mobile-toggle" class="btn btn-sm mobile-toggle">☰</button>
+          <h2 id="page-title">Dashboard</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="db-pill" class="badge">Checking DB…</span>
+          <button id="refresh-btn" class="btn btn-sm">↻ Refresh</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- Dashboard -->
+        <section id="tab-dashboard">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">Total Courses</div>
+              <div class="stat-value" id="stat-courses">0</div>
+              <div class="stat-foot">In MySQL courses table</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Total Students</div>
+              <div class="stat-value" id="stat-students">0</div>
+              <div class="stat-foot">Admissions &amp; inquiries</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Active Students</div>
+              <div class="stat-value" id="stat-active">0</div>
+              <div class="stat-foot">Status = Active</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Bootcamps</div>
+              <div class="stat-value" id="stat-bootcamps">0</div>
+              <div class="stat-foot">Weekend intensives</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Quick Actions</h3>
+            </div>
+            <div class="card-body flex gap-3" style="flex-wrap:wrap;">
+              <button class="btn btn-primary" onclick="switchTab('courses'); openCourseModal();">+ Add Course</button>
+              <button class="btn btn-dark" onclick="switchTab('students'); openStudentModal();">+ Add Student</button>
+              <button class="btn" onclick="switchTab('bootcamps'); openBootcampModal();">+ Add Bootcamp</button>
+              <button class="btn" onclick="switchTab('about');">Edit About Section</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Courses -->
+        <section id="tab-courses" class="hidden">
+          <div class="card">
+            <div class="card-head">
+              <h3>Courses</h3>
+              <div class="toolbar">
+                <input id="course-search" type="search" placeholder="Search courses…" />
+                <button class="btn btn-primary" onclick="openCourseModal()">+ Add Course</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Image</th>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Duration</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="courses-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Students -->
+        <section id="tab-students" class="hidden">
+          <div class="card">
+            <div class="card-head">
+              <h3>Students &amp; Website Leads</h3>
+              <div class="toolbar">
+                <input id="student-search" type="search" placeholder="Search name, email, phone…" />
+                <select id="student-status-filter">
+                  <option value="All">All Statuses</option>
+                  <option value="Active">Active</option>
+                  <option value="Completed">Completed</option>
+                  <option value="Pending">Pending</option>
+                  <option value="Demo Request">Demo Request</option>
+                  <option value="Inquiry">Inquiry</option>
+                </select>
+                <button class="btn btn-primary" onclick="openStudentModal()">+ Add Student</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Contact</th>
+                    <th>Course / Interest</th>
+                    <th>Progress</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="students-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bootcamps -->
+        <section id="tab-bootcamps" class="hidden">
+          <div class="card">
+            <div class="card-head">
+              <h3>Bootcamps</h3>
+              <button class="btn btn-primary" onclick="openBootcampModal()">+ Add Bootcamp</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Image</th>
+                    <th>Title</th>
+                    <th>Duration</th>
+                    <th>Seats</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="bootcamps-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="tab-about" class="hidden">
+          <div class="card">
+            <div class="card-head">
+              <h3>About Information</h3>
+            </div>
+            <div class="card-body">
+              <form id="about-form">
+                <div class="field">
+                  <label for="about-title">Headline Title</label>
+                  <input id="about-title" name="title" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="about-subtitle">Subtitle</label>
+                  <input id="about-subtitle" name="subtitle" type="text" />
+                </div>
+                <div class="field">
+                  <label for="about-content">Main Content</label>
+                  <textarea id="about-content" name="content"></textarea>
+                </div>
+                <div class="grid-2">
+                  <div class="field">
+                    <label for="about-mission">Mission</label>
+                    <textarea id="about-mission" name="mission"></textarea>
+                  </div>
+                  <div class="field">
+                    <label for="about-vision">Vision</label>
+                    <textarea id="about-vision" name="vision"></textarea>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="about-banner">Banner Image URL</label>
+                  <div class="upload-row">
+                    <img id="about-banner-preview" class="preview-img" src="/images/award_hero.png" alt="" onerror="this.style.visibility='hidden'" />
+                    <input id="about-banner" name="banner_url" type="text" />
+                    <button type="button" class="btn btn-sm" onclick="triggerUpload('about-banner', 'about-banner-preview')">Upload</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="about-stats">Stats JSON (array of {"label","value"})</label>
+                  <textarea id="about-stats" name="stats_json" style="font-family:monospace;font-size:12px;"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Save About Info</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Shared Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modal-title">Edit</h3>
+        <button type="button" class="btn btn-sm" onclick="closeModal()">✕</button>
+      </div>
+      <form id="modal-form" class="modal-body"></form>
+      <div class="modal-foot">
+        <button type="button" class="btn" onclick="closeModal()">Cancel</button>
+        <button type="submit" form="modal-form" id="modal-save" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden file uploader -->
+  <input id="hidden-file-input" type="file" accept="image/jpeg,image/png,image/gif,image/webp" class="hidden" />
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const state = {
+      tab: 'dashboard',
+      courses: [],
+      students: [],
+      bootcamps: [],
+      about: null,
+      uploadTarget: null,
+      modalSubmit: null,
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function escapeHtml(val) {
+      return String(val ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeImgUrl(url, fallback = '/images/logo.png') {
+      const s = String(url ?? '').trim();
+      if (s.startsWith('/') || s.startsWith('https://') || s.startsWith('http://')) {
+        return escapeHtml(s);
+      }
+      return fallback;
+    }
+
+    let toastTimer = null;
+    function showToast(msg, type = '') {
+      const el = $('toast');
+      el.textContent = msg;
+      el.className = 'toast' + (type ? ' ' + type : '');
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
+    async function apiFetch(url, options = {}) {
+      const mergedHeaders = options.body instanceof FormData
+        ? { ...(options.headers || {}) }
+        : { 'Content-Type': 'application/json', ...(options.headers || {}) };
+      const res = await fetch(url, {
+        credentials: 'same-origin',
+        cache: 'no-store',
+        ...options,
+        headers: mergedHeaders,
+      });
+
+      let json = {};
+      try {
+        json = await res.json();
+      } catch (_) {
+        json = { success: false, error: 'Unexpected server response (' + res.status + ')' };
+      }
+
+      if (res.status === 401 && !url.includes('/api/auth/login') && !url.includes('/api/auth/me')) {
+        showLogin('Session expired. Please sign in again.');
+        throw new Error('Authentication required');
+      }
+
+      if (!res.ok || json.success === false) {
+        throw new Error(json.error || 'Request failed (' + res.status + ')');
+      }
+      return json;
+    }
+
+    function showLogin(errorMsg = '') {
+      $('loading-view').classList.add('hidden');
+      $('app-view').classList.add('hidden');
+      $('login-view').classList.remove('hidden');
+      if (errorMsg) {
+        $('login-error').textContent = errorMsg;
+        $('login-error').classList.remove('hidden');
+      } else {
+        $('login-error').classList.add('hidden');
+      }
+    }
+
+    function showApp(user) {
+      $('loading-view').classList.add('hidden');
+      $('login-view').classList.add('hidden');
+      $('app-view').classList.remove('hidden');
+      $('sidebar-user-name').textContent = user.name || user.username || 'Administrator';
+      $('sidebar-user-email').textContent = user.email || user.username || '';
+      switchTab(state.tab);
+    }
+
+    function statusBadge(status) {
+      const s = String(status || '').toLowerCase();
+      if (s === 'published' || s === 'active' || s === 'completed') return 'badge-green';
+      if (s === 'pending' || s === 'demo request' || s === 'draft') return 'badge-amber';
+      if (s === 'inquiry') return 'badge-blue';
+      return 'badge-red';
+    }
+
+    function switchTab(tab) {
+      state.tab = tab;
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+      ['dashboard', 'courses', 'students', 'bootcamps', 'about'].forEach((name) => {
+        $('tab-' + name).classList.toggle('hidden', name !== tab);
+      });
+      const titles = {
+        dashboard: 'Dashboard',
+        courses: 'Courses',
+        students: 'Students & Leads',
+        bootcamps: 'Bootcamps',
+        about: 'About Info',
+      };
+      $('page-title').textContent = titles[tab] || 'Dashboard';
+      $('sidebar').classList.remove('open');
+      loadTabData(tab);
+    }
+
+    async function loadStats() {
+      try {
+        const res = await apiFetch('/api/stats');
+        const d = res.data || {};
+        $('stat-courses').textContent = d.totalCourses ?? 0;
+        $('stat-students').textContent = d.totalStudents ?? 0;
+        $('stat-active').textContent = d.activeStudents ?? 0;
+        $('stat-bootcamps').textContent = d.totalBootcamps ?? 0;
+        const pill = $('db-pill');
+        pill.textContent = d.dbConnected ? 'DB Connected' : 'DB Disconnected';
+        pill.className = 'badge ' + (d.dbConnected ? 'badge-green' : 'badge-red');
+      } catch (e) {
+        $('db-pill').textContent = 'DB Error';
+        $('db-pill').className = 'badge badge-red';
+        showToast(e.message, 'error');
+      }
+    }
+
+    async function loadCourses() {
+      const q = $('course-search').value.trim();
+      const res = await apiFetch('/api/courses' + (q ? '?search=' + encodeURIComponent(q) : ''));
+      state.courses = res.data || [];
+      const tbody = $('courses-tbody');
+      if (!state.courses.length) {
+        tbody.innerHTML = '<tr><td colspan="7" class="empty">No courses found.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = state.courses.map((c) => `
+        <tr>
+          <td><img class="thumb" src="${safeImgUrl(c.image_url)}" alt="" onerror="this.src='/images/logo.png'" /></td>
+          <td><div style="font-weight:700;">${escapeHtml(c.title)}</div><div class="small muted">${escapeHtml(c.badge || '')}</div></td>
+          <td>${escapeHtml(c.category)}</td>
+          <td>${escapeHtml(c.duration)}</td>
+          <td>₹${escapeHtml(c.price ?? '0')}</td>
+          <td><span class="badge ${statusBadge(c.status)}">${escapeHtml(c.status)}</span></td>
+          <td style="white-space:nowrap;">
+            <button class="btn btn-sm" onclick="openCourseModal(${Number(c.id)})">Edit</button>
+            <button class="btn btn-sm btn-danger" onclick="deleteCourse(${Number(c.id)})">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    async function loadStudents() {
+      const q = $('student-search').value.trim();
+      const st = $('student-status-filter').value;
+      const params = new URLSearchParams();
+      if (q) params.set('search', q);
+      if (st && st !== 'All') params.set('status', st);
+      const res = await apiFetch('/api/students' + (params.toString() ? '?' + params.toString() : ''));
+      state.students = res.data || [];
+      const tbody = $('students-tbody');
+      if (!state.students.length) {
+        tbody.innerHTML = '<tr><td colspan="7" class="empty">No students or leads found.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = state.students.map((s) => `
+        <tr>
+          <td style="font-weight:700;">${escapeHtml(s.name)}</td>
+          <td><div>${escapeHtml(s.email)}</div><div class="small muted">${escapeHtml(s.phone || '—')}</div></td>
+          <td class="truncate" title="${escapeHtml(s.course_enrolled)}">${escapeHtml(s.course_enrolled || '—')}</td>
+          <td><span class="progress"><span style="width:${Math.max(0, Math.min(100, Number(s.progress_percentage || 0)))}%"></span></span><span class="small">${Number(s.progress_percentage || 0)}%</span></td>
+          <td><span class="badge ${statusBadge(s.status)}">${escapeHtml(s.status)}</span></td>
+          <td class="small muted">${escapeHtml(s.registration_date || '—')}</td>
+          <td style="white-space:nowrap;">
+            <button class="btn btn-sm" onclick="openStudentModal(${Number(s.id)})">Edit</button>
+            <button class="btn btn-sm btn-danger" onclick="deleteStudent(${Number(s.id)})">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    async function loadBootcamps() {
+      const res = await apiFetch('/api/bootcamps');
+      state.bootcamps = res.data || [];
+      const tbody = $('bootcamps-tbody');
+      if (!state.bootcamps.length) {
+        tbody.innerHTML = '<tr><td colspan="7" class="empty">No bootcamps found.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = state.bootcamps.map((b) => `
+        <tr>
+          <td><img class="thumb" src="${safeImgUrl(b.image_url)}" alt="" onerror="this.src='/images/logo.png'" /></td>
+          <td style="font-weight:700;">${escapeHtml(b.title)}</td>
+          <td>${escapeHtml(b.duration)}</td>
+          <td>${escapeHtml(b.seats)}</td>
+          <td>₹${escapeHtml(b.price ?? '0')}</td>
+          <td><span class="badge ${statusBadge(b.status)}">${escapeHtml(b.status)}</span></td>
+          <td style="white-space:nowrap;">
+            <button class="btn btn-sm" onclick="openBootcampModal(${Number(b.id)})">Edit</button>
+            <button class="btn btn-sm btn-danger" onclick="deleteBootcamp(${Number(b.id)})">Delete</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    async function loadAbout() {
+      const res = await apiFetch('/api/about');
+      const a = res.data || {};
+      state.about = a;
+      $('about-title').value = a.title || '';
+      $('about-subtitle').value = a.subtitle || '';
+      $('about-content').value = a.content || '';
+      $('about-mission').value = a.mission || '';
+      $('about-vision').value = a.vision || '';
+      $('about-banner').value = a.banner_url || '';
+      $('about-banner-preview').src = safeImgUrl(a.banner_url || '/images/award_hero.png', '/images/award_hero.png');
+      $('about-banner-preview').style.visibility = 'visible';
+      $('about-stats').value = a.stats_json || '[]';
+    }
+
+    async function loadTabData(tab) {
+      try {
+        if (tab === 'dashboard') await loadStats();
+        else if (tab === 'courses') await loadCourses();
+        else if (tab === 'students') await loadStudents();
+        else if (tab === 'bootcamps') await loadBootcamps();
+        else if (tab === 'about') await loadAbout();
+      } catch (e) {
+        if (e.message !== 'Authentication required') showToast(e.message, 'error');
+      }
+    }
+
+    // Modal helpers
+    function openModal(title, html, onSubmit) {
+      $('modal-title').textContent = title;
+      $('modal-form').innerHTML = html;
+      state.modalSubmit = onSubmit;
+      $('modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      $('modal-backdrop').classList.add('hidden');
+      $('modal-form').innerHTML = '';
+      state.modalSubmit = null;
+    }
+
+    // Course CRUD
+    window.openCourseModal = function (id = null) {
+      const c = id ? state.courses.find((x) => Number(x.id) === Number(id)) || {} : {};
+      openModal(id ? 'Edit Course' : 'Add Course', `
+        <div class="field"><label>Title *</label><input name="title" required value="${escapeHtml(c.title || '')}" /></div>
+        <div class="grid-2">
+          <div class="field"><label>Category *</label><input name="category" required value="${escapeHtml(c.category || '')}" placeholder="e.g. Artificial Intelligence" /></div>
+          <div class="field"><label>Status</label>
+            <select name="status">
+              ${['Published', 'Draft', 'Archived'].map((o) => `<option ${c.status === o ? 'selected' : ''}>${o}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="field"><label>Duration</label><input name="duration" value="${escapeHtml(c.duration || '12 Months')}" /></div>
+          <div class="field"><label>Mode</label><input name="mode" value="${escapeHtml(c.mode || 'Hybrid')}" /></div>
+          <div class="field"><label>Price</label><input name="price" type="number" step="0.01" value="${escapeHtml(c.price ?? '499')}" /></div>
+        </div>
+        <div class="grid-3">
+          <div class="field"><label>Badge</label><input name="badge" value="${escapeHtml(c.badge || 'JOB READY')}" /></div>
+          <div class="field"><label>Badge Color</label>
+            <select name="badge_color">
+              ${['orange', 'blue', 'purple', 'green', 'amber', 'red'].map((o) => `<option ${c.badge_color === o ? 'selected' : ''}>${o}</option>`).join('')}
+            </select>
+          </div>
+          <div class="field"><label>Salary Range</label><input name="salary_range" value="${escapeHtml(c.salary_range || '₹4 - 10 LPA')}" /></div>
+        </div>
+        <div class="grid-2">
+          <div class="field"><label>Rating</label><input name="rating" type="number" step="0.1" min="0" max="5" value="${escapeHtml(c.rating ?? '4.8')}" /></div>
+          <div class="field"><label>Enrolled Count</label><input name="enrolled_count" type="number" value="${escapeHtml(c.enrolled_count ?? '0')}" /></div>
+        </div>
+        <div class="field">
+          <label>Image URL</label>
+          <div class="upload-row">
+            <img id="course-img-preview" class="preview-img" src="${safeImgUrl(c.image_url || '/images/course-slide/computer.png')}" alt="" />
+            <input id="course-img-input" name="image_url" type="text" value="${escapeHtml(c.image_url || '/images/course-slide/computer.png')}" />
+            <button type="button" class="btn btn-sm" onclick="triggerUpload('course-img-input', 'course-img-preview')">Upload</button>
+          </div>
+        </div>
+        <div class="field"><label>Description</label><textarea name="description">${escapeHtml(c.description || '')}</textarea></div>
+        <div class="field"><label>Topics (comma-separated)</label><textarea name="topics">${escapeHtml(c.topics || '')}</textarea></div>
+      `, async (data) => {
+        if (id) data.id = id;
+        await apiFetch('/api/courses', { method: id ? 'PUT' : 'POST', body: JSON.stringify(data) });
+        showToast(id ? 'Course updated' : 'Course created', 'success');
+        closeModal();
+        await loadCourses();
+        await loadStats();
+      });
+    };
+
+    window.deleteCourse = async function (id) {
+      if (!confirm('Delete this course permanently?')) return;
+      try {
+        await apiFetch('/api/courses?id=' + encodeURIComponent(id), { method: 'DELETE' });
+        showToast('Course deleted', 'success');
+        await loadCourses();
+        await loadStats();
+      } catch (e) { showToast(e.message, 'error'); }
+    };
+
+    // Student CRUD
+    window.openStudentModal = function (id = null) {
+      const s = id ? state.students.find((x) => Number(x.id) === Number(id)) || {} : {};
+      const today = new Date().toISOString().split('T')[0];
+      openModal(id ? 'Edit Student' : 'Add Student', `
+        <div class="grid-2">
+          <div class="field"><label>Full Name *</label><input name="name" required value="${escapeHtml(s.name || '')}" /></div>
+          <div class="field"><label>Email *</label><input name="email" type="email" required value="${escapeHtml(s.email || '')}" /></div>
+        </div>
+        <div class="grid-2">
+          <div class="field"><label>Phone</label><input name="phone" value="${escapeHtml(s.phone || '')}" /></div>
+          <div class="field"><label>Registration Date</label><input name="registration_date" type="date" value="${escapeHtml(s.registration_date || today)}" /></div>
+        </div>
+        <div class="field"><label>Course Enrolled</label><input name="course_enrolled" value="${escapeHtml(s.course_enrolled || '')}" /></div>
+        <div class="grid-2">
+          <div class="field"><label>Progress (%)</label><input name="progress_percentage" type="number" min="0" max="100" value="${escapeHtml(s.progress_percentage ?? 0)}" /></div>
+          <div class="field"><label>Status</label>
+            <select name="status">
+              ${['Active', 'Completed', 'Pending', 'Demo Request', 'Inquiry'].map((o) => `<option ${s.status === o ? 'selected' : ''}>${o}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+      `, async (data) => {
+        if (id) data.id = id;
+        await apiFetch('/api/students', { method: id ? 'PUT' : 'POST', body: JSON.stringify(data) });
+        showToast(id ? 'Student updated' : 'Student added', 'success');
+        closeModal();
+        await loadStudents();
+        await loadStats();
+      });
+    };
+
+    window.deleteStudent = async function (id) {
+      if (!confirm('Delete this student record permanently?')) return;
+      try {
+        await apiFetch('/api/students?id=' + encodeURIComponent(id), { method: 'DELETE' });
+        showToast('Student deleted', 'success');
+        await loadStudents();
+        await loadStats();
+      } catch (e) { showToast(e.message, 'error'); }
+    };
+
+    // Bootcamp CRUD
+    window.openBootcampModal = function (id = null) {
+      const b = id ? state.bootcamps.find((x) => Number(x.id) === Number(id)) || {} : {};
+      openModal(id ? 'Edit Bootcamp' : 'Add Bootcamp', `
+        <div class="field"><label>Title *</label><input name="title" required value="${escapeHtml(b.title || '')}" /></div>
+        <div class="grid-3">
+          <div class="field"><label>Duration</label><input name="duration" value="${escapeHtml(b.duration || '4 Weeks')}" /></div>
+          <div class="field"><label>Seats</label><input name="seats" type="number" value="${escapeHtml(b.seats ?? 25)}" /></div>
+          <div class="field"><label>Price</label><input name="price" type="number" step="0.01" value="${escapeHtml(b.price ?? 299)}" /></div>
+        </div>
+        <div class="field"><label>Status</label>
+          <select name="status">
+            ${['Active', 'Upcoming', 'Closed'].map((o) => `<option ${b.status === o ? 'selected' : ''}>${o}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label>Image URL</label>
+          <div class="upload-row">
+            <img id="bc-img-preview" class="preview-img" src="${safeImgUrl(b.image_url || '/images/Artificial-Intelligence-bootcamp.png')}" alt="" />
+            <input id="bc-img-input" name="image_url" type="text" value="${escapeHtml(b.image_url || '/images/Artificial-Intelligence-bootcamp.png')}" />
+            <button type="button" class="btn btn-sm" onclick="triggerUpload('bc-img-input', 'bc-img-preview')">Upload</button>
+          </div>
+        </div>
+        <div class="field"><label>Description</label><textarea name="description">${escapeHtml(b.description || '')}</textarea></div>
+      `, async (data) => {
+        if (id) data.id = id;
+        await apiFetch('/api/bootcamps', { method: id ? 'PUT' : 'POST', body: JSON.stringify(data) });
+        showToast(id ? 'Bootcamp updated' : 'Bootcamp created', 'success');
+        closeModal();
+        await loadBootcamps();
+        await loadStats();
+      });
+    };
+
+    window.deleteBootcamp = async function (id) {
+      if (!confirm('Delete this bootcamp permanently?')) return;
+      try {
+        await apiFetch('/api/bootcamps?id=' + encodeURIComponent(id), { method: 'DELETE' });
+        showToast('Bootcamp deleted', 'success');
+        await loadBootcamps();
+        await loadStats();
+      } catch (e) { showToast(e.message, 'error'); }
+    };
+
+    // Image uploader
+    window.triggerUpload = function (inputId, previewId) {
+      state.uploadTarget = { inputId, previewId };
+      $('hidden-file-input').value = '';
+      $('hidden-file-input').click();
+    };
+
+    $('hidden-file-input').addEventListener('change', async (e) => {
+      const file = e.target.files?.[0];
+      if (!file || !state.uploadTarget) return;
+      const fd = new FormData();
+      fd.append('file', file);
+      try {
+        showToast('Uploading image…');
+        const res = await apiFetch('/api/upload', { method: 'POST', body: fd });
+        const input = $(state.uploadTarget.inputId);
+        const preview = $(state.uploadTarget.previewId);
+        if (input) input.value = res.url;
+        if (preview) { preview.src = res.url; preview.style.visibility = 'visible'; }
+        showToast('Image uploaded', 'success');
+      } catch (err) {
+        showToast(err.message, 'error');
+      }
+    });
+
+    // Events
+    $('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = $('login-submit');
+      btn.disabled = true;
+      btn.textContent = 'Signing in…';
+      $('login-error').classList.add('hidden');
+      try {
+        const res = await apiFetch('/api/auth/login', {
+          method: 'POST',
+          body: JSON.stringify({
+            username: $('login-username').value.trim(),
+            password: $('login-password').value,
+          }),
+        });
+        showApp(res.user);
+      } catch (err) {
+        $('login-error').textContent = err.message;
+        $('login-error').classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Sign In';
+      }
+    });
+
+    $('logout-btn').addEventListener('click', async () => {
+      try { await apiFetch('/api/auth/logout', { method: 'POST' }); } catch (_) {}
+      $('login-password').value = '';
+      showLogin();
+    });
+
+    $('modal-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!state.modalSubmit) return;
+      const btn = $('modal-save');
+      btn.disabled = true;
+      try {
+        const data = Object.fromEntries(new FormData(e.target).entries());
+        await state.modalSubmit(data);
+      } catch (err) {
+        showToast(err.message, 'error');
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    $('about-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        const data = Object.fromEntries(new FormData(e.target).entries());
+        if (data.stats_json) {
+          JSON.parse(data.stats_json); // validate JSON
+        }
+        await apiFetch('/api/about', { method: 'PUT', body: JSON.stringify(data) });
+        showToast('About info saved', 'success');
+      } catch (err) {
+        showToast(err instanceof SyntaxError ? 'Stats JSON is not valid JSON' : err.message, 'error');
+      }
+    });
+
+    document.querySelectorAll('.nav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    $('mobile-toggle').addEventListener('click', () => $('sidebar').classList.toggle('open'));
+    $('refresh-btn').addEventListener('click', () => loadTabData(state.tab));
+
+    let courseTimer = null;
+    $('course-search').addEventListener('input', () => {
+      clearTimeout(courseTimer);
+      courseTimer = setTimeout(() => loadCourses().catch((e) => showToast(e.message, 'error')), 250);
+    });
+
+    let studentTimer = null;
+    $('student-search').addEventListener('input', () => {
+      clearTimeout(studentTimer);
+      studentTimer = setTimeout(() => loadStudents().catch((e) => showToast(e.message, 'error')), 250);
+    });
+    $('student-status-filter').addEventListener('change', () => {
+      loadStudents().catch((e) => showToast(e.message, 'error'));
+    });
+
+    $('modal-backdrop').addEventListener('click', (e) => {
+      if (e.target === $('modal-backdrop')) closeModal();
+    });
+
+    // Boot
+    (async () => {
+      try {
+        const res = await apiFetch('/api/auth/me');
+        showApp(res.user);
+      } catch (_) {
+        showLogin();
+      }
+    })();
+  </script>
+</body>
+</html>

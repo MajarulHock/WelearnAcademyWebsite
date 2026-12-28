@@ -1,0 +1,40 @@
+{
+  "colors": {
+    "primaryNavy": "#001f54",
+    "darkNavy": "#0a1128",
+    "deepBlue": "#034078",
+    "electricAzure": "#1282a2",
+    "vibrantOrange": "#f95738",
+    "orangeHover": "#e04829",
+    "goldAccent": "#fca311",
+    "goldLight": "#ffb703",
+    "whatsappGreen": "#25d366",
+    "bgLight": "#f8fafc",
+    "surfaceWhite": "#ffffff",
+    "textMain": "#0f172a",
+    "textMuted": "#64748b",
+    "borderLight": "#e2e8f0"
+  },
+  "typography": {
+    "headingFont": "Outfit",
+    "bodyFont": "Inter",
+    "baseFontSize": "16",
+    "lineHeight": "1.6",
+    "headingTracking": "-0.02"
+  },
+  "layout": {
+    "containerMaxWidth": "1280",
+    "radiusSm": "8",
+    "radiusMd": "14",
+    "radiusLg": "20",
+    "buttonStyle": "rounded",
+    "shadowLevel": "medium",
+    "showScrollProgress": true,
+    "showBackToTop": true,
+    "showWhatsApp": true,
+    "backToTopColor": "#0a1128",
+    "backToTopRingColor": "#f95738",
+    "whatsappColor": "#25d366"
+  },
+  "customCss": ""
+}

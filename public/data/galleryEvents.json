@@ -1,0 +1,59 @@
+{
+  "heading": "Event & Campus Photo Gallery",
+  "subtitle": "Moments from our awards, workshops, dedicated 1:1 labs, placements, and student celebrations.",
+  "categories": [
+    "Events",
+    "Campus Labs",
+    "Awards",
+    "Workshops",
+    "Placements",
+    "Student Life"
+  ],
+  "items": [
+    {
+      "id": "gal-1",
+      "title": "Best Academy of the Year 2025 Award",
+      "caption": "WeLearn Academy honoured by E-MAX INDIA for excellence in computer education and placement support.",
+      "category": "Awards",
+      "imageUrl": "/images/award_hero.png",
+      "eventDate": "2025-12-15",
+      "orientation": "landscape",
+      "sizeBytes": 503781,
+      "enabled": true
+    },
+    {
+      "id": "gal-2",
+      "title": "Amtala Campus Reception",
+      "caption": "Our welcoming admissions and student counseling desk at Mitra Market, Amtala.",
+      "category": "Campus Labs",
+      "imageUrl": "/images/we-learn-reception.jpg",
+      "eventDate": "2026-01-10",
+      "orientation": "landscape",
+      "sizeBytes": 72629,
+      "enabled": true
+    },
+    {
+      "id": "gal-3",
+      "title": "AI & Practical Tech Training",
+      "caption": "Hands-on AI workflows, analytics dashboards, and modern industry project mentoring.",
+      "category": "Workshops",
+      "imageUrl": "/images/hero_banner2.png",
+      "eventDate": "2026-02-20",
+      "orientation": "landscape",
+      "sizeBytes": 572595,
+      "enabled": true
+    },
+    {
+      "id": "gal-4",
+      "title": "SmartIzen Kids Coding Track",
+      "caption": "Young innovators building confidence with coding, logic, and digital creativity.",
+      "category": "Student Life",
+      "imageUrl": "/images/Smartizen2.png",
+      "eventDate": "2026-03-05",
+      "orientation": "landscape",
+      "sizeBytes": 644169,
+      "enabled": true
+    }
+  ],
+  "updatedAt": ""
+}

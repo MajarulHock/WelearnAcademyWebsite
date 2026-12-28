@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verify Certificate | WeLearn Academy</title>
+  <meta name="description" content="Verify the authenticity of WeLearn Academy student certificates and diplomas instantly." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://welearnacademy.in/verify.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WeLearn Academy" />
+  <meta property="og:title" content="Verify Certificate | WeLearn Academy" />
+  <meta property="og:description" content="Verify the authenticity of WeLearn Academy student certificates and diplomas instantly." />
+  <meta property="og:url" content="https://welearnacademy.in/verify.html" />
+  <meta property="og:image" content="https://welearnacademy.in/images/hero_banner2.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Verify Certificate | WeLearn Academy" />
+  <meta name="twitter:description" content="Verify the authenticity of WeLearn Academy student certificates and diplomas instantly." />
+  <link rel="icon" type="image/png" href="/images/We_learn_symbol.png" />
+  <link rel="shortcut icon" type="image/png" href="/images/We_learn_symbol.png" />
+  <link rel="apple-touch-icon" href="/images/We_learn_symbol.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+  <div class="relative bg-[#030712] text-slate-300 text-xs py-2 border-b border-white/10 overflow-hidden">
+    <div class="container-custom flex items-center justify-between gap-2">
+      <span class="bg-gradient-to-r from-orange-500 to-red-600 text-white font-bold px-2 py-0.5 rounded-full text-[10px] uppercase">⭐ Best Academy</span>
+      <span class="text-slate-300 text-xs truncate">E-MAX INDIA (Branch Code: EMAX/EK91131)</span>
+    </div>
+  </div>
+  <header id="main-nav" style="background-color: #050a12;" class="sticky top-0 z-40 border-b border-white/10 backdrop-blur-md">
+    <div class="container-custom py-3 flex items-center justify-between">
+      <a href="/"><img src="/images/logo_white.png" alt="WeLearn Academy" class="h-10 w-auto object-contain" onerror="this.src='/images/logo.png';" /></a>
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-slate-300" aria-label="Toggle Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </header>
+  <div id="mobile-drawer" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden flex justify-end"></div>
+
+  <main class="py-16 sm:py-24 px-4">
+    <div class="max-w-xl mx-auto space-y-6">
+      <div class="text-center space-y-3">
+        <img src="/images/We_learn_symbol.png" alt="WeLearn Academy" class="w-16 h-16 rounded-full bg-white p-1 mx-auto shadow-lg" />
+        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-bold uppercase tracking-wider">
+          🛡️ Official Verification Portal
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">Verify Certificate</h1>
+        <p class="text-sm text-slate-600">Enter the student&apos;s Certificate ID (e.g. <code class="bg-slate-200 px-1.5 py-0.5 rounded font-mono text-xs">WL-2026-0001</code>) to verify authenticity.</p>
+      </div>
+
+      <form id="verify-form" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg space-y-4">
+        <input id="verify-input" type="text" required placeholder="Enter Certificate ID (e.g. WL-2026-0001)"
+          class="w-full px-4 py-3.5 rounded-2xl border border-slate-300 text-sm font-mono font-bold uppercase focus:border-orange-500 focus:ring-2 focus:ring-orange-100 focus:outline-none" />
+        <button type="submit" class="btn-primary w-full justify-center py-3.5 text-sm font-bold cursor-pointer">
+          Verify Certificate ➔
+        </button>
+      </form>
+
+      <div id="verify-result" class="hidden"></div>
+    </div>
+  </main>
+
+  <footer class="bg-gradient-to-b from-[#0a1128] via-[#050b1a] to-[#02050e] text-white pt-16 pb-12 border-t border-white/10"></footer>
+  <div id="apply-modal" class="modal-backdrop"></div>
+  <div id="demo-modal" class="modal-backdrop"></div>
+  <div id="admin-modal" class="modal-backdrop"></div>
+
+  <script>
+    (function () {
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const form = document.getElementById('verify-form');
+      const input = document.getElementById('verify-input');
+      const result = document.getElementById('verify-result');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const code = input.value.trim().toUpperCase();
+        if (!code) return;
+        result.className = 'bg-white rounded-3xl p-6 border border-slate-200 text-center text-sm text-slate-500';
+        result.textContent = 'Checking registry...';
+
+        try {
+          const res = await fetch(`/api/certificates?code=${encodeURIComponent(code)}`, { cache: 'no-store' });
+          const json = await res.json();
+          if (json.found && json.data) {
+            const c = json.data;
+            const valid = c.status === 'valid';
+            result.className = `rounded-3xl p-6 sm:p-8 border shadow-md space-y-3 ${valid ? 'bg-emerald-50 border-emerald-200 text-emerald-950' : 'bg-rose-50 border-rose-200 text-rose-950'}`;
+            result.innerHTML = `
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-extrabold uppercase ${valid ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'}">
+                ${valid ? '✓ VERIFIED AUTHENTIC CERTIFICATE' : '✕ CERTIFICATE REVOKED'}
+              </div>
+              <div class="text-xl font-black">${esc(c.studentName)}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-2 border-t border-black/10">
+                <div><span class="opacity-60 block">Certificate ID</span><strong class="font-mono">${esc(c.certificateCode)}</strong></div>
+                <div><span class="opacity-60 block">Course</span><strong>${esc(c.courseTitle)}</strong></div>
+                <div><span class="opacity-60 block">Issue Date</span><strong>${esc(c.issueDate || '—')}</strong></div>
+                <div><span class="opacity-60 block">Grade / Branch</span><strong>${esc(c.grade)} · ${esc(c.branchCode)}</strong></div>
+              </div>
+            `;
+          } else {
+            result.className = 'rounded-3xl p-6 border bg-amber-50 border-amber-200 text-amber-900 text-center text-sm font-semibold';
+            result.textContent = json.message || 'No certificate found matching that ID. Please double-check the code.';
+          }
+        } catch {
+          result.className = 'rounded-3xl p-6 border bg-rose-50 border-rose-200 text-rose-800 text-center text-sm';
+          result.textContent = 'Unable to verify right now. Please try again.';
+        }
+      });
+    })();
+  </script>
+  <script src="/js/utils/headerFooter.js" defer></script>
+  <script src="/js/utils/siteEnhancements.js" defer></script>
+  <script src="/js/utils/announcementPopup.js" defer></script>
+</body>
+
+</html>

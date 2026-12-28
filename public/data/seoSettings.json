@@ -1,0 +1,48 @@
+{
+  "siteUrl": "https://welearnacademy.in",
+  "siteName": "WeLearn Academy",
+  "defaultOgImage": "/images/hero_banner2.png",
+  "googleAnalyticsId": "",
+  "metaPixelId": "",
+  "googleVerification": "",
+  "allowIndexing": true,
+  "pages": {
+    "home": {
+      "title": "WeLearn Academy - Best Academy of the Year 2025 | AI & IT Computer Education",
+      "description": "WeLearn Academy is India's leading AI-integrated IT and computer education institute. Offering accredited diplomas, AI automations, kids SmartIzen coding, and 100% placement support.",
+      "keywords": "WeLearn Academy, IT Institute Amtala, Data Analysis Course, Web Development, Tally GST, AI Automation",
+      "ogImage": "/images/hero_banner2.png"
+    },
+    "courses": {
+      "title": "All Courses & Diplomas 2026 | WeLearn Academy",
+      "description": "Explore industry-oriented diplomas and bootcamps with 1:1 dedicated PC labs, ISO 9001:2015 certification, and 100% placement support.",
+      "keywords": "IT Courses, Python Diploma, Full Stack Web Development, TallyPrime GST, AI Bootcamp",
+      "ogImage": "/images/hero_banner2.png"
+    },
+    "contact": {
+      "title": "Contact Us & Admissions Helpdesk | WeLearn Academy",
+      "description": "Contact WeLearn Academy Amtala Campus for course counseling, admissions, fee structure, and SmartIzen programs.",
+      "keywords": "Contact WeLearn Academy, Amtala Computer Academy, Admissions Inquiry",
+      "ogImage": "/images/hero_banner2.png"
+    },
+    "gallery": {
+      "title": "Event & Campus Photo Gallery | WeLearn Academy",
+      "description": "Explore event photos, workshops, award ceremonies, dedicated 1:1 labs, placements, and student life moments.",
+      "keywords": "WeLearn Gallery, Campus Events, Workshops, Awards",
+      "ogImage": "/images/award_hero.png"
+    },
+    "social": {
+      "title": "Social Media Feeds | WeLearn Academy",
+      "description": "Latest posts, reels, videos, and student milestones across Facebook, Instagram, YouTube, LinkedIn, and more.",
+      "keywords": "WeLearn Social Media, YouTube Tutorials, Instagram Reels, Facebook Updates",
+      "ogImage": "/images/we-learn-reception.jpg"
+    },
+    "verify": {
+      "title": "Verify Certificate | WeLearn Academy",
+      "description": "Verify the authenticity of WeLearn Academy student certificates and diplomas instantly.",
+      "keywords": "Certificate Verification, WeLearn Diploma Verify, EMAX EK91131",
+      "ogImage": "/images/We_learn_symbol.png"
+    }
+  },
+  "updatedAt": ""
+}

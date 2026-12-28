@@ -1,0 +1,44 @@
+{
+  "enabled": true,
+  "heading": "Social Media & Community Feed",
+  "subtitle": "Latest posts, reels, videos, and student milestones directly from our official channels.",
+  "items": [
+    {
+      "id": "soc-1",
+      "platform": "facebook",
+      "title": "WeLearn Academy on Facebook",
+      "description": "Follow our latest batch announcements, campus events, workshop highlights, and student success stories.",
+      "url": "https://facebook.com",
+      "imageUrl": "/images/award_hero.png",
+      "embedUrl": "",
+      "author": "WeLearn Academy",
+      "postedAt": "2026-12-01",
+      "enabled": true
+    },
+    {
+      "id": "soc-2",
+      "platform": "instagram",
+      "title": "WeLearn Academy on Instagram",
+      "description": "Behind-the-scenes lab sessions, coding reels, placement celebrations, and student life moments.",
+      "url": "https://instagram.com",
+      "imageUrl": "/images/we-learn-reception.jpg",
+      "embedUrl": "",
+      "author": "@welearnacademy",
+      "postedAt": "2026-12-05",
+      "enabled": true
+    },
+    {
+      "id": "soc-3",
+      "platform": "youtube",
+      "title": "WeLearn Academy on YouTube",
+      "description": "Free tutorials, AI workflow demos, career guidance sessions, and student testimonials.",
+      "url": "https://youtube.com",
+      "imageUrl": "/images/hero_banner2.png",
+      "embedUrl": "",
+      "author": "WeLearn Academy",
+      "postedAt": "2026-12-10",
+      "enabled": true
+    }
+  ],
+  "updatedAt": ""
+}

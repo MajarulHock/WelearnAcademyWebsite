@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event &amp; Campus Photo Gallery | WeLearn Academy</title>
+  <meta name="description"
+    content="Explore event photos, workshops, award ceremonies, dedicated 1:1 labs, placements, and student life moments at WeLearn Academy." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://welearnacademy.in/gallery.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WeLearn Academy" />
+  <meta property="og:title" content="Event & Campus Photo Gallery | WeLearn Academy" />
+  <meta property="og:description" content="Explore event photos, workshops, award ceremonies, dedicated 1:1 labs, placements, and student life moments at WeLearn Academy." />
+  <meta property="og:url" content="https://welearnacademy.in/gallery.html" />
+  <meta property="og:image" content="https://welearnacademy.in/images/hero_banner2.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Event & Campus Photo Gallery | WeLearn Academy" />
+  <meta name="twitter:description" content="Explore event photos, workshops, award ceremonies, and student life moments at WeLearn Academy." />
+  <link rel="icon" type="image/png" href="/images/We_learn_symbol.png" />
+  <link rel="shortcut icon" type="image/png" href="/images/We_learn_symbol.png" />
+  <link rel="apple-touch-icon" href="/images/We_learn_symbol.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .wl-masonry {
+      column-count: 1;
+      column-gap: 1.25rem;
+    }
+    @media (min-width: 640px) { .wl-masonry { column-count: 2; } }
+    @media (min-width: 1024px) { .wl-masonry { column-count: 3; } }
+    @media (min-width: 1280px) { .wl-masonry { column-count: 4; } }
+    .wl-masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1.25rem;
+    }
+    .wl-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9995;
+      background: rgba(3, 7, 18, 0.94);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .wl-lightbox.is-open { display: flex; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="relative bg-[#030712] text-slate-300 text-xs py-2 border-b border-white/10 overflow-hidden">
+    <div class="container-custom flex items-center justify-between gap-2">
+      <span class="bg-gradient-to-r from-orange-500 to-red-600 text-white font-bold px-2 py-0.5 rounded-full text-[10px] uppercase">⭐ Best Academy</span>
+      <span class="text-slate-300 text-xs truncate">Awarded Best Academy of the Year 2025 · E-MAX INDIA (EMAX/EK91131)</span>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION BAR (hydrated live by headerFooter.js) -->
+  <header id="main-nav" style="background-color: #050a12;" class="sticky top-0 z-40 border-b border-white/10 backdrop-blur-md">
+    <div class="container-custom py-3 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/images/logo_white.png" alt="WeLearn Academy" class="h-10 w-auto object-contain" onerror="this.src='/images/logo.png';" />
+      </a>
+      <button id="mobile-menu-toggle" class="lg:hidden p-2 text-slate-300" aria-label="Toggle Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden flex justify-end"></div>
+
+  <!-- HERO HEADER -->
+  <section class="relative bg-[#050a12] text-white py-14 sm:py-20 overflow-hidden border-b border-white/10">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-orange-600/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="container-custom relative z-10 text-center max-w-3xl mx-auto space-y-4">
+      <nav class="flex items-center justify-center gap-2 text-xs text-slate-400">
+        <a href="/" class="hover:text-white transition">Home</a>
+        <span>/</span>
+        <span class="text-orange-400 font-semibold">Event Gallery</span>
+      </nav>
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-bold uppercase tracking-wider border border-orange-500/30">
+        📸 Campus &amp; Event Moments
+      </div>
+      <h1 id="gallery-heading" class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        Event &amp; Campus Photo Gallery
+      </h1>
+      <p id="gallery-subtitle" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+        Moments from our awards, workshops, dedicated 1:1 labs, placements, and student celebrations.
+      </p>
+      <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+        <a href="/social.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/15 transition">
+          <span>Explore Social Media Feed</span>
+          <span>➔</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY CONTROLS & MASONRY GRID -->
+  <main class="py-12 sm:py-16">
+    <div class="container-custom space-y-8">
+      <!-- Filter Bar -->
+      <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div id="gallery-categories" class="flex flex-wrap items-center gap-2"></div>
+        <div class="flex items-center gap-3 w-full lg:w-auto">
+          <div class="relative flex-1 lg:w-64">
+            <input type="text" id="gallery-search" placeholder="Search event photos..."
+              class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-200 text-xs bg-slate-50 focus:bg-white focus:border-orange-500 focus:outline-none transition" />
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+          </div>
+          <span id="gallery-count" class="text-xs font-bold text-orange-700 bg-orange-50 border border-orange-200 px-3 py-2 rounded-xl whitespace-nowrap">0 Photos</span>
+        </div>
+      </div>
+
+      <!-- Responsive Natural-Aspect Masonry Grid (supports portrait, landscape, square) -->
+      <div id="gallery-masonry" class="wl-masonry">
+        <div class="col-span-full py-16 text-center text-slate-400 text-sm">Loading gallery photos...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FULLSCREEN LIGHTBOX VIEWER -->
+  <div id="gallery-lightbox" class="wl-lightbox" role="dialog" aria-modal="true" aria-label="Photo Viewer">
+    <button type="button" id="lb-close" aria-label="Close photo viewer"
+      class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/10 hover:bg-[#f95738] text-white border border-white/20 flex items-center justify-center transition cursor-pointer">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <button type="button" id="lb-prev" aria-label="Previous photo"
+      class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-[#f95738] text-white border border-white/20 flex items-center justify-center transition cursor-pointer">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <button type="button" id="lb-next" aria-label="Next photo"
+      class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/10 hover:bg-[#f95738] text-white border border-white/20 flex items-center justify-center transition cursor-pointer">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+
+    <div class="max-w-5xl w-full max-h-[90dvh] flex flex-col items-center gap-4 px-2 sm:px-10">
+      <img id="lb-img" src="" alt="" class="max-h-[72dvh] max-w-full w-auto h-auto rounded-2xl shadow-2xl object-contain bg-black/40 border border-white/10" />
+      <div class="w-full max-w-2xl text-center text-white space-y-1.5 px-2">
+        <div class="flex flex-wrap items-center justify-center gap-2 text-[11px]">
+          <span id="lb-category" class="px-2.5 py-0.5 rounded-full bg-[#f95738] font-bold uppercase tracking-wider"></span>
+          <span id="lb-date" class="text-slate-300"></span>
+          <span id="lb-counter" class="text-slate-400 font-mono"></span>
+        </div>
+        <h3 id="lb-title" class="text-base sm:text-lg font-extrabold"></h3>
+        <p id="lb-caption" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER (hydrated live by headerFooter.js) -->
+  <footer class="bg-gradient-to-b from-[#0a1128] via-[#050b1a] to-[#02050e] text-white pt-16 pb-12 border-t border-white/10"></footer>
+
+  <!-- Live Social Proof Toast Stream -->
+  <div id="live-activity-container"></div>
+
+  <!-- Floating Back to Top -->
+  <button id="back-to-top" title="Back to Top" aria-label="Back to Top" role="button" aria-valuenow="0">
+    <svg class="progress-ring" viewBox="0 0 56 56" aria-hidden="true">
+      <circle class="progress-ring__track" r="25" cx="28" cy="28" />
+      <circle class="progress-ring__circle" r="25" cx="28" cy="28" />
+    </svg>
+    <i data-lucide="arrow-up" class="w-5 h-5 relative z-10"></i>
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918100492454" target="_blank" rel="noopener noreferrer" class="wa-float-btn group" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 2.667C8.65 2.667 2.667 8.65 2.667 16.004c0 2.348.613 4.642 1.778 6.663L2.667 29.333l6.835-1.792a13.28 13.28 0 0 0 6.502 1.696h.006c7.352 0 13.333-5.983 13.333-13.336 0-3.562-1.387-6.912-3.905-9.43a13.24 13.24 0 0 0-9.434-3.804Zm0 24.318h-.005a11.05 11.05 0 0 1-5.635-1.543l-.404-.24-4.057 1.064 1.083-3.956-.263-.418a11.033 11.033 0 0 1-1.693-5.888c0-6.103 4.966-11.069 11.074-11.069 2.957 0 5.736 1.153 7.826 3.245a11 11 0 0 1 3.24 7.83c-.003 6.104-4.969 11.075-11.066 11.075Zm6.071-8.292c-.332-.166-1.967-.97-2.272-1.082-.305-.11-.527-.166-.749.167-.222.332-.86 1.082-1.054 1.304-.194.222-.388.25-.72.083-.333-.166-1.404-.518-2.675-1.65-.989-.881-1.656-1.97-1.85-2.303-.194-.332-.02-.512.145-.677.15-.149.333-.388.499-.582.167-.194.222-.333.333-.555.111-.222.055-.416-.028-.582-.083-.166-.749-1.803-1.026-2.469-.27-.649-.544-.561-.749-.571a13.4 13.4 0 0 0-.638-.011c-.222 0-.582.083-.887.416s-1.165 1.138-1.165 2.775 1.193 3.218 1.359 3.44c.166.222 2.348 3.584 5.687 5.026.794.343 1.414.548 1.897.701.797.253 1.523.217 2.096.132.639-.096 1.967-.804 2.244-1.581.278-.777.278-1.442.194-1.581-.083-.138-.305-.222-.637-.388Z"/>
+    </svg>
+    <span class="wa-label">WhatsApp</span>
+  </a>
+
+  <div id="apply-modal" class="modal-backdrop"></div>
+  <div id="demo-modal" class="modal-backdrop"></div>
+  <div id="admin-modal" class="modal-backdrop"></div>
+
+  <script type="module" src="/js/gallery-page.js"></script>
+  <script src="/js/utils/headerFooter.js" defer></script>
+  <script src="/js/utils/siteEnhancements.js" defer></script>
+  <script src="/js/utils/visualDesigner.js" defer></script>
+  <script src="/js/utils/announcementPopup.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+{
+  "enabled": false,
+  "type": "both",
+  "badge": "NEW ANNOUNCEMENT",
+  "title": "Admissions Open for 2026 Batches!",
+  "message": "Book a free 1:1 career counselling session and explore our ISO & E-MAX certified Diploma, AI, and Bootcamp programs.",
+  "imageUrl": "/images/hero_banner2.png",
+  "imageAlt": "WeLearn Academy Announcement",
+  "linkUrl": "/courses.html",
+  "linkLabel": "Explore Programs",
+  "openInNewTab": false,
+  "triggerMode": "on_enter",
+  "delaySeconds": 2,
+  "intervalValue": 5,
+  "intervalUnit": "minutes",
+  "frequency": "once_per_session",
+  "pages": [
+    "all"
+  ],
+  "version": 4,
+  "updatedAt": "2026-12-28T14:32:23.471Z"
+}

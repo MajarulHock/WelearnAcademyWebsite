@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "evt-1",
+      "title": "Free AI & Automation Workshop",
+      "date": "2026-01-18",
+      "time": "11:00 AM - 2:00 PM",
+      "venue": "WeLearn Amtala Campus Smart Lab",
+      "category": "Workshop",
+      "seats": 40,
+      "description": "Hands-on introduction to ChatGPT, Gemini, n8n workflows, and AI tools for students and professionals.",
+      "imageUrl": "/images/Artificial-Intelligence-bootcamp.png",
+      "status": "Upcoming"
+    },
+    {
+      "id": "evt-2",
+      "title": "Cybersecurity & Ethical Hacking Seminar",
+      "date": "2026-02-08",
+      "time": "3:00 PM - 5:30 PM",
+      "venue": "Main Auditorium, Mitra Market",
+      "category": "Seminar",
+      "seats": 50,
+      "description": "Learn real-world digital safety, threat defense, and career pathways in cybersecurity.",
+      "imageUrl": "/images/banner_4_cyberSecurity.png",
+      "status": "Upcoming"
+    }
+  ],
+  "updatedAt": ""
+}

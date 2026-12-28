@@ -1,0 +1,27 @@
+{
+  "slides": [
+    {
+      "id": "hero-1",
+      "badge": "Awarded Best Academy 2025 · E-MAX",
+      "headline": "Build Future-Ready AI & IT Careers",
+      "subtitle": "Master Python, Data Analytics, Full-Stack Web Dev, TallyPrime GST & AI Automation with 1:1 dedicated PC labs and 100% placement support.",
+      "imageUrl": "/images/hero_banner2.png",
+      "ctaLabel": "Explore Programs",
+      "ctaUrl": "/courses.html",
+      "secondaryLabel": "Book Free 1:1 Demo",
+      "enabled": true
+    },
+    {
+      "id": "hero-2",
+      "badge": "ISO 9001:2015 Certified",
+      "headline": "Learn Practically. Get Placed Faster.",
+      "subtitle": "Hands-on capstone projects, mock interviews, and lifetime career support at Amtala Campus.",
+      "imageUrl": "/images/award_hero.png",
+      "ctaLabel": "View Event Gallery",
+      "ctaUrl": "/gallery.html",
+      "secondaryLabel": "Contact Admissions",
+      "enabled": true
+    }
+  ],
+  "updatedAt": ""
+}

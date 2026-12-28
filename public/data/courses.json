@@ -1,0 +1,2031 @@
+[
+  {
+    "id": "office-automation-ai",
+    "number": "01",
+    "title": "Certificate in Office Automation & Artificial Intelligence",
+    "shortTitle": "Office Automation & AI",
+    "category": "Office & AI",
+    "categorySlug": "office-ai",
+    "badge": "FAST TRACK 4M",
+    "duration": "4 Months",
+    "image": "/images/course-slide/computer.png",
+    "heroSubtitle": "Build strong digital foundations. Master modern office tools. Start working with AI.",
+    "shortDesc": "A high-impact foundation course mastering computer fundamentals, Microsoft Office, Google Workspace, cloud documentation, essential hardware, and everyday generative AI tools.",
+    "whyThisCourse": [
+      {
+        "title": "Essential Workplace Foundation",
+        "desc": "Master daily office computing, email protocols, spreadsheets, and collaborative cloud tools required in every modern business environment.",
+        "icon": "computer"
+      },
+      {
+        "title": "Integrated Generative AI Skills",
+        "desc": "Learn to leverage ChatGPT, Gemini, and AI productivity assistants to automate document creation, data formatting, and business communication.",
+        "icon": "sparkles"
+      },
+      {
+        "title": "1:1 Dedicated PC Practice",
+        "desc": "Every class is 100% hands-on with your own workstation and personalized mentorship from experienced faculty.",
+        "icon": "laptop"
+      },
+      {
+        "title": "Personality & Soft Skills Add-ons",
+        "desc": "Includes communicative English, corporate grooming, confidence building, and professional email etiquette at no extra cost.",
+        "icon": "user-check"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer & Operating System Fundamentals",
+        "topics": [
+          "Computer fundamentals & hardware architecture basics",
+          "Operating systems navigation, file management & data backup",
+          "Internet, professional email protocols, search techniques & cloud storage",
+          "File management, digital documentation & cyber safety hygiene"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Microsoft Office Suite Mastery",
+        "topics": [
+          "Microsoft Word: Professional formatting, mail merge, tables & reports",
+          "Microsoft Excel: Formulas, functions, formatting, basic charts & data sorting",
+          "Microsoft PowerPoint: Slide decks, transitions, visual presentations & pitch slides",
+          "Keyboard shortcuts, rapid typing drills & document export workflows"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Google Workspace & Cloud Collaboration",
+        "topics": [
+          "Google Docs: Real-time multi-user editing and document sharing",
+          "Google Sheets: Collaborative spreadsheets, formulas & shared trackers",
+          "Google Forms: Creating surveys, registration forms & data capture",
+          "Google Slides & Google Drive cloud backup management"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Artificial Intelligence & AI Productivity Tools",
+        "topics": [
+          "Introduction to Generative AI and core concepts",
+          "Prompt engineering for daily office tasks and business correspondence",
+          "Using ChatGPT, Gemini & Claude for drafting emails, reports & summaries",
+          "AI tools for presentations, image generation & spreadsheet assistance"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Soft Skills & Career Shortlisting",
+        "topics": [
+          "Career shortlisting, personality development & positive attitude",
+          "Communicative English & confident interpersonal communication",
+          "Self-grooming, goal-setting, accountability & workplace discipline",
+          "Resume preparation & entry-level job interview rehearsal"
+        ]
+      }
+    ],
+    "tools": [
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Microsoft PowerPoint",
+      "Google Docs",
+      "Google Sheets",
+      "Google Forms",
+      "Google Slides",
+      "Google Drive",
+      "ChatGPT",
+      "Gemini AI",
+      "Claude",
+      "Windows OS"
+    ],
+    "projects": [
+      {
+        "title": "Corporate Office Documentation Package",
+        "desc": "Create a complete executive documentation kit including official letters, invoices, and automated mail-merge certificates."
+      },
+      {
+        "title": "Interactive Sales & Expense Spreadsheet",
+        "desc": "Build an automated business expense tracker with formulas, conditional formatting, and summary charts."
+      },
+      {
+        "title": "AI-Assisted Business Presentation",
+        "desc": "Research and construct a 10-slide professional presentation using AI prompts and Google Slides collaboration."
+      }
+    ],
+    "careerOutcomes": [
+      "Office Assistant / Executive",
+      "Data Entry & Back-Office Specialist",
+      "Administrative Assistant",
+      "Front-Desk & Customer Support Associate",
+      "Computer Operator"
+    ],
+    "addOns": [
+      "Corporate Grooming & Personality Development",
+      "Communicative English Training",
+      "Digital Study Materials & Class Recordings",
+      "1:1 Lab Workstation Facility",
+      "ISO 9001:2015 & E-MAX Recognized Certificate"
+    ],
+    "details": {
+      "duration": "4 Months",
+      "mode": "Classroom Training + 1:1 Lab Hands-on",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Certificate",
+      "eligibility": "10th Standard / 12th / Graduates / Beginners",
+      "batchSchedule": "Morning, Evening & Weekend Batches Available",
+      "labWorkstations": "1:1 Dedicated PC for every session"
+    },
+    "faqs": [
+      {
+        "question": "Is any prior computer knowledge required for this course?",
+        "answer": "No prior computer experience is required. We start from absolute computer basics and guide you step-by-step up to modern AI-assisted productivity."
+      },
+      {
+        "question": "Will I learn how to use ChatGPT and AI tools in office work?",
+        "answer": "Yes! The course includes a dedicated module on practical AI platforms like ChatGPT, Gemini, and Claude for drafting emails, creating formulas, and speeding up daily tasks."
+      },
+      {
+        "question": "What certificate will I receive upon completion?",
+        "answer": "You will receive a government-recognized, ISO 9001:2015 certified certificate affiliated with E-MAX INDIA (Branch Code: EMAX/EK91131), verifiable nationwide."
+      },
+      {
+        "question": "Can I practice in the lab outside class hours?",
+        "answer": "Yes, WeLearn Academy provides extra 1:1 lab practice hours and high-speed Wi-Fi access for all enrolled students."
+      }
+    ]
+  },
+  {
+    "id": "ecommerce-digital-marketing",
+    "number": "02",
+    "title": "Diploma in E-Commerce & Digital Marketing",
+    "shortTitle": "E-Commerce & Digital Marketing",
+    "category": "Digital Marketing",
+    "categorySlug": "digital-marketing",
+    "badge": "HIGH DEMAND 2026",
+    "duration": "12 Months",
+    "image": "/images/banner_2_ecommerce_analytics.png",
+    "heroSubtitle": "Learn how modern brands grow, sell and build an audience online.",
+    "shortDesc": "An end-to-end 12-month professional diploma covering WordPress store creation, SEO, Google Ads, Meta Ads, social media marketing, content creation, affiliate marketing, and AI tools for marketing.",
+    "whyThisCourse": [
+      {
+        "title": "Complete 360° Digital Marketing",
+        "desc": "Master organic search (SEO), paid traffic (Google Ads & Meta Ads), social media growth, email marketing, and affiliate programs.",
+        "icon": "trending-up"
+      },
+      {
+        "title": "E-Commerce Store Building",
+        "desc": "Build and manage live WordPress & WooCommerce online stores with payment gateways and product catalogs.",
+        "icon": "shopping-cart"
+      },
+      {
+        "title": "AI Tools for Modern Marketers",
+        "desc": "Accelerate ad copy, graphic creation, and video editing using Canva AI, ChatGPT, Adobe Express, and automated campaign workflows.",
+        "icon": "sparkles"
+      },
+      {
+        "title": "Live Ad Campaigns & Placement",
+        "desc": "Run real budgets, analyze ROI, build a demonstrable marketing portfolio, and access 100% placement support.",
+        "icon": "award"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer Fundamentals, Cloud & Marketing Essentials",
+        "topics": [
+          "Computer fundamentals, operating systems and cloud collaboration",
+          "Microsoft Office & Google Workspace for marketing analytics and client reporting",
+          "Internet research, digital branding fundamentals & market landscape",
+          "AI tools for market research, competitor analysis & audience persona mapping"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "E-Commerce Foundations & Store Creation",
+        "topics": [
+          "E-commerce business models: D2C, B2B, B2C, Dropshipping & Marketplaces",
+          "WordPress CMS setup, domain/hosting configuration & security",
+          "Building e-commerce websites with WooCommerce: Product setup, inventory & checkout",
+          "Payment gateway integration, shipping rules & customer order management"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Graphic Design & Content Creation for Brands",
+        "topics": [
+          "Canva Pro & Photoshop essentials for marketing banners and social media creatives",
+          "Video editing fundamentals with CapCut & AI video generation tools",
+          "Copywriting fundamentals: High-converting hooks, headlines & landing page text",
+          "Creating content calendars, brand guidelines & visual storytelling"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Search Engine Optimization (SEO) & Blogging",
+        "topics": [
+          "How search engines work, crawling, indexing & Google ranking algorithms",
+          "Keyword research using Semrush, Ubersuggest & Google Keyword Planner",
+          "On-Page SEO: Title tags, meta descriptions, header hierarchy, internal linking & image SEO",
+          "Off-Page SEO, high-quality backlink building & guest blogging strategies",
+          "Technical SEO, site speed optimization, Core Web Vitals & Google Search Console"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Social Media Marketing (SMM) & Brand Growth",
+        "topics": [
+          "Instagram & Facebook organic growth strategies, reels algorithms & engagement tactics",
+          "LinkedIn personal branding & B2B lead generation",
+          "YouTube channel optimization, thumbnail CTR & video SEO",
+          "Influencer marketing, community management & viral campaign frameworks"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Performance Marketing: Google Ads & Meta Ads",
+        "topics": [
+          "Google Ads: Search campaigns, Display Network, YouTube ads, Performance Max & bidding",
+          "Meta Ads Manager: Campaign objectives, custom audiences, lookalike targeting & pixel setup",
+          "Ad creative testing (A/B testing), ROAS calculation & conversion rate optimization (CRO)",
+          "Email marketing automation with Mailchimp & WhatsApp marketing funnels",
+          "Affiliate marketing networks & performance tracking"
+        ]
+      }
+    ],
+    "tools": [
+      "WordPress",
+      "WooCommerce",
+      "Canva AI",
+      "Adobe Photoshop",
+      "Google Ads",
+      "Meta Ads Manager",
+      "Google Analytics 4",
+      "Google Search Console",
+      "Semrush",
+      "Ubersuggest",
+      "Mailchimp",
+      "CapCut",
+      "ChatGPT"
+    ],
+    "projects": [
+      {
+        "title": "Live E-Commerce Website & Brand Launch",
+        "desc": "Build a responsive online store with 15+ products, categories, cart, payment integration, and brand identity."
+      },
+      {
+        "title": "Complete SEO Audit & Organic Ranking Strategy",
+        "desc": "Execute a full on-page and technical SEO audit on a live website, targeting competitive high-volume keywords."
+      },
+      {
+        "title": "High-ROAS Meta & Google Ad Campaign",
+        "desc": "Design ad creatives, configure conversion pixels, define target audiences, and optimize budget for maximum leads."
+      }
+    ],
+    "careerOutcomes": [
+      "Digital Marketing Executive / Manager",
+      "SEO Specialist",
+      "Social Media & Content Strategist",
+      "Performance Marketing / Media Buyer",
+      "E-Commerce Store Manager",
+      "Freelance Marketing Consultant"
+    ],
+    "addOns": [
+      "Corporate Grooming & Executive Communication",
+      "Communicative English & Client Pitching",
+      "Live Portfolio Development & Resume Optimization",
+      "100% Placement Support & Mock Interviews",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Classroom Training + Live Ad Spend Practice",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "12th Pass / College Students / Graduates / Business Owners",
+      "batchSchedule": "Weekday & Weekend Options Available",
+      "labWorkstations": "1:1 Dedicated PC with Broadband & Marketing Tool Suites"
+    },
+    "faqs": [
+      {
+        "question": "Do I need coding knowledge to learn Digital Marketing & E-Commerce?",
+        "answer": "No coding background is required. You will learn store creation using intuitive CMS platforms like WordPress/WooCommerce and industry-standard marketing tools."
+      },
+      {
+        "question": "Will we work on real live projects and ad campaigns?",
+        "answer": "Yes! Every student creates a live website, publishes optimized blog content, and sets up real Google and Meta advertising campaigns."
+      },
+      {
+        "question": "Does WeLearn Academy provide placement assistance for Digital Marketing?",
+        "answer": "Yes, we provide 100% placement support, including resume crafting, portfolio review, mock interviews, and direct interviews with hiring agencies."
+      },
+      {
+        "question": "How do AI tools integrate into this digital marketing course?",
+        "answer": "You will learn how to use ChatGPT for ad copywriting, Canva AI for graphics, CapCut for reels, and AI workflow tools to 10x your marketing output."
+      }
+    ]
+  },
+  {
+    "id": "data-analysis",
+    "number": "03",
+    "title": "Diploma in Data Analysis",
+    "shortTitle": "Data Analysis",
+    "category": "Data & Analytics",
+    "categorySlug": "data-analytics",
+    "badge": "POPULAR CHOICE",
+    "duration": "12 Months",
+    "image": "/images/banner_3_data_analysis_dashboard.png",
+    "heroSubtitle": "Turn raw data into insights, dashboards and business decisions.",
+    "shortDesc": "A comprehensive 12-month professional diploma mastering Advanced Excel, Python programming, Pandas, NumPy, SQL relational databases, and interactive Power BI business dashboards.",
+    "whyThisCourse": [
+      {
+        "title": "Full Industry Analytics Stack",
+        "desc": "Covers Advanced Excel, Python, SQL, and Power BI—the complete modern toolkit demanded by top companies.",
+        "icon": "database"
+      },
+      {
+        "title": "Automated Python Pipelines",
+        "desc": "Write Python scripts to clean, transform, process messy data, and automate repetitive report generation.",
+        "icon": "code"
+      },
+      {
+        "title": "Executive Power BI Dashboards",
+        "desc": "Design interactive, visual business intelligence dashboards with DAX formulas and real-time KPI tracking.",
+        "icon": "pie-chart"
+      },
+      {
+        "title": "Portfolio of 6+ Live Case Studies",
+        "desc": "Graduate with a GitHub & Power BI portfolio showcasing real sales, finance, marketing, and operational analyses.",
+        "icon": "briefcase"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Foundations of Computing, Cloud & Modern AI Tools",
+        "topics": [
+          "Computer architecture fundamentals, operating systems & cloud storage",
+          "Microsoft Office & Google Workspace for business workflows",
+          "Introduction to Data Analysis lifecycle: Problem formulation, collection, cleaning & visualization",
+          "Artificial Intelligence tools for data preparation, formula debugging & code generation"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Advanced Microsoft Excel for Business Analytics",
+        "topics": [
+          "Advanced formulas: XLOOKUP, VLOOKUP, INDEX-MATCH, SUMIFS, COUNTIFS, Nested Logic",
+          "Data cleaning, text manipulation functions, flash fill & data validation",
+          "Pivot Tables, Pivot Charts, Slicers, Timelines & Calculated Fields",
+          "What-If Analysis, Goal Seek, Scenario Manager & Data Tables",
+          "Automating repetitive Excel tasks with basic macros & Power Query"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Python Programming for Data Analysis & Automation",
+        "topics": [
+          "Python fundamentals: Variables, data types, lists, dictionaries, tuples, sets & loops",
+          "Functions, modular programming, error handling & working with files (CSV, JSON, Excel)",
+          "Python for workflow automation and batch data processing",
+          "Jupyter Notebooks, Google Colab & VS Code development environments"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Data Manipulation & Visualization with Pandas & NumPy",
+        "topics": [
+          "NumPy: Multi-dimensional arrays, mathematical operations & indexing",
+          "Pandas: DataFrames, Series, reading messy datasets & handling missing values",
+          "Data filtering, grouping, aggregation, merging, joining & reshaping",
+          "Data visualization using Matplotlib & Seaborn: Line charts, heatmaps, histograms & scatter plots"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "SQL Relational Databases & Data Extraction",
+        "topics": [
+          "Relational database concepts, tables, schemas, primary keys & foreign keys",
+          "Writing SQL queries: SELECT, WHERE, ORDER BY, GROUP BY, HAVING",
+          "Advanced SQL Joins: INNER, LEFT, RIGHT, FULL OUTER & Cross Joins",
+          "Aggregate functions, subqueries, Common Table Expressions (CTEs) & window functions",
+          "Connecting Python to SQL databases (SQLite, MySQL, PostgreSQL)"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Power BI & Business Intelligence Dashboard Design",
+        "topics": [
+          "Power BI Desktop interface, data modeling & star schema architecture",
+          "Data transformation and ETL using Power Query in Power BI",
+          "DAX (Data Analysis Expressions) fundamentals: Measures, calculated columns, CALCULATE, time intelligence",
+          "Creating user-friendly, interactive dashboards with drill-throughs, bookmarks & custom visuals",
+          "Publishing reports to Power BI Service & automated data refreshes"
+        ]
+      }
+    ],
+    "tools": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Advanced Excel",
+      "Power BI",
+      "SQL / MySQL",
+      "Jupyter Notebook",
+      "Power Query",
+      "DAX",
+      "ChatGPT Code Interpreter"
+    ],
+    "projects": [
+      {
+        "title": "E-Commerce Sales & Revenue Power BI Dashboard",
+        "desc": "Build an executive dashboard with dynamic filtering by region, product category, and YoY profit margins using DAX."
+      },
+      {
+        "title": "Python Customer Churn & Segmentation Analysis",
+        "desc": "Clean real customer transaction data, perform exploratory data analysis (EDA), and visualize retention patterns using Pandas & Seaborn."
+      },
+      {
+        "title": "End-to-End SQL & Excel Financial Performance Report",
+        "desc": "Extract and aggregate multi-table database records using SQL queries and build an automated KPI reporting sheet in Excel."
+      }
+    ],
+    "careerOutcomes": [
+      "Data Analyst",
+      "Business Intelligence (BI) Analyst",
+      "MIS Executive & Reporting Analyst",
+      "Data Operations Associate",
+      "Market Research Analyst",
+      "Financial Data Analyst"
+    ],
+    "addOns": [
+      "Corporate Grooming & Executive Communication",
+      "Communicative English & Data Storytelling",
+      "Resume Crafting & GitHub Portfolio Setup",
+      "100% Placement Assistance & Technical Mock Interviews",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Classroom Training + 1:1 Lab Coding Workstation",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "12th Pass / Any Graduate (BA, BSc, BCom, BTech, BCA) / Working Professionals",
+      "batchSchedule": "Morning, Evening & Weekend Batches Available",
+      "labWorkstations": "1:1 Dedicated PC with Python & Power BI environments"
+    },
+    "faqs": [
+      {
+        "question": "Can non-technical or commerce/arts students learn Data Analysis?",
+        "answer": "Absolutely! We start with familiar tools like Microsoft Excel and gradually transition to beginner-friendly Python programming and SQL step-by-step."
+      },
+      {
+        "question": "What is the difference between Excel, SQL, and Power BI in this course?",
+        "answer": "Excel is for rapid analysis and calculations; SQL is for extracting large amounts of data from company databases; Python is for automation and complex statistics; and Power BI is for building interactive executive dashboards."
+      },
+      {
+        "question": "Will I get help building a portfolio for interviews?",
+        "answer": "Yes! You will build 6+ real-world projects hosted on GitHub and Power BI Web that you can showcase directly on your resume and LinkedIn profile."
+      },
+      {
+        "question": "What kind of salary and jobs can I expect after this diploma?",
+        "answer": "Freshers typically step into roles like Data Analyst, MIS Executive, or BI Analyst with strong starting packages and rapid career growth."
+      }
+    ]
+  },
+  {
+    "id": "web-design-development",
+    "number": "04",
+    "title": "Diploma in Web Design & Development",
+    "shortTitle": "Web Design & Development",
+    "category": "Web Development",
+    "categorySlug": "web-development",
+    "badge": "FLAGSHIP PROGRAM",
+    "duration": "12 Months",
+    "image": "/images/course-slide/Coding.png",
+    "heroSubtitle": "From your first webpage to building modern interactive web applications.",
+    "shortDesc": "A complete 12-month full-stack development curriculum mastering UI/UX design in Figma, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), ReactJS, PHP backend scripting, and MySQL database management.",
+    "whyThisCourse": [
+      {
+        "title": "True Full-Stack Journey",
+        "desc": "Master both client-side frontend (HTML, CSS, JS, React) and server-side backend (PHP, MySQL, REST APIs).",
+        "icon": "layers"
+      },
+      {
+        "title": "Modern React & JavaScript Ecosystem",
+        "desc": "Build reactive single-page applications with React components, hooks, virtual DOM, and async API integration.",
+        "icon": "code"
+      },
+      {
+        "title": "Figma UI/UX & Responsive CSS",
+        "desc": "Learn professional design workflows in Figma and transform prototypes into pixel-perfect Tailwind CSS interfaces.",
+        "icon": "layout"
+      },
+      {
+        "title": "Live Deployment & Git Hosting",
+        "desc": "Deploy live websites to cloud hosting, configure databases, and maintain code on GitHub.",
+        "icon": "globe"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "UI/UX Design & Professional Web Workflow",
+        "topics": [
+          "Fundamentals of UI/UX: Typography, color theory, wireframing & user journeys",
+          "Designing high-fidelity web prototypes & design systems in Figma",
+          "Web design workflow, modern development environments (VS Code, extensions, DevTools)",
+          "Artificial Intelligence tools for design ideation, code snippets & responsive layouts"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "HTML5, Semantic Structure & Modern Styling",
+        "topics": [
+          "HTML5 semantic structure, forms, validation, audio, video & accessibility (a11y)",
+          "CSS3 fundamentals: Box model, typography, flexbox, CSS Grid & keyframe animations",
+          "Mobile-first responsive web design & media queries across all screen sizes",
+          "Modern styling frameworks: Tailwind CSS utility architecture & Bootstrap 5"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "JavaScript (Core to Advanced ES6+)",
+        "topics": [
+          "JavaScript syntax, variables, data types, operators, conditionals & loops",
+          "Functions, scope, closures, arrays, objects & array methods (map, filter, reduce)",
+          "DOM manipulation, event listeners, form handling & dynamic user interfaces",
+          "Asynchronous JavaScript: Promises, async/await, Fetch API & JSON data parsing",
+          "Local storage, session storage, browser cookies & debugging techniques"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "ReactJS Component Architecture",
+        "topics": [
+          "Introduction to React, Node.js, npm & Vite build tooling",
+          "JSX syntax, component structure, props & prop drilling solutions",
+          "State management with useState, useEffect, useRef & custom hooks",
+          "Rendering dynamic lists, conditional UI rendering & form handling in React",
+          "Routing with React Router, SPA navigation & integrating REST APIs"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Backend Development with PHP & MySQL",
+        "topics": [
+          "PHP server-side programming fundamentals: Syntax, variables, loops & functions",
+          "Handling GET/POST requests, session management, cookies & user authentication",
+          "MySQL database architecture: Tables, schemas, primary keys & relationships",
+          "CRUD operations with PHP and PDO (Create, Read, Update, Delete)",
+          "Building secure RESTful API endpoints for frontend consumption"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Full-Stack Project, Git & Cloud Deployment",
+        "topics": [
+          "Version control with Git and collaborating on GitHub",
+          "Connecting React frontend to PHP/MySQL backend APIs",
+          "Website performance optimization, SEO best practices & lighthouse auditing",
+          "Deploying full-stack web applications to live servers and custom domain setup"
+        ]
+      }
+    ],
+    "tools": [
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Bootstrap 5",
+      "JavaScript (ES6+)",
+      "ReactJS",
+      "PHP",
+      "MySQL",
+      "Figma",
+      "Git / GitHub",
+      "VS Code",
+      "Postman"
+    ],
+    "projects": [
+      {
+        "title": "Interactive React E-Commerce Web App",
+        "desc": "Build a responsive web application with product filtering, shopping cart state management, checkout modal, and API data fetching."
+      },
+      {
+        "title": "Full-Stack Dynamic CMS & Blog System",
+        "desc": "Construct a complete PHP & MySQL backend with an admin portal, user authentication, rich text publishing, and comment system."
+      },
+      {
+        "title": "Live Personal Developer Portfolio",
+        "desc": "Design and deploy your custom developer portfolio on GitHub Pages / Vercel with smooth animations and interactive project demos."
+      }
+    ],
+    "careerOutcomes": [
+      "Frontend Developer",
+      "Full-Stack Web Developer",
+      "UI/UX & Web Designer",
+      "ReactJS Developer",
+      "PHP / Web Application Developer",
+      "Freelance Web Designer"
+    ],
+    "addOns": [
+      "Corporate Grooming & Technical Interview Preparation",
+      "Communicative English & Client Communication",
+      "Live Portfolio Showcase & Resume Building",
+      "100% Placement Guidance & Mock Coding Tests",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Classroom Training + 1:1 Lab Coding Workstation",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "12th Pass / College Students / Graduates / Aspiring Developers",
+      "batchSchedule": "Weekday & Weekend Options Available",
+      "labWorkstations": "1:1 Dedicated PC with Full Development Toolchains"
+    },
+    "faqs": [
+      {
+        "question": "Do I need a science or engineering background to become a web developer?",
+        "answer": "No! Web development requires logical thinking and practice. Anyone from any academic background (Arts, Commerce, Science) can successfully learn and build web applications."
+      },
+      {
+        "question": "Will we build real websites and host them online?",
+        "answer": "Yes! You will create live websites from scratch and deploy them on GitHub and live web servers that you can show directly to employers."
+      },
+      {
+        "question": "Does this course cover modern libraries like React and Tailwind CSS?",
+        "answer": "Yes, we teach current industry standards including Tailwind CSS for rapid styling, modern ES6+ JavaScript, and ReactJS for single-page applications."
+      },
+      {
+        "question": "How does WeLearn Academy assist with web development job placements?",
+        "answer": "We assist students in creating a polished GitHub profile, hosting real projects, conducting mock technical coding rounds, and connecting with tech companies and agencies."
+      }
+    ]
+  },
+  {
+    "id": "financial-accounting",
+    "number": "05",
+    "title": "Diploma in Financial Accounting",
+    "shortTitle": "Financial Accounting",
+    "category": "Finance & Taxation",
+    "categorySlug": "finance-taxation",
+    "badge": "CAREER ESSENTIAL",
+    "duration": "12 Months",
+    "image": "/images/course-slide/Accounting.png",
+    "heroSubtitle": "Master practical accounting with TallyPrime, GST and modern business tools.",
+    "shortDesc": "A 12-month professional diploma mastering accounting principles, financial statement finalization, TallyPrime ERP, GST accounting, Bank Reconciliation (BRS), E-Way Bills, corporate payroll, and Advanced Excel.",
+    "whyThisCourse": [
+      {
+        "title": "TallyPrime & GST Hands-on",
+        "desc": "Master the latest TallyPrime software with live company voucher entries, GST billing, inventory, and ledger finalization.",
+        "icon": "credit-card"
+      },
+      {
+        "title": "Complete Accounting Cycle",
+        "desc": "Learn how to prepare Profit & Loss statements, Balance Sheets, Trial Balances, and adjustment entries from scratch.",
+        "icon": "book-open"
+      },
+      {
+        "title": "Corporate Compliance & Payroll",
+        "desc": "Covers salary slip generation, employee attendance registers, EPF, ESI, TDS calculation, and compliance procedures.",
+        "icon": "users"
+      },
+      {
+        "title": "High Employability in Every Business",
+        "desc": "Every business, firm, and retail company needs certified accountants. Enjoy high job demand and quick placement.",
+        "icon": "briefcase"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer Fundamentals, Office & Cloud Tools",
+        "topics": [
+          "Computer fundamentals, Windows operating system & file security",
+          "Microsoft Office suite: Word, Excel & PowerPoint for accounting documentation",
+          "Google Workspace: Cloud spreadsheets, invoice templates & data sharing",
+          "Artificial Intelligence tools for automated spreadsheet formulas & email correspondence"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Accounting Principles & Accounting Cycle",
+        "topics": [
+          "Introduction to accounting concepts, conventions, golden rules & double entry system",
+          "Journal entries, ledger posting, cash book maintenance & subsidiary books",
+          "Trial balance preparation, rectification of errors & bank reconciliation statements (BRS)",
+          "Depreciation accounting: Straight Line Method (SLM) & Written Down Value (WDV)"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Financial Statement Finalization & Adjustments",
+        "topics": [
+          "Preparation of Trading Account, Profit & Loss Account & Balance Sheet",
+          "Year-end adjustment entries: Outstanding expenses, prepaid income, bad debts & reserves",
+          "Inventory valuation methods (FIFO, Weighted Average) & stock registers",
+          "Ratio analysis, cash flow analysis & balance sheet health interpretation"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Computerized Accounting with TallyPrime",
+        "topics": [
+          "Company creation, chart of accounts, group hierarchy & ledger configuration in TallyPrime",
+          "Voucher entry: Payment, Receipt, Journal, Contra, Sales, Purchase & Credit/Debit Notes",
+          "Inventory management in TallyPrime: Stock items, units of measure, godowns & batch tracking",
+          "Bank reconciliation in TallyPrime & automated bank statement import",
+          "Security control, user permissions, audit trail & Tally data backup/restore"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Financial Accounting with GST & E-Way Bill",
+        "topics": [
+          "Goods & Services Tax (GST) overview: CGST, SGST, IGST, UTGST & HSN/SAC codes",
+          "GST invoice generation, tax calculations & reverse charge mechanism (RCM)",
+          "Input Tax Credit (ITC) rules, eligibility, set-off & reconciliation",
+          "Generating and managing E-Way Bills & e-Invoicing compliance in TallyPrime",
+          "GST return filing basics (GSTR-1, GSTR-3B) and tax liability payments"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Corporate Accounting & Payroll Management",
+        "topics": [
+          "Advanced Excel for accountants: Pivot tables, VLOOKUP/XLOOKUP, financial modeling",
+          "Payroll management: Employee master, salary structures, deductions & payslip generation",
+          "Statutory deductions: EPF, ESI, Professional Tax (PTax) & TDS calculation on salaries",
+          "Corporate accounting case studies, practical ledger audits & business reporting"
+        ]
+      }
+    ],
+    "tools": [
+      "TallyPrime",
+      "Advanced Excel",
+      "GST Portal",
+      "E-Way Bill Portal",
+      "Microsoft Office",
+      "Google Workspace",
+      "Income Tax Portal",
+      "TRACES (TDS)"
+    ],
+    "projects": [
+      {
+        "title": "Full Annual Company Finalization in TallyPrime",
+        "desc": "Set up a full corporate company profile, record 100+ multi-month business transactions, perform BRS, and finalize the annual Balance Sheet."
+      },
+      {
+        "title": "Automated Corporate Payroll & Payslip Generator",
+        "desc": "Design an automated payroll tracker in Excel with automated PF, ESI, and PTax calculations for a 50-employee firm."
+      },
+      {
+        "title": "GST Invoicing & Reconciliation Simulation",
+        "desc": "Process complex GST invoices with multi-state supply, compute Input Tax Credit (ITC), and prepare GSTR-3B reconciliation tables."
+      }
+    ],
+    "careerOutcomes": [
+      "Senior / Junior Accountant",
+      "TallyPrime Operator",
+      "Accounts Executive",
+      "GST Billing & Compliance Associate",
+      "Payroll Executive",
+      "Audit Assistant"
+    ],
+    "addOns": [
+      "Corporate Grooming & Business Etiquette",
+      "Communicative English & Corporate Communication",
+      "1:1 Lab Workstation for Tally Practice",
+      "100% Placement Support & Direct Interview Referrals",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Classroom Training + 1:1 Tally Lab Practice",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "12th Pass / Commerce & Non-Commerce Students / Working Accountants",
+      "batchSchedule": "Morning, Evening & Weekend Batches Available",
+      "labWorkstations": "1:1 Dedicated PC with Licensed TallyPrime & Excel"
+    },
+    "faqs": [
+      {
+        "question": "Can students without a commerce background enroll in this course?",
+        "answer": "Yes! We teach accounting fundamentals from scratch, including debit-credit rules, ledger posting, and balance sheet preparation in an easy-to-understand manner."
+      },
+      {
+        "question": "Do we get hands-on practical training on TallyPrime?",
+        "answer": "Yes, every student gets an individual computer workstation with TallyPrime to practice real company data, voucher entries, and GST adjustments."
+      },
+      {
+        "question": "Is GST return filing and E-Way bill generation covered?",
+        "answer": "Yes! The course covers practical GST invoice creation, Input Tax Credit (ITC) reconciliation, E-Way bills, and return filing workflows."
+      },
+      {
+        "question": "What is the job placement assistance for accounting graduates?",
+        "answer": "We have tie-ups with local businesses, chartered accountant firms, and corporate offices, providing interview opportunities and resume grooming."
+      }
+    ]
+  },
+  {
+    "id": "taxation-audit",
+    "number": "06",
+    "title": "Diploma in Taxation & Audit",
+    "shortTitle": "Taxation & Audit",
+    "category": "Finance & Taxation",
+    "categorySlug": "finance-taxation",
+    "badge": "PROFESSIONAL SPECIALIZATION",
+    "duration": "12 Months",
+    "image": "/images/web-finance.png",
+    "heroSubtitle": "Build practical knowledge of Income Tax, GST, TDS, TCS, EPFO, ESIC and Audit.",
+    "shortDesc": "An advanced 12-month professional diploma designed for serious tax practitioners, covering Income Tax Return (ITR) filing, GST compliance, TDS/TCS, Balance Sheet analysis, Professional Tax, EPFO, ESIC, and statutory audit procedures.",
+    "whyThisCourse": [
+      {
+        "title": "Comprehensive Direct & Indirect Tax",
+        "desc": "Master both Income Tax (Direct Tax) and GST (Indirect Tax) compliance, calculation, and government portal return filings.",
+        "icon": "file-text"
+      },
+      {
+        "title": "TDS, TCS & Statutory Payroll Laws",
+        "desc": "Hands-on mastery of TDS returns (24Q, 26Q), TCS provisions, TRACES portal, EPFO, ESIC, and Professional Tax compliance.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Practical Audit & Balance Sheet Analysis",
+        "desc": "Learn audit documentation, vouching, verification, internal control evaluation, and drafting formal audit reports.",
+        "icon": "check-circle"
+      },
+      {
+        "title": "High-Income Career / Independent Practice",
+        "desc": "Ideal for stepping into CA firms, tax consultancies, corporate finance departments, or launching your own tax filing practice.",
+        "icon": "trending-up"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Income Tax Law & Computation of Total Income",
+        "topics": [
+          "Basic concepts of Income Tax Act 1961: Residential status, heads of income & tax slabs",
+          "Income from Salaries, House Property, Profits & Gains from Business/Profession (PGBP)",
+          "Capital Gains (Short Term & Long Term) & Income from Other Sources",
+          "Deductions under Chapter VI-A (Section 80C, 80D, 80G, 80TTA, 80TTB, etc.)",
+          "Computation of total taxable income & net tax liability calculation"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Income Tax Return (ITR) Preparation & E-Filing",
+        "topics": [
+          "Understanding ITR forms: ITR-1 (Sahaj), ITR-2, ITR-3, ITR-4 (Sugam)",
+          "Step-by-step practical e-filing on the government Income Tax e-Filing Portal",
+          "Verification of AIS (Annual Information Statement) & Form 26AS",
+          "Filing revised returns, handling tax notices, e-Verification & income tax refunds"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "GST Laws, Registration & Portal Return Compliance",
+        "topics": [
+          "GST framework, taxable events, place of supply & time of supply rules",
+          "New GST registration process for individuals, proprietorships, partnerships & companies",
+          "GST Return preparation and filing: GSTR-1, GSTR-3B, GSTR-4 (Composition), GSTR-9 (Annual)",
+          "Input Tax Credit (ITC) matching with GSTR-2B, reversals & handling GST mismatch notices"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "TDS, TCS Concepts & TRACES Compliance",
+        "topics": [
+          "TDS provisions: Section 192 (Salary), 194C (Contractor), 194J (Professional), 194I (Rent), 194Q",
+          "TCS provisions: Sale of goods, vehicle purchase & foreign remittances",
+          "TDS challan payments (ITNS 281) & preparation of quarterly returns (Form 24Q, 26Q, 27Q)",
+          "Using TRACES portal: Downloading Form 16, Form 16A, generating TDS certificates & corrections"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Corporate Compliance: EPFO, ESIC & Professional Tax",
+        "topics": [
+          "Professional Tax (PTax) registration, slab structures, monthly deduction & return filing",
+          "Employees' Provident Fund (EPFO): Registration, UAN creation, monthly ECR filing & challan generation",
+          "Employees' State Insurance (ESIC): Contribution calculation, monthly return & online portal compliance",
+          "Statutory registers maintenance and labor law audit preparedness"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Balance Sheet Analysis, Audit Concepts & Procedures",
+        "topics": [
+          "Balance sheet preparation, analysis, ratio evaluation & financial health interpretation",
+          "Audit concepts: Internal audit, statutory audit, tax audit under Section 44AB",
+          "Audit procedures: Vouching, verification of assets & liabilities, sampling & audit working papers",
+          "Audit reports: Clean, qualified, adverse reports & statutory disclosures",
+          "Concepts of Capital Markets, financial instruments & investment tax planning"
+        ]
+      }
+    ],
+    "tools": [
+      "Income Tax E-Filing Portal",
+      "GST Portal",
+      "TRACES Portal",
+      "EPFO Unified Portal",
+      "ESIC Portal",
+      "TallyPrime",
+      "Advanced Excel",
+      "Tax Calculation Software"
+    ],
+    "projects": [
+      {
+        "title": "Comprehensive Individual & Business ITR Filing Case Study",
+        "desc": "Compute taxable income from salary, house property, and capital gains, cross-verify with Form 26AS/AIS, and prepare ITR-1 and ITR-2."
+      },
+      {
+        "title": "Live GST Filing & ITC Reconciliation Simulation",
+        "desc": "Reconcile purchase register with GSTR-2B, compute eligible Input Tax Credit, and prepare GSTR-1 and GSTR-3B filings."
+      },
+      {
+        "title": "Quarterly TDS & TRACES Certificate Filing",
+        "desc": "Calculate TDS deductions across vendor payments, generate ITNS 281 challans, prepare Form 26Q, and generate Form 16A on TRACES."
+      }
+    ],
+    "careerOutcomes": [
+      "Tax Consultant / Tax Practitioner",
+      "GST & TDS Executive",
+      "Senior Accounts & Audit Associate",
+      "Statutory Compliance Specialist",
+      "Finance Executive in CA / Corporate Firms",
+      "Independent Tax Return Preparer (TRP)"
+    ],
+    "addOns": [
+      "Corporate Grooming & Client Advisory Skills",
+      "Communicative English & Formal Email Drafting",
+      "1:1 Lab Workstation with Live Govt Portals Practice",
+      "100% Placement Guidance & CA Firm Referrals",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Classroom Training + Live Govt Portal Simulations",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "B.Com / M.Com / BBA / MBA Finance / Working Accountants / Career Switchers",
+      "batchSchedule": "Weekday & Weekend Professional Batches Available",
+      "labWorkstations": "1:1 Dedicated PC with Internet Access to Government Portals"
+    },
+    "faqs": [
+      {
+        "question": "Can I start my own tax consultation practice after this course?",
+        "answer": "Yes! This diploma is designed with practical portal workflows, enabling you to file ITRs, GST returns, TDS returns, and trade licenses independently for clients."
+      },
+      {
+        "question": "Does the course cover the latest tax changes and new vs old tax regime?",
+        "answer": "Yes, we regularly update the curriculum to reflect current Finance Act amendments, updated tax slabs, new vs old regime comparisons, and portal changes."
+      },
+      {
+        "question": "Is practical training on TRACES, EPFO, and ESIC portals included?",
+        "answer": "Yes! You will get direct exposure to generating challans, calculating ECR, filing quarterly TDS returns, and downloading Form 16/16A."
+      },
+      {
+        "question": "What are the job opportunities after completing this Diploma in Taxation & Audit?",
+        "answer": "Graduates work as Tax Executives, Audit Assistants in Chartered Accountant firms, Compliance Officers in corporate businesses, or independent tax advisors."
+      }
+    ]
+  },
+  {
+    "id": "hardware-networking-server",
+    "number": "07",
+    "title": "Diploma in Hardware, Networking & Server Administration",
+    "shortTitle": "Hardware, Networking & Server",
+    "category": "IT Infrastructure",
+    "categorySlug": "it-infrastructure",
+    "badge": "CORE IT INFRASTRUCTURE",
+    "duration": "12 Months",
+    "image": "/images/course-slide/computer.png",
+    "heroSubtitle": "Learn to build, troubleshoot, secure and manage modern IT infrastructure.",
+    "shortDesc": "A complete 12-month hands-on IT infrastructure diploma covering PC assembly/troubleshooting, LAN/WAN networking, IP addressing, routers, switches, firewalls, network security, and Windows Server administration (Active Directory, DNS, DHCP, virtualization).",
+    "whyThisCourse": [
+      {
+        "title": "100% Practical Hardware Lab",
+        "desc": "Hands-on assembly, disassembly, component testing, SMPS, CPU, RAM, NVMe installation, and BIOS/UEFI setup.",
+        "icon": "hard-drive"
+      },
+      {
+        "title": "Enterprise Networking Mastery",
+        "desc": "Configure routers, switches, access points, VLANs, subnetting, cabling, and troubleshoot real network outages.",
+        "icon": "wifi"
+      },
+      {
+        "title": "Windows Server & Active Directory",
+        "desc": "Install and administer Windows Server, Active Directory Domain Services, Group Policies, DNS, DHCP, and user permissions.",
+        "icon": "server"
+      },
+      {
+        "title": "High Demand Across All Industries",
+        "desc": "Every school, college, hospital, bank, and IT office requires dedicated hardware, network, and system administrators.",
+        "icon": "shield"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer Hardware Architecture & Component Mastery",
+        "topics": [
+          "Motherboards, chipset architectures, connectors, form factors & power supply (SMPS) testing",
+          "CPU generations, multi-core architecture, RAM types (DDR4/DDR5), buses & clock speed optimization",
+          "Storage technologies: HDD, SATA SSD, NVMe M.2 SSD, interfaces & RAID configurations (RAID 0, 1, 5, 10)",
+          "PATA, IDE, SATA, SCSI interfaces, expansion cards & clean cable management",
+          "Complete hands-on PC assembly, disassembly, thermal paste application & hardware testing"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "BIOS/UEFI, OS Installation & Hardware Troubleshooting",
+        "topics": [
+          "BIOS / UEFI firmware setup, boot priorities, secure boot & overclocking basics",
+          "Disk partitioning: MBR vs GPT partition styles, NTFS, FAT32, exFAT file systems",
+          "Operating system installation: Windows 10/11, Linux distributions & dual-boot configurations",
+          "Driver installation, firmware updates, system restore, image backups & disk cloning",
+          "Diagnosing & troubleshooting hardware problems: Beep codes, BSOD (Blue Screen), overheating & preventive maintenance"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Networking Fundamentals & Protocols",
+        "topics": [
+          "Network types: LAN, MAN, WAN, PAN, WLAN, network topologies (Star, Mesh, Hybrid)",
+          "OSI 7-Layer Reference Model and TCP/IP protocol suite in-depth",
+          "Network transmission media: UTP/STP Cat6 cabling, RJ45 crimping, fiber optics & color coding",
+          "Network hardware: NICs, hubs, managed switches, routers, modems & wireless access points",
+          "Network services: File sharing, network printer sharing & remote desktop administration"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "IP Addressing, Subnetting & Network Configuration",
+        "topics": [
+          "IPv4 addressing classes, public vs private IPs, CIDR notation & subnetting calculations",
+          "IPv6 addressing overview and coexistence",
+          "Router & Wi-Fi Access Point configuration: SSID, WPA3 security, port forwarding & MAC filtering",
+          "Virtual LANs (VLAN) configuration, inter-VLAN routing & switch port security",
+          "Network diagnostics: Ping, Tracert, Netstat, Nslookup, ARP, IPConfig & Wireshark packet capture"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Network Security, Firewalls & Cyber Hygiene",
+        "topics": [
+          "Foundations of network security, cyber threat landscape & attack vectors (DoS, DDoS, MITM, Phishing)",
+          "Firewall configuration, inbound/outbound rules, NAT & proxy servers",
+          "Securing wireless networks, VPN (Virtual Private Network) configuration & remote access",
+          "Antivirus deployment, patch management, endpoint protection & network auditing"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Enterprise Server Administration & Virtualization",
+        "topics": [
+          "Windows Server installation, roles, features & Server Manager overview",
+          "Active Directory Domain Services (AD DS): Domain Controller promotion, domain trusts",
+          "User & group management, Organizational Units (OUs) & Group Policy Objects (GPOs)",
+          "Configuring essential server roles: DNS Server, DHCP Server scope configuration & IIS Web Server",
+          "Virtualization with Hyper-V / VMware Workstation: Creating and managing virtual machines",
+          "Server backup, disaster recovery planning, RAID rebuilds & system monitoring"
+        ]
+      }
+    ],
+    "tools": [
+      "Windows Server",
+      "Active Directory",
+      "Hyper-V / VMware",
+      "Wireshark",
+      "Cisco Packet Tracer",
+      "Crimping Tools & LAN Testers",
+      "PuTTY / SSH",
+      "Windows 11 / Linux",
+      "DNS / DHCP Management"
+    ],
+    "projects": [
+      {
+        "title": "Custom PC Build & Hardware Benchmark Validation",
+        "desc": "Assemble a high-performance computer from individual components, configure UEFI BIOS, install multi-boot OS, and perform stress testing."
+      },
+      {
+        "title": "Enterprise Office LAN & Wi-Fi Deployment",
+        "desc": "Crimp network cables, set up managed switch with VLANs, configure Wi-Fi access points with guest isolation, and implement firewall rules."
+      },
+      {
+        "title": "Windows Server Domain Controller & GPO Architecture",
+        "desc": "Deploy a full Windows Server Domain Controller, create user hierarchy, set up DHCP/DNS, and enforce enterprise-wide security policies using GPOs."
+      }
+    ],
+    "careerOutcomes": [
+      "Hardware & Desktop Support Engineer",
+      "Network Administrator / Support Engineer",
+      "System Administrator (Windows Server)",
+      "IT Infrastructure Support Specialist",
+      "Data Center & Lab Technician",
+      "Field Service & IT Support Engineer"
+    ],
+    "addOns": [
+      "Corporate Grooming & IT Helpdesk Communication",
+      "Communicative English & Client Troubleshooting",
+      "Hands-on Physical Hardware & Crimping Lab",
+      "100% Placement Assistance & Technical Mock Interviews",
+      "ISO 9001:2015 & E-MAX INDIA Certified Diploma"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Physical Hardware Lab + Networking Simulators",
+      "certification": "ISO 9001:2015 & E-MAX INDIA Certified Professional Diploma",
+      "eligibility": "10th / 12th Pass / IT Aspirants / Science & Non-Science Graduates",
+      "batchSchedule": "Weekday & Weekend Batches Available",
+      "labWorkstations": "1:1 Dedicated PC + Disassembled Hardware Lab Kits"
+    },
+    "faqs": [
+      {
+        "question": "Is this course completely practical?",
+        "answer": "Yes! Over 80% of class time is spent in our physical hardware and networking lab assembling components, crimping cables, configuring routers, and setting up servers."
+      },
+      {
+        "question": "Will I learn Windows Server and Active Directory?",
+        "answer": "Yes! You will learn how to install Windows Server, promote it to a Domain Controller, configure Active Directory, manage users, and deploy Group Policies."
+      },
+      {
+        "question": "Can I prepare for certifications like CompTIA A+, Network+, or CCNA?",
+        "answer": "Yes! The curriculum closely aligns with international certification frameworks including CompTIA A+, CompTIA Network+, and Microsoft Server administration."
+      },
+      {
+        "question": "What kind of jobs are available after completing this diploma?",
+        "answer": "Graduates step into roles such as Desktop Support Engineer, Network Technician, System Administrator, and IT Infrastructure Support Specialist."
+      }
+    ]
+  },
+  {
+    "id": "ai-career-growth",
+    "number": "08",
+    "title": "AI Career Growth & Business Automation Program",
+    "shortTitle": "AI Career Growth & Automation",
+    "category": "AI & Automation",
+    "categorySlug": "ai-automation",
+    "badge": "HIGH DEMAND 2026",
+    "duration": "6 Months Intensive",
+    "image": "/images/banner_4_ai_robotics.png",
+    "heroSubtitle": "Learn AI. Build Workflows. Automate Business. Accelerate Your Career.",
+    "shortDesc": "An intensive 6-month flagship program mastering generative AI models, advanced prompt engineering, n8n workflow automations, autonomous AI agents, AI-generated websites, content marketing pipelines, and personal branding.",
+    "whyThisCourse": [
+      {
+        "title": "Master 18+ Next-Gen AI Platforms",
+        "desc": "Get hands-on mastery of ChatGPT, Gemini, Claude, NotebookLM, Google AI Studio, Perplexity, Canva AI, Gamma, and more.",
+        "icon": "cpu"
+      },
+      {
+        "title": "No-Code & Low-Code n8n Automation",
+        "desc": "Build automated business workflows that connect CRM, lead capture, email, WhatsApp, and AI processing without writing complex code.",
+        "icon": "zap"
+      },
+      {
+        "title": "Deploy Autonomous AI Agents",
+        "desc": "Create autonomous multi-step AI agents that perform web research, market analysis, and customer query handling.",
+        "icon": "bot"
+      },
+      {
+        "title": "Verifiable Live AI Portfolio",
+        "desc": "Graduate with 5+ live automation projects, reusable prompt libraries, and an optimized LinkedIn profile ready for remote roles.",
+        "icon": "globe"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer Fundamentals, Digital Productivity & AI Foundations",
+        "topics": [
+          "Digital productivity & modern workplace technologies",
+          "Understanding Artificial Intelligence: LLMs, neural models, tokens & context windows",
+          "Landscape of AI tools: Text, image, audio, video, code & workflow automation",
+          "Ethics, data privacy & safe AI adoption in professional environments"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Advanced Prompt Engineering & Frameworks",
+        "topics": [
+          "Foundational prompt engineering: Zero-shot, few-shot, chain-of-thought (CoT) & role-based prompting",
+          "Constructing reusable enterprise prompt libraries & custom system instructions",
+          "Mastering leading LLMs: OpenAI ChatGPT, Google Gemini Pro, Anthropic Claude 3.5 & DeepSeek",
+          "Research and synthesis using NotebookLM, Perplexity AI & Google AI Studio"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "AI Content Creation, Media & Automated Workflows",
+        "topics": [
+          "AI-assisted content creation: Drafting articles, viral social hooks & automated content calendars",
+          "AI graphic design: Canva AI, Adobe Express AI & Midjourney prompt generation",
+          "AI video & audio production: CapCut AI, ElevenLabs voice cloning & Suno AI sound generation",
+          "Multi-modal AI workflows: Combining text, image, and speech generation for marketing"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "AI-Generated Websites & Rapid Marketing Systems",
+        "topics": [
+          "Building instant landing pages and websites with Lovable, Gamma AI, Durable & v0",
+          "AI-powered SEO, copywriting & pitch deck generation in seconds with Gamma",
+          "Integrating contact forms, analytics & lead capture systems",
+          "Rapid prototyping and validation of new business ideas using AI tools"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Business Process Automation with n8n",
+        "topics": [
+          "Core automation concepts: Triggers, actions, webhooks, nodes & data routing",
+          "Setting up and mastering n8n workflow automation platform",
+          "Automated lead generation: Capturing leads from web forms to Google Sheets & WhatsApp",
+          "Connecting AI models (OpenAI/Gemini nodes) inside n8n workflows for automated summarization",
+          "Customer relationship management (CRM) updates and automated email sequences"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Autonomous AI Agents, Portfolio & Personal Branding",
+        "topics": [
+          "Building autonomous multi-step AI agents that execute research and generate deliverables",
+          "Practical business automation solutions for agencies, e-commerce & corporate teams",
+          "Building a live, verifiable AI portfolio to showcase to global remote employers",
+          "LinkedIn optimization, resume transformation & high-ticket freelancing strategies"
+        ]
+      }
+    ],
+    "tools": [
+      "ChatGPT",
+      "Gemini",
+      "Claude",
+      "NotebookLM",
+      "Google AI Studio",
+      "Perplexity AI",
+      "n8n",
+      "Lovable",
+      "Gamma AI",
+      "Canva AI",
+      "Adobe Express AI",
+      "ElevenLabs",
+      "CapCut AI",
+      "DeepSeek",
+      "Antigravity"
+    ],
+    "projects": [
+      {
+        "title": "End-to-End Automated Lead Intake & CRM Pipeline in n8n",
+        "desc": "Build an n8n workflow that captures website inquiries, enriches lead data using Claude AI, logs them into a CRM, and sends instant personalized WhatsApp confirmations."
+      },
+      {
+        "title": "Autonomous AI Market Research & Content Engine",
+        "desc": "Construct an AI workflow that scans competitor websites, summarizes industry news, generates a 7-day social content calendar, and produces creative banners."
+      },
+      {
+        "title": "AI-Generated Landing Page & Pitch Deck Showcase",
+        "desc": "Build a responsive product website and executive pitch presentation using AI platforms, hosted live with custom domain branding."
+      }
+    ],
+    "careerOutcomes": [
+      "AI Automation Consultant",
+      "AI Workflow Specialist",
+      "Prompt Engineer / AI Strategist",
+      "Business Operations & Automation Lead",
+      "Digital Transformation Associate",
+      "High-Income AI Freelancer"
+    ],
+    "addOns": [
+      "Corporate Grooming & Executive Mindset",
+      "Communicative English & Global Client Pitching",
+      "Interview Preparations & Mock Remote Interviews",
+      "1:1 Lab Workstation & Cloud Platform Access",
+      "Executive Certificate in Applied AI & Business Automation"
+    ],
+    "details": {
+      "duration": "6 Months Intensive",
+      "mode": "Classroom Training + Live Workflow Labs",
+      "certification": "Executive Certificate in Applied AI & Business Automation",
+      "eligibility": "Graduates / Professionals / Freelancers / Entrepreneurs / Tech Enthusiasts",
+      "batchSchedule": "Weekday & Weekend Executive Batches Available",
+      "labWorkstations": "1:1 Dedicated PC with High-Speed Cloud & AI Tool Access"
+    },
+    "faqs": [
+      {
+        "question": "Do I need coding experience to learn AI and n8n automation?",
+        "answer": "No coding background is needed. We focus on modern no-code/low-code platforms like n8n, prompt engineering, and visual automation interfaces."
+      },
+      {
+        "question": "How will this program help my current career or business?",
+        "answer": "You will learn how to automate repetitive tasks, draft client proposals in seconds, build lead funnels, and perform the work of a 5-person team using AI agents."
+      },
+      {
+        "question": "What tools and software will be provided during the training?",
+        "answer": "You will get hands-on access to 18+ next-generation AI platforms including ChatGPT, Gemini, Claude, NotebookLM, n8n, Gamma, Lovable, and Canva AI."
+      },
+      {
+        "question": "Can I work for remote global clients after this course?",
+        "answer": "Yes! The program includes a dedicated module on international freelancing, building an AI portfolio, and optimizing your LinkedIn profile for global remote opportunities."
+      }
+    ]
+  },
+  {
+    "id": "corporate-grooming",
+    "number": "09",
+    "title": "Corporate Grooming & Leadership",
+    "shortTitle": "Corporate Grooming",
+    "category": "Corporate Grooming",
+    "categorySlug": "corporate-grooming",
+    "badge": "EXECUTIVE PRESENCE",
+    "duration": "12 Months Program",
+    "image": "/images/banner_6_corporate_grooming.png",
+    "heroSubtitle": "Build the confidence, communication and professional mindset to succeed in the workplace.",
+    "shortDesc": "An executive soft-skills and leadership transformation program refining personality development, communicative English, public speaking, negotiation frameworks, psychophysical efficiency, and business strategy.",
+    "whyThisCourse": [
+      {
+        "title": "Executive Presence & Confidence",
+        "desc": "Develop unshakeable self-belief, executive body language, positive attitude, and professional boardroom presentation skills.",
+        "icon": "user-check"
+      },
+      {
+        "title": "Advanced Communicative English",
+        "desc": "Speak fluent, polished business English; draft persuasive emails, client proposals, and deliver high-impact presentations.",
+        "icon": "message-circle"
+      },
+      {
+        "title": "12+ Proven Management Frameworks",
+        "desc": "Master world-class productivity models: Ikigai, SWOT, Pareto 80/20, Pomodoro, Eisenhower Matrix, and Harvard Negotiation.",
+        "icon": "compass"
+      },
+      {
+        "title": "Mind Reprogramming & Flow State",
+        "desc": "Techniques based on Cognitive Behavioral principles to overcome procrastination, handle stress, and maintain peak focus.",
+        "icon": "activity"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Personality & Attitude Development",
+        "topics": [
+          "Self-awareness, emotional intelligence & developing a growth mindset",
+          "Overcoming stage fear, imposter syndrome & building natural confidence",
+          "Professional self-grooming, corporate dress codes & non-verbal body language",
+          "Goal-setting, personal accountability & daily consistency habits"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Advanced Communicative English & Business Communication",
+        "topics": [
+          "Spoken English fluency drills, pronunciation & voice modulation",
+          "Executive email etiquette, formal business letters & proposal writing",
+          "Active listening, interpersonal conversational agility & empathy in communication",
+          "Handling difficult conversations, conflict resolution & constructive feedback"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Public Speaking, Presentations & Interview Skills",
+        "topics": [
+          "Structuring impactful presentations using the 3-Act narrative framework",
+          "Slide design, body language on stage & engaging live audiences",
+          "Mastering HR and technical interview rounds with the STAR storytelling method",
+          "Mock interview rehearsals under real pressure with recorded video feedback"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Sales Psychology, Strategic Thinking & Negotiation",
+        "topics": [
+          "Sales psychology: Understanding customer buying motives & building rapport",
+          "The FAB Selling Technique: Features, Advantages & Benefits value articulation",
+          "The Harvard Negotiation Model: Principled negotiation for win-win outcomes",
+          "Objection handling, closing deals & long-term client relationship management"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Productivity Frameworks & Time Management",
+        "topics": [
+          "Ikigai alignment: Connecting passion, vocation, profession & mission",
+          "SWOT Analysis: Personal and organizational strategic evaluation",
+          "The Pareto Principle (80/20 Rule): Maximizing vital high-leverage outputs",
+          "The Eisenhower Matrix: Categorizing urgent vs important priorities",
+          "The Pomodoro Technique, Flow Theory & elimination of digital distractions"
+        ]
+      },
+      {
+        "module": "Module 6",
+        "title": "Mind Reprogramming & Psychophysical Efficiency",
+        "topics": [
+          "Cognitive Behavioral Techniques (CBT) for stress immunity & mental resilience",
+          "Flowstate & effective study/learning acceleration techniques",
+          "The Kaizen philosophy: Achieving 1% daily incremental improvement",
+          "The SCAMPER technique & creative problem-solving drills",
+          "The Five Sibling Technique for root-cause analysis and executive decision-making"
+        ]
+      }
+    ],
+    "tools": [
+      "Ikigai Framework",
+      "SWOT Analysis",
+      "Pareto 80/20",
+      "Eisenhower Matrix",
+      "Harvard Negotiation",
+      "STAR Interview Method",
+      "FAB Selling Technique",
+      "Kaizen",
+      "SCAMPER",
+      "CBT Mindset"
+    ],
+    "projects": [
+      {
+        "title": "Live 10-Minute Executive Presentation & Panel Defense",
+        "desc": "Prepare and deliver a structured corporate pitch to a live panel, with evaluation on vocal clarity, body language, and slide design."
+      },
+      {
+        "title": "Harvard Negotiation & Conflict Resolution Simulation",
+        "desc": "Participate in real-time role-playing business negotiations, applying principled negotiation strategies to reach win-win agreements."
+      },
+      {
+        "title": "Personal Ikigai & 5-Year Career Strategic Roadmap",
+        "desc": "Conduct a comprehensive SWOT analysis, align career goals with Ikigai principles, and build a time-managed productivity plan."
+      }
+    ],
+    "careerOutcomes": [
+      "Corporate Team Lead / Manager",
+      "Client Relationship & Account Manager",
+      "Business Development Executive",
+      "Human Resource (HR) & Talent Associate",
+      "Public Relations & Communications Specialist",
+      "Confident Interview Candidate for Top MNCs"
+    ],
+    "addOns": [
+      "1:1 Personal Mentoring with Senior Faculty",
+      "Live Video-Recorded Mock Interview Sessions",
+      "Digital Study Materials & Framework Worksheets",
+      "Lifelong Support & Alumni Networking",
+      "Executive Certificate in Corporate Leadership & Soft Skills"
+    ],
+    "details": {
+      "duration": "12 Months Program",
+      "mode": "Interactive Workshops + Public Speaking Drills",
+      "certification": "Executive Certificate in Corporate Leadership & Soft Skills",
+      "eligibility": "Job Seekers / Fresh Graduates / Working Professionals / Team Leads",
+      "batchSchedule": "Weekend & Evening Interactive Sessions",
+      "labWorkstations": "Presentation Stage + Multimedia Audio-Visual Classroom"
+    },
+    "faqs": [
+      {
+        "question": "Can this course help me overcome stage fear and nervousness?",
+        "answer": "Yes! Every student participates in weekly public speaking drills, impromptu speeches, and recorded presentation sessions that steadily build confidence."
+      },
+      {
+        "question": "How will communicative English be improved?",
+        "answer": "We focus on real conversational English through debate, group discussions, email drafting exercises, and vocabulary enrichment."
+      },
+      {
+        "question": "What corporate frameworks will I learn?",
+        "answer": "You will master 12+ world-recognized business models including Ikigai, SWOT, Pareto 80/20, Pomodoro, Eisenhower Matrix, Harvard Negotiation, and Kaizen."
+      },
+      {
+        "question": "Is this program suitable for working professionals?",
+        "answer": "Yes, we offer convenient weekend and evening batches tailored for working executives looking to accelerate their promotion and leadership trajectory."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity-bootcamp",
+    "number": "10",
+    "title": "Cybersecurity Bootcamp",
+    "shortTitle": "Cybersecurity Bootcamp",
+    "category": "Bootcamps",
+    "categorySlug": "bootcamps",
+    "badge": "4 WEEKS INTENSIVE",
+    "duration": "4 Weeks / Weekend Intensive",
+    "image": "/images/banner_4_cyberSecurity.png",
+    "heroSubtitle": "Understand the fundamentals of cybersecurity, threats and digital protection.",
+    "shortDesc": "An immersive 4-week short-term bootcamp exploring the modern cyber threat landscape, network security vulnerabilities, ethical hacking concepts, phishing defense, and digital infrastructure protection.",
+    "whyThisCourse": [
+      {
+        "title": "Modern Cyber Threat Landscape",
+        "desc": "Understand how hackers attack systems, password vulnerabilities, malware, ransomware, and social engineering.",
+        "icon": "shield-alert"
+      },
+      {
+        "title": "Network Security Fundamentals",
+        "desc": "Learn port scanning, Wireshark packet inspection, firewall policies, and vulnerability assessments.",
+        "icon": "lock"
+      },
+      {
+        "title": "Ethical Hacking Concepts",
+        "desc": "Explore penetration testing phases, OWASP Top 10 vulnerabilities, and ethical security guidelines.",
+        "icon": "terminal"
+      },
+      {
+        "title": "Clear Cybersecurity Roadmap",
+        "desc": "Understand career pathways, industry certifications (CEH, Security+, OSCP), and future learning tracks.",
+        "icon": "map"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Week 1",
+        "title": "Foundations of Cyber Threat Landscape",
+        "topics": [
+          "Introduction to cybersecurity: Confidentiality, Integrity, Availability (CIA Triad)",
+          "Evolution of cyber threats: Malware, trojans, ransomware, spyware & botnets",
+          "Social engineering: Phishing, spear-phishing, vishing, baiting & digital hygiene",
+          "Password security, password hashing, 2FA/MFA & identity protection"
+        ]
+      },
+      {
+        "module": "Week 2",
+        "title": "Network Security & Vulnerability Basics",
+        "topics": [
+          "Network fundamentals from a security perspective (IPs, Ports, Protocols)",
+          "Packet sniffing and traffic analysis using Wireshark",
+          "Port scanning and target mapping using Nmap",
+          "Configuring basic firewall rules, NAT & Intrusion Detection Systems (IDS) overview"
+        ]
+      },
+      {
+        "module": "Week 3",
+        "title": "Ethical Hacking Concepts & Web Security",
+        "topics": [
+          "Difference between Black Hat, White Hat & Grey Hat hackers; legal frameworks",
+          "5 phases of ethical hacking: Reconnaissance, Scanning, Gaining Access, Maintaining Access, Covering Tracks",
+          "Overview of OWASP Top 10 web vulnerabilities (SQL Injection, XSS, CSRF, Broken Auth)",
+          "Kali Linux overview, terminal commands & essential security toolkits"
+        ]
+      },
+      {
+        "module": "Week 4",
+        "title": "Live Demonstration, Case Studies & Career Pathways",
+        "topics": [
+          "Live case studies of landmark global cyber attacks & defense retrospectives",
+          "Phishing simulation and defense walkthrough",
+          "Cybersecurity career pathways: SOC Analyst, Pen Tester, Security Consultant",
+          "Roadmap to global certifications (CompTIA Security+, CEH, Cisco CCNA Security)"
+        ]
+      }
+    ],
+    "tools": [
+      "Wireshark",
+      "Kali Linux Basics",
+      "Nmap",
+      "Firewall Tools",
+      "OWASP ZAP Overview",
+      "Burp Suite Basics"
+    ],
+    "projects": [
+      {
+        "title": "Network Traffic & Packet Capture Analysis",
+        "desc": "Capture and inspect live network packets with Wireshark to identify unencrypted credentials and abnormal traffic spikes."
+      },
+      {
+        "title": "Vulnerability Scan & Security Audit Report",
+        "desc": "Execute an Nmap network scan in a sandbox environment and compile a prioritized remediation security report."
+      }
+    ],
+    "careerOutcomes": [
+      "Junior SOC Analyst",
+      "Cybersecurity Trainee / Intern",
+      "Network Security Associate",
+      "IT Security Support Engineer"
+    ],
+    "addOns": [
+      "Hands-on Sandbox Lab Access",
+      "Curated Cybersecurity Study Guide",
+      "Career Guidance & Certification Roadmap",
+      "Certificate of Participation in Cybersecurity Fundamentals"
+    ],
+    "details": {
+      "duration": "4 Weeks / Weekend Intensive",
+      "mode": "Interactive Weekend Lab Sessions",
+      "certification": "Certificate of Participation in Cybersecurity Fundamentals",
+      "eligibility": "Students, Tech Enthusiasts, IT Aspirants, Curious Learners",
+      "batchSchedule": "Saturday & Sunday Sessions",
+      "labWorkstations": "1:1 Dedicated PC with Security Lab Tools"
+    },
+    "faqs": [
+      {
+        "question": "Is this bootcamp suitable for beginners?",
+        "answer": "Yes! The bootcamp is specifically designed to demystify cybersecurity, starting from core networking and security concepts without requiring prior hacking experience."
+      },
+      {
+        "question": "Will we use Kali Linux and Wireshark in the lab?",
+        "answer": "Yes, you will get hands-on experience using Wireshark for network packet analysis and Kali Linux security tools in a controlled sandbox."
+      },
+      {
+        "question": "What is the next step after completing this bootcamp?",
+        "answer": "You can advance into our full 12-Month Diploma in Hardware, Networking & Server Administration or pursue international certifications like CompTIA Security+."
+      }
+    ]
+  },
+  {
+    "id": "ai-bootcamp",
+    "number": "11",
+    "title": "Artificial Intelligence Bootcamp",
+    "shortTitle": "AI Bootcamp",
+    "category": "Bootcamps",
+    "categorySlug": "bootcamps",
+    "badge": "4 WEEKS INTENSIVE",
+    "duration": "4 Weeks / Weekend Sessions",
+    "image": "/images/Artificial-Intelligence-bootcamp.png",
+    "heroSubtitle": "Start your journey into AI, machine learning and intelligent systems.",
+    "shortDesc": "A fast-paced 4-week introductory bootcamp covering the foundations of Artificial Intelligence, machine learning principles, generative AI tools, prompt frameworks, and model thinking for everyday work.",
+    "whyThisCourse": [
+      {
+        "title": "Demystify AI & Neural Concepts",
+        "desc": "Understand how large language models and neural networks work under the hood without overwhelming mathematical complexity.",
+        "icon": "cpu"
+      },
+      {
+        "title": "Mastery of Top AI Platforms",
+        "desc": "Hands-on experience with ChatGPT, Google Gemini, Claude, and specialized tools for research and content.",
+        "icon": "sparkles"
+      },
+      {
+        "title": "Data & Model Thinking",
+        "desc": "Learn how to formulate problems, structure prompts, and validate AI outputs for business accuracy.",
+        "icon": "database"
+      },
+      {
+        "title": "Career Scope & Next Steps",
+        "desc": "Receive a structured roadmap for entering AI automation, data analytics, and prompt engineering careers.",
+        "icon": "compass"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Week 1",
+        "title": "Understanding Artificial Intelligence & Neural Concepts",
+        "topics": [
+          "History and evolution of AI: From rule-based systems to Deep Learning",
+          "How LLMs (Large Language Models) work: Tokens, embeddings & attention mechanism",
+          "Comparing leading AI models: OpenAI GPT-4o, Google Gemini, Claude 3.5 & DeepSeek",
+          "Setting up your AI workspace and productivity browser setup"
+        ]
+      },
+      {
+        "module": "Week 2",
+        "title": "Basics of Machine Learning & Model Thinking",
+        "topics": [
+          "Supervised learning, unsupervised learning & reinforcement learning concepts",
+          "Data thinking: How data quality shapes AI behavior and output reliability",
+          "Understanding bias, hallucinations, context windows & fact-checking techniques",
+          "Using AI for rapid research with Perplexity AI and NotebookLM"
+        ]
+      },
+      {
+        "module": "Week 3",
+        "title": "AI Tools & Industry Applications",
+        "topics": [
+          "Advanced prompt engineering: Role, context, instruction, and constraint frameworks",
+          "AI for marketing, coding assistance, document summarization & data analysis",
+          "AI creative tools: Canva AI, Gamma for pitch decks & AI image generation",
+          "Practical case studies of AI transformation across finance, education & retail"
+        ]
+      },
+      {
+        "module": "Week 4",
+        "title": "AI Automation Workflows & Future Career Scope",
+        "topics": [
+          "Introduction to workflow automation and AI agents",
+          "Building simple automation loops that connect AI to daily tasks",
+          "Future career roadmap: High-demand roles in AI automation & prompt design",
+          "Capstone AI mini-project presentation & certification"
+        ]
+      }
+    ],
+    "tools": [
+      "ChatGPT",
+      "Gemini",
+      "Claude",
+      "NotebookLM",
+      "Perplexity AI",
+      "Gamma AI",
+      "Canva AI"
+    ],
+    "projects": [
+      {
+        "title": "Multi-Tool AI Research & Synthesis Dossier",
+        "desc": "Use NotebookLM, Perplexity, and Claude to synthesize a comprehensive 5-page research report on an emerging technology trend."
+      },
+      {
+        "title": "AI-Generated Business Presentation & Pitch",
+        "desc": "Build an executive pitch deck from scratch in under 15 minutes using Gamma and customized prompt frameworks."
+      }
+    ],
+    "careerOutcomes": [
+      "AI-Enabled Professional",
+      "Digital Productivity Associate",
+      "Junior Prompt Designer",
+      "Prepared for 6-Month AI Automation Diploma"
+    ],
+    "addOns": [
+      "Curated AI Prompt Framework Cheat Sheet",
+      "1:1 Lab PC Access During Sessions",
+      "Direct Credit toward 6-Month AI Diploma",
+      "Certificate of Completion in Applied AI Bootcamp"
+    ],
+    "details": {
+      "duration": "4 Weeks / Weekend Sessions",
+      "mode": "Interactive Weekend Sessions",
+      "certification": "Certificate of Completion in Applied AI Bootcamp",
+      "eligibility": "Open to all students, graduates, and working professionals",
+      "batchSchedule": "Saturday & Sunday Batches",
+      "labWorkstations": "1:1 Dedicated PC with High-Speed AI Access"
+    },
+    "faqs": [
+      {
+        "question": "Do I need any coding or math skills to join this bootcamp?",
+        "answer": "No! This bootcamp is built for everyday learners, professionals, and students to master practical AI tools and concepts without complex math."
+      },
+      {
+        "question": "Can I upgrade to the 6-Month AI Career Growth Program later?",
+        "answer": "Yes! Bootcamp graduates receive priority admission and credit toward our full 6-Month AI Career Growth & Business Automation program."
+      },
+      {
+        "question": "What certificate do I get?",
+        "answer": "You receive an official Certificate of Completion in Applied AI Bootcamp from WeLearn Academy."
+      }
+    ]
+  },
+  {
+    "id": "smartizen-explorer",
+    "number": "12",
+    "title": "SmartIzen Explorer - Level I (Age 10-14 Years)",
+    "shortTitle": "SmartIzen Explorer Level I",
+    "category": "SmartIzen (Kids)",
+    "categorySlug": "smartizen-kids",
+    "badge": "KIDS SPECIAL (AGE 10-14)",
+    "duration": "12 Months",
+    "image": "/images/banner_5_kids_coding.png",
+    "heroSubtitle": "Smart courses for a smarter generation! Empowering school kids with coding, AI and life skills.",
+    "shortDesc": "A 12-month foundational program empowering school children (ages 10-14) with computer operations, digital creativity (MS Paint, Tux Paint), beginner programming (Logo, K-Turtle), AI awareness, communicative English, and life skills.",
+    "whyThisCourse": [
+      {
+        "title": "Early Foundational Coding",
+        "desc": "Build logical thinking and problem-solving through interactive Logo and fun K-Turtle visual commands.",
+        "icon": "code"
+      },
+      {
+        "title": "Digital Art & Creativity",
+        "desc": "Unlock creativity with digital drawing, Tux Paint, MS Paint, and beginner multimedia exploration.",
+        "icon": "palette"
+      },
+      {
+        "title": "Artificial Intelligence Awareness",
+        "desc": "Early exposure to how AI works, smart algorithms, and safe digital technology habits.",
+        "icon": "bot"
+      },
+      {
+        "title": "Essential Life Skills & Confidence",
+        "desc": "Includes communicative English, discipline, time management, emotional intelligence, and public presentation.",
+        "icon": "star"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Computer Hardware & Desktop Basics",
+        "topics": [
+          "Introduction to computers: Input, output, CPU & how machines work",
+          "Exploring desktop settings, wallpaper, folders & mouse/keyboard mastery",
+          "Operating systems: Windows navigation and safe digital file organization",
+          "Digital hygiene, safe internet browsing & screen time discipline"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Digital Creativity & Creative Illustration",
+        "topics": [
+          "Unlock creativity with MS Paint: Shapes, colors, brushes & pixel art",
+          "Creative drawing and digital illustration with Tux Paint",
+          "Typing speed games & keyboard shortcuts",
+          "Beginner word processing: Notepad, WordPad & Microsoft Word for school projects"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Beginner Programming & Computational Thinking",
+        "topics": [
+          "Introduction to algorithms and step-by-step logical instructions",
+          "Learn the art of simple programming with Logo (Forward, Back, Left, Right)",
+          "Drawing geometric shapes, spirals & patterns using Logo loops",
+          "Interactive coding with fun K-Turtle commands and visual animation"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Artificial Intelligence Basics for Young Minds",
+        "topics": [
+          "Step into the future: What is Artificial Intelligence?",
+          "How computers recognize pictures, voice & voice assistants",
+          "Simple AI games, pattern recognition & logical puzzle solving",
+          "Responsible and ethical use of technology"
+        ]
+      },
+      {
+        "module": "Module 5",
+        "title": "Lifeskill & Personal Development",
+        "topics": [
+          "Communication skill - Master the art of clear verbal expression",
+          "Communicative English - Speak confidently in English during daily conversations",
+          "Self-awareness & discipline - Stay focused, consistent & organized",
+          "Goal setting & time management - Plan homework, hobbies & study schedules",
+          "Emotional intelligence, empathy, social skills & resilience"
+        ]
+      }
+    ],
+    "tools": [
+      "Windows OS",
+      "MS Paint",
+      "Tux Paint",
+      "MS Word",
+      "MS Logo",
+      "K-Turtle",
+      "Typing Master",
+      "AI Basics for Kids"
+    ],
+    "projects": [
+      {
+        "title": "Interactive Logo Geometric Art Collection",
+        "desc": "Write code loops in Logo to generate complex symmetrical mandalas, stars, and animated geometric patterns."
+      },
+      {
+        "title": "Digital Storybook & Creative Illustration",
+        "desc": "Create a 5-page illustrated storybook combining Tux Paint drawings with formatted text in MS Word."
+      },
+      {
+        "title": "Kids Public Speaking & Project Show-and-Tell",
+        "desc": "Present their digital project in front of classmates and parents, building early stage confidence."
+      }
+    ],
+    "careerOutcomes": [
+      "Strong Digital Foundations for School & Beyond",
+      "Early Logical & Computational Thinking",
+      "Prepared for Python Coding & SmartIzen Level II",
+      "Confident Communicator & Problem Solver"
+    ],
+    "addOns": [
+      "1:1 Dedicated PC for Every Kid",
+      "Safe, Air-Conditioned Child-Friendly Smart Lab",
+      "Interactive Fun Homework & Creative Badges",
+      "SmartIzen Young Technologist Certificate"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Interactive Classroom & Fun Computer Lab",
+      "certification": "SmartIzen Young Technologist Certificate of Merit",
+      "eligibility": "School Students from Class 5 to Class 8 (Ages 10 to 14)",
+      "batchSchedule": "After-School & Weekend Batches Available",
+      "labWorkstations": "1:1 Dedicated Child-Friendly Workstation"
+    },
+    "faqs": [
+      {
+        "question": "Is this course safe and suitable for young school students?",
+        "answer": "Yes, absolutely! Our SmartIzen classrooms are fully monitored, air-conditioned, and designed with child-safe educational software and games."
+      },
+      {
+        "question": "Will this course help with school academics?",
+        "answer": "Yes! It enhances computer science exam performance, boosts typing and project preparation skills, and develops logical problem-solving abilities."
+      },
+      {
+        "question": "What if my child has never touched a computer before?",
+        "answer": "Our caring instructors start from the very basics of using the mouse, keyboard, and Windows in a fun, pressure-free environment."
+      }
+    ]
+  },
+  {
+    "id": "smartizen-scholar",
+    "number": "13",
+    "title": "SmartIzen Scholar - Level II (Age 11-15 Years)",
+    "shortTitle": "SmartIzen Scholar Level II",
+    "category": "SmartIzen (Kids)",
+    "categorySlug": "smartizen-kids",
+    "badge": "ADVANCED TEEN (CLASS 7-10)",
+    "duration": "12 Months",
+    "image": "/images/Smartizen2.png",
+    "heroSubtitle": "Transition from visual coding to real Python, web creation, and teen leadership.",
+    "shortDesc": "An advanced 12-month course for teens (ages 11-15) transitioning from block coding to real Python programming, HTML/CSS web design, cyber safety drills, and team collaboration.",
+    "whyThisCourse": [
+      {
+        "title": "Real-World Python for Teens",
+        "desc": "Transition from blocks to typing real Python code: variables, loops, conditionals, and terminal games.",
+        "icon": "terminal"
+      },
+      {
+        "title": "First Personal Webpage",
+        "desc": "Learn HTML5 structure and CSS3 styling to build and publish an authentic personal portfolio website.",
+        "icon": "globe"
+      },
+      {
+        "title": "Cyber Safety & Digital Hygiene",
+        "desc": "Understand safe browsing, password protection, phishing traps, and ethical digital citizenship.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Public Speaking & Leadership",
+        "desc": "Work in teams, present project demos, and develop poise, public speaking, and problem-solving.",
+        "icon": "users"
+      }
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1",
+        "title": "Python for Young Creators",
+        "topics": [
+          "Transitioning from visual blocks to text coding with Python",
+          "Variables, data types (strings, numbers), inputs & outputs",
+          "Conditions (if-else), loops (for, while) & logical game flow",
+          "Building interactive terminal games: Guess the Number, Text Adventures & Quiz games"
+        ]
+      },
+      {
+        "module": "Module 2",
+        "title": "Web Crafting with HTML5 & CSS3",
+        "topics": [
+          "How the internet and web browsers work",
+          "HTML5 building blocks: Headings, paragraphs, images, links & lists",
+          "CSS3 styling: Colors, fonts, borders, layouts & button styling",
+          "Building and publishing their very first personal webpage"
+        ]
+      },
+      {
+        "module": "Module 3",
+        "title": "Cyber Safety Drills & Digital Hygiene",
+        "topics": [
+          "Safe internet browsing habits, social media privacy & anti-phishing hygiene",
+          "How passwords work, hashing & multi-factor authentication",
+          "Identifying online scams, protecting personal identity & ethical hacking concepts"
+        ]
+      },
+      {
+        "module": "Module 4",
+        "title": "Teen Leadership, Public Speaking & Collaboration",
+        "topics": [
+          "Public speaking, slide deck presentation & storytelling",
+          "Team project collaboration, peer review & brainstorming",
+          "Time management for board exams and coding hobbies",
+          "Creative problem solving & algorithmic mindset"
+        ]
+      }
+    ],
+    "tools": [
+      "Python 3",
+      "VS Code for Teens",
+      "HTML5",
+      "CSS3",
+      "Scratch 3.0",
+      "Canva for Teens",
+      "Cyber Safety Simulators"
+    ],
+    "projects": [
+      {
+        "title": "Python Interactive Adventure & Quiz Game",
+        "desc": "Write a multi-level text-based RPG game in Python with scoring, inventory, and branching decision trees."
+      },
+      {
+        "title": "Published Personal HTML & CSS Hobby Website",
+        "desc": "Design and publish a multi-page website showcasing hobbies, school achievements, and coding projects."
+      }
+    ],
+    "careerOutcomes": [
+      "Advanced Teen Programming Foundations",
+      "Prepared for Higher Secondary Computer Science & BCA/B.Tech",
+      "Strong Public Speaking & Presentation Skills",
+      "Young Innovator & Safe Digital Citizen"
+    ],
+    "addOns": [
+      "1:1 Dedicated PC for Every Student",
+      "Air-Conditioned Smart Lab",
+      "Project Mentorship & Showcase Certificate",
+      "SmartIzen Young Scholar Certificate of Merit"
+    ],
+    "details": {
+      "duration": "12 Months",
+      "mode": "Hands-On Lab Training + Project Showcases",
+      "certification": "SmartIzen Young Scholar Certificate of Merit",
+      "eligibility": "Students from Class 7 to Class 10 (Ages 11 to 15)",
+      "batchSchedule": "Weekend & Evening Batches Available",
+      "labWorkstations": "1:1 Dedicated PC with Python & Web Code Editors"
+    },
+    "faqs": [
+      {
+        "question": "Is Python too difficult for school students?",
+        "answer": "Not at all! We use game-based, visual teaching methods so students learn Python syntax naturally while building interactive games and stories."
+      },
+      {
+        "question": "Will they actually build and publish a website?",
+        "answer": "Yes! Every teen student learns HTML5 and CSS3 to build and publish a real personal webpage online."
+      },
+      {
+        "question": "What certificate is awarded?",
+        "answer": "Students receive the prestigious SmartIzen Young Scholar Certificate of Merit from WeLearn Academy."
+      }
+    ]
+  }
+]

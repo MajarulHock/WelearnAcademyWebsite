@@ -1,0 +1,95 @@
+# ==============================================================================
+# WeLearn Academy - Hostinger Apache / LiteSpeed Configuration (.htaccess)
+# ==============================================================================
+
+DirectoryIndex index.html index.php
+Options -Indexes
+
+# 0. Block direct access to sensitive files
+<FilesMatch "^(\.env|\.htaccess|\.htpasswd|config\.php|.*\.sql|.*\.log|.*\.bak)$">
+    Require all denied
+</FilesMatch>
+
+# 1. Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Force HTTPS (proxy-safe for Hostinger / Cloudflare)
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Block direct access to /api/config
+    RewriteRule ^api/config(\.php)?/?$ - [F,L]
+
+    # Map clean PHP API routes (e.g. /api/courses -> /api/courses.php)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+    RewriteRule ^api/(.+?)/?$ api/$1.php [QSA,L]
+
+    # Handle Course Details Pretty URLs (e.g. /course/data-analysis -> /course.html)
+    RewriteRule ^course/([a-zA-Z0-9_-]+)/?$ course.html [QSA,L]
+    RewriteRule ^courses/([a-zA-Z0-9_-]+)/?$ course.html [QSA,L]
+
+    # Handle Clean URLs without .html extension (e.g. /courses -> /courses.html)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteRule ^(.*)$ $1.html [QSA,L]
+</IfModule>
+
+# 2. Browser Caching for Fast Performance
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+
+    # HTML & Dynamic JSON API (never cache)
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType application/json "access plus 0 seconds"
+
+    # CSS & JavaScript
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+
+    # Images & Media
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType video/mp4 "access plus 1 year"
+    ExpiresByType video/webm "access plus 1 year"
+
+    # Fonts
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# 3. Enable GZIP Compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# 4. UTF-8 Encoding & Correct MIME Types
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+    AddType text/html;charset=utf-8 .html
+    AddType application/javascript .js
+    AddType application/json .json
+    AddType text/css .css
+    AddType image/webp .webp
+    AddType video/mp4 .mp4
+    AddType video/webm .webm
+    AddType font/woff2 .woff2
+</IfModule>
+
+# 5. Security Headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

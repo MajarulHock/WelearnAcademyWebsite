@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "cert-1",
+      "certificateCode": "WL-2026-0001",
+      "studentName": "Pooja Verma",
+      "courseTitle": "Diploma in Data Analysis",
+      "issueDate": "2026-05-15",
+      "grade": "A+ (Distinction)",
+      "branchCode": "EMAX/EK91131",
+      "status": "valid"
+    },
+    {
+      "id": "cert-2",
+      "certificateCode": "WL-2026-0002",
+      "studentName": "Suman Roy",
+      "courseTitle": "Diploma in Web Design & Development",
+      "issueDate": "2026-06-10",
+      "grade": "A+ (Distinction)",
+      "branchCode": "EMAX/EK91131",
+      "status": "valid"
+    }
+  ],
+  "updatedAt": ""
+}

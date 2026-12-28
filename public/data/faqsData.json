@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "id": "faq-1", "question": "Do I get a dedicated computer during practical classes?", "answer": "Yes! WeLearn Academy provides a 1:1 dedicated PC workstation for every student in our air-conditioned smart labs.", "category": "General", "enabled": true },
+    { "id": "faq-2", "question": "Are WeLearn Academy certificates nationally recognized?", "answer": "Yes, all diploma and certification programs are ISO 9001:2015 certified and affiliated with E-MAX INDIA (Branch Code: EMAX/EK91131).", "category": "Certification", "enabled": true },
+    { "id": "faq-3", "question": "Do you offer placement assistance after completing a course?", "answer": "Yes, we provide 100% placement support including resume building, mock interviews, portfolio reviews, and hiring partner referrals.", "category": "Placements", "enabled": true },
+    { "id": "faq-4", "question": "Can I attend a free demo class before enrolling?", "answer": "Absolutely! You can book a free 1:1 demo session directly on our website or by calling +91 6291124527.", "category": "Admissions", "enabled": true }
+  ],
+  "updatedAt": ""
+}

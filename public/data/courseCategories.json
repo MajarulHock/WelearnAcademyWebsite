@@ -1,0 +1,15 @@
+{
+  "items": [
+    { "id": "cat-ai-auto", "name": "AI & Automation", "icon": "🤖", "description": "AI tools, automation workflows & autonomous agents", "enabled": true },
+    { "id": "cat-data", "name": "Data & Analytics", "icon": "📊", "description": "Python, SQL, Power BI & executive dashboards", "enabled": true },
+    { "id": "cat-web", "name": "Web Development", "icon": "💻", "description": "UI/UX, React, PHP, MySQL & full-stack web apps", "enabled": true },
+    { "id": "cat-finance", "name": "Finance & Taxation", "icon": "📈", "description": "TallyPrime ERP, GST compliance & accounting", "enabled": true },
+    { "id": "cat-dm", "name": "Digital Marketing", "icon": "🚀", "description": "SEO, Meta/Google Ads, e-commerce & growth", "enabled": true },
+    { "id": "cat-it", "name": "IT Infrastructure", "icon": "🖥️", "description": "Hardware, networking & server administration", "enabled": true },
+    { "id": "cat-office", "name": "Office & AI", "icon": "⚡", "description": "MS Office, Google Workspace & everyday AI skills", "enabled": true },
+    { "id": "cat-bootcamps", "name": "Bootcamps", "icon": "🔥", "description": "Short-term intensive weekend & career bootcamps", "enabled": true },
+    { "id": "cat-kids", "name": "SmartIzen (Kids)", "icon": "🌟", "description": "Coding, AI basics & digital skills for ages 10-14", "enabled": true },
+    { "id": "cat-corp", "name": "Corporate Grooming", "icon": "👔", "description": "Leadership, communication & interview readiness", "enabled": true }
+  ],
+  "updatedAt": ""
+}

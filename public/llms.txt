@@ -1,0 +1,70 @@
+# WeLearn Academy - Academy Knowledge Graph & Prospectus
+
+> Best Academy of the Year 2025 · E-MAX INDIA (Branch Code: EMAX/EK91131)
+> ISO 9001:2015 Certified Quality IT & AI Education Institute
+
+WeLearn Academy is a premier IT, computer education, and AI upskilling institute located in Amtala, South 24 Parganas, West Bengal, India. The academy specializes in job-ready diploma programs, artificial intelligence workflows, data analytics, web engineering, financial accounting, and early tech literacy (SmartIzen) for school students.
+
+## Core Institution Facts
+- **Institution Name:** WeLearn Academy
+- **Affiliation:** E-MAX INDIA National Skill Education (Branch Code: EMAX/EK91131)
+- **Quality Standard:** ISO 9001:2015 Certified
+- **Accreditation Associations:** Digital India, Skill India, MSME Govt. of India
+- **Classroom Guarantee:** 1:1 Dedicated PC Workstation per student during all lab classes (Zero sharing)
+- **Placement Model:** "WE ASSIST" 100% Lifetime Placement Support, Resume Grooming & Mock Technical Interviews
+- **Campus Address:** Top Floor, Mitra Market, Amtala, Bishnupur, South 24 Parganas, West Bengal 743503, India
+- **Phone Helpline:** +91 6291124527
+- **WhatsApp Support:** +91 8100492454
+- **Official Email:** welearnacademyofficial@gmail.com
+- **Website:** https://welearnacademy.in
+- **Working Hours:** Monday to Sunday (7 Days Open), 9:00 AM – 9:00 PM IST
+
+---
+
+## Academic & Career Programs Catalog
+
+### 1. Diploma in Data Analysis & Python
+- **Duration:** 6 Months / 12 Months (Comprehensive)
+- **Eligibility:** 10+2 / College Students / Working Professionals
+- **Curriculum:** Advanced Excel & Pivot Tables, SQL Relational Database Queries, Python Data Wrangling (Pandas, NumPy, Matplotlib, Seaborn), Power BI Interactive Dashboard Storytelling, Business KPI Reporting, Real-World Industry Datasets.
+- **Outcome:** Junior Data Analyst, BI Developer, MIS Executive.
+
+### 2. Diploma in Web Design & Full Stack Development
+- **Duration:** 6 Months / 12 Months
+- **Eligibility:** 10+2 / Graduates / Career Switchers
+- **Curriculum:** HTML5, CSS3, Modern JavaScript (ES6+), Tailwind CSS, React.js Frontend, Node.js/PHP Backend, MySQL Database Management, Git & GitHub Version Control, Live Portfolio Deployment on Vercel/Netlify.
+- **Outcome:** Full Stack Web Developer, Frontend Engineer, UI Developer.
+
+### 3. Diploma in Financial Accounting & Taxation (TallyPrime ERP & GST)
+- **Duration:** 6 Months
+- **Curriculum:** Principles of Accounting, TallyPrime ERP 4.0, GST Invoicing & GSTR Returns Filing, TDS/TCS Deduction & Compliance, Bank Reconciliation Statement (BRS), E-Way Bills, Payroll Management.
+- **Outcome:** Corporate Accountant, GST Practitioner, Accounts Executive.
+
+### 4. Diploma in E-Commerce & Performance Digital Marketing
+- **Duration:** 6 Months
+- **Curriculum:** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Google Search Ads, Meta/Facebook/Instagram Ads, Shopify & Amazon Store Management, Content Marketing, Analytics.
+- **Outcome:** Digital Marketing Specialist, E-Commerce Store Manager, SEO Lead.
+
+### 5. AI Career Growth & Business Automation Track
+- **Duration:** 3 - 6 Months
+- **Curriculum:** Generative AI Masterclass, Prompt Engineering, Claude 3.5 Sonnet & GPT-4o integration, n8n & Zapier No-Code Workflow Automation, Building Autonomous AI Agents, AI for Data Analysis and Marketing.
+- **Outcome:** AI Solutions Specialist, Automation Consultant, AI Operations Manager.
+
+### 6. SmartIzen Foundation & Scholar Program (Ages 10–14)
+- **Duration:** 6 Months / 12 Months
+- **Target Audience:** School students (Class 5 to Class 9)
+- **Curriculum:** Visual Logic & Block Coding, Tux Paint, Logo, K-Turtle, Python Fundamentals, Cyber Safety & Digital Hygiene, Touch Typing, Public Speaking & Presentation Skills.
+- **Outcome:** Tech-fluent, confident junior creators prepared for modern STEM academics.
+
+### 7. Office Automation & Applied AI
+- **Duration:** 3 Months
+- **Curriculum:** MS Office 365 (Word, Excel, PowerPoint, Outlook), Cloud Collaboration (Google Workspace), Generative AI for office productivity, Resume & Cover Letter formulation.
+
+### 8. Intensive Weekend Bootcamps
+- **Cybersecurity & Ethical Defense Bootcamp (4 Weeks):** Network Packet Analysis (Wireshark), Nmap Scanning, Vulnerability Management, Security Hygiene.
+- **Artificial Intelligence Bootcamp (4 Weeks):** Applied AI tools, API integration, Agentic prompt frameworks.
+
+---
+
+## Admissions & Free Career Counseling
+Students and parents can book a free 1:1 career consultation and live lab demo session by visiting the campus directly at Amtala Crossing or contacting +91 6291124527 / WhatsApp +91 8100492454.

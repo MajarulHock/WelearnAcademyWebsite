@@ -1,0 +1,361 @@
+{
+  "header": {
+    "topBar": {
+      "enabled": true,
+      "showBadge": true,
+      "badgeText": "⭐ Best Academy",
+      "badgePosition": "before",
+      "showFullText": true,
+      "fullText": "Awarded Best Academy of the Year 2025 · E-MAX INDIA (Branch Code: EMAX/EK91131)",
+      "mobileText": "E-MAX Code: EK91131",
+      "showWhatsApp": true,
+      "whatsappLabel": "WhatsApp: +91 6291124527",
+      "whatsappUrl": "https://wa.me/918100492454",
+      "bgColor": "#030712",
+      "textColor": "#cbd5e1",
+      "alignment": "center",
+      "textAlign": "left",
+      "order": "message_first",
+      "gap": 12,
+      "paddingY": 8,
+      "textOffsetX": 0,
+      "whatsappOffsetX": 0
+    },
+    "bgColor": "#050a12",
+    "sticky": true,
+    "logoUrl": "/images/logo_white.png",
+    "logoAlt": "WeLearn Academy Logo",
+    "logoHeight": 42,
+    "logoLink": "/",
+    "layout": {
+      "preset": "classic",
+      "elementOrder": "logo_menu_cta",
+      "logoAlign": "left",
+      "menuAlign": "center",
+      "menuTextAlign": "center",
+      "ctaAlign": "right",
+      "verticalAlign": "center",
+      "menuGap": 18,
+      "menuFontSize": 13,
+      "paddingY": 12,
+      "menuOffsetX": 0,
+      "logoOffsetX": 0,
+      "ctaOffsetX": 0
+    },
+    "showCta": true,
+    "ctaLabel": "Book Free Counselling",
+    "ctaAction": "apply_modal",
+    "ctaUrl": "/contact.html",
+    "ctaModalCourse": "Free Career Counselling",
+    "mobileWhatsAppLabel": "WhatsApp Support",
+    "navLinks": [
+      {
+        "id": "nav-home",
+        "label": "Home",
+        "href": "/",
+        "homeHref": "#",
+        "spySection": "#hero",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-about",
+        "label": "About Us",
+        "href": "/#about",
+        "homeHref": "#about",
+        "spySection": "#about",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-courses",
+        "label": "Courses",
+        "href": "/courses.html",
+        "homeHref": "/courses.html",
+        "spySection": "#programs",
+        "openInNewTab": false,
+        "hasDropdown": true,
+        "dropdownItems": [
+          {
+            "label": "Explore All 13+ Programs & Certifications",
+            "subtitle": "",
+            "href": "/courses.html",
+            "highlight": true
+          },
+          {
+            "label": "Diploma in Data Analysis",
+            "subtitle": "Python, SQL, Power BI & Dashboards",
+            "href": "/course.html?id=data-analysis",
+            "highlight": false
+          },
+          {
+            "label": "Diploma in Web Design & Dev",
+            "subtitle": "React, Tailwind, PHP & Full-Stack",
+            "href": "/course.html?id=web-design-development",
+            "highlight": false
+          },
+          {
+            "label": "Financial Accounting & GST",
+            "subtitle": "TallyPrime ERP, BRS & E-Way Bills",
+            "href": "/course.html?id=financial-accounting",
+            "highlight": false
+          },
+          {
+            "label": "AI Career Growth & Automation",
+            "subtitle": "n8n, Prompts, Autonomous Agents",
+            "href": "/course.html?id=ai-career-growth",
+            "highlight": false
+          },
+          {
+            "label": "SmartIzen Program (Kids 10-14)",
+            "subtitle": "Coding, AI Basics & Life Skills",
+            "href": "/course.html?id=smartizen-explorer",
+            "highlight": false
+          }
+        ]
+      },
+      {
+        "id": "nav-placements",
+        "label": "Placements",
+        "href": "/#placement",
+        "homeHref": "#placement",
+        "spySection": "#placement",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-testimonials",
+        "label": "Success Stories",
+        "href": "/#testimonials",
+        "homeHref": "#testimonials",
+        "spySection": "#testimonials",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-social",
+        "label": "Social Media Feeds",
+        "href": "/social.html",
+        "homeHref": "/social.html",
+        "spySection": "",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-gallery",
+        "label": "Photo Gallery Feeds",
+        "href": "/gallery.html",
+        "homeHref": "/gallery.html",
+        "spySection": "",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      },
+      {
+        "id": "nav-contact",
+        "label": "Contact",
+        "href": "/contact.html",
+        "homeHref": "/contact.html",
+        "spySection": "",
+        "openInNewTab": false,
+        "hasDropdown": false,
+        "dropdownItems": []
+      }
+    ]
+  },
+  "footer": {
+    "enabled": true,
+    "bgColor": "#050b1a",
+    "textColor": "#cbd5e1",
+    "accentColor": "#f95738",
+    "logoUrl": "/images/logo_white.png",
+    "logoAlt": "WeLearn Academy",
+    "description": "WeLearn Academy is a premier IT & Computer Education institute dedicated to bridging the national skill gap through practical, corporate-grade grooming, and lifetime placement support.",
+    "showAffiliation": true,
+    "affiliationTitle": "Affiliated Branch Code:",
+    "affiliationCode": "EMAX/EK91131",
+    "certificationText": "ISO 9001:2015 Certified Quality Standard",
+    "columns": [
+      {
+        "id": "col-programs",
+        "title": "Programs",
+        "links": [
+          {
+            "label": "Digital Marketing",
+            "href": "/course.html?id=ecommerce-digital-marketing",
+            "openInNewTab": false
+          },
+          {
+            "label": "AI Business Automation",
+            "href": "/course.html?id=ai-career-growth",
+            "openInNewTab": false
+          },
+          {
+            "label": "Web Design & Dev",
+            "href": "/course.html?id=web-design-development",
+            "openInNewTab": false
+          },
+          {
+            "label": "Data Analytics & Python",
+            "href": "/course.html?id=data-analysis",
+            "openInNewTab": false
+          },
+          {
+            "label": "Financial Accounting (Tally)",
+            "href": "/course.html?id=financial-accounting",
+            "openInNewTab": false
+          },
+          {
+            "label": "SmartIzen (Kids 10-14 Yrs)",
+            "href": "/course.html?id=smartizen-explorer",
+            "openInNewTab": false
+          }
+        ]
+      },
+      {
+        "id": "col-quick",
+        "title": "Quick Links",
+        "links": [
+          {
+            "label": "All Courses",
+            "href": "/courses.html",
+            "openInNewTab": false
+          },
+          {
+            "label": "About Us",
+            "href": "/#about",
+            "openInNewTab": false
+          },
+          {
+            "label": "Event Gallery",
+            "href": "/gallery.html",
+            "openInNewTab": false
+          },
+          {
+            "label": "Social Media",
+            "href": "/social.html",
+            "openInNewTab": false
+          },
+          {
+            "label": "Success Stories",
+            "href": "/#testimonials",
+            "openInNewTab": false
+          },
+          {
+            "label": "Placement Guarantee",
+            "href": "/#placement",
+            "openInNewTab": false
+          },
+          {
+            "label": "Contact & Admissions",
+            "href": "/contact.html",
+            "openInNewTab": false
+          }
+        ]
+      },
+      {
+        "id": "col-resources",
+        "title": "Resources",
+        "links": [
+          {
+            "label": "AI Career Quiz",
+            "href": "/#career-quiz",
+            "openInNewTab": false
+          },
+          {
+            "label": "AI Bootcamp",
+            "href": "/course.html?id=ai-bootcamp",
+            "openInNewTab": false
+          },
+          {
+            "label": "Cybersecurity Bootcamp",
+            "href": "/course.html?id=cybersecurity-bootcamp",
+            "openInNewTab": false
+          },
+          {
+            "label": "Verify Certificate",
+            "href": "/verify.html",
+            "openInNewTab": false
+          },
+          {
+            "label": "Student Guide",
+            "href": "/contact.html",
+            "openInNewTab": false
+          },
+          {
+            "label": "Campus Directions",
+            "href": "/contact.html",
+            "openInNewTab": false
+          }
+        ]
+      }
+    ],
+    "contact": {
+      "heading": "Connect",
+      "phone": "+91 6291124527",
+      "email": "welearnacademyofficial@gmail.com",
+      "address": "Top Floor, Mitra Market, Amtala, Bishnupur, WB 743503",
+      "showWhatsAppBtn": true,
+      "whatsappBtnLabel": "Chat on WhatsApp",
+      "whatsappUrl": "https://wa.me/918100492454"
+    },
+    "socials": [
+      {
+        "platform": "linkedin",
+        "url": "https://linkedin.com",
+        "enabled": true
+      },
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com",
+        "enabled": true
+      },
+      {
+        "platform": "youtube",
+        "url": "https://youtube.com",
+        "enabled": true
+      },
+      {
+        "platform": "facebook",
+        "url": "https://facebook.com",
+        "enabled": true
+      }
+    ],
+    "buttons": {
+      "showSignIn": true,
+      "signInLabel": "Sign In",
+      "signInAction": "modal",
+      "signInUrl": "/admin",
+      "showAdmission": true,
+      "admissionLabel": "Admission ➔",
+      "admissionAction": "apply_modal",
+      "admissionUrl": "/contact.html"
+    },
+    "showTagline": true,
+    "taglineText": "\"We are working & wishing for a better INDIA\"",
+    "copyrightText": "© 2026 WeLearn Academy. All Rights Reserved. E-MAX Branch Code: EMAX/EK91131.",
+    "legalLinks": [
+      {
+        "label": "Privacy Policy",
+        "href": "/contact.html",
+        "openInNewTab": false
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/contact.html",
+        "openInNewTab": false
+      },
+      {
+        "label": "ISO 9001:2015 Standard",
+        "href": "/contact.html",
+        "openInNewTab": false
+      }
+    ]
+  },
+  "updatedAt": "2026-12-28T16:29:54.522Z"
+}

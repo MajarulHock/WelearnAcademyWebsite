@@ -1,0 +1,77 @@
+{
+  "enabled": true,
+  "initialDelaySeconds": 3,
+  "intervalSeconds": 14,
+  "durationSeconds": 5,
+  "accentColor": "#f95738",
+  "highlightColor": "#fbbf24",
+  "pages": [
+    "all"
+  ],
+  "items": [
+    {
+      "id": "act-1",
+      "enabled": true,
+      "icon": "⚡",
+      "title": "Rahul S. (Kolkata)",
+      "action": "enrolled in",
+      "course": "AI Career Growth & Automation",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-2",
+      "enabled": true,
+      "icon": "🎓",
+      "title": "Ananya D. (Amtala)",
+      "action": "booked a",
+      "course": "Free 1:1 Lab Demo Class",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-3",
+      "enabled": true,
+      "icon": "💼",
+      "title": "Suman R. (Bishnupur)",
+      "action": "placed as",
+      "course": "Full Stack React Developer (₹6.2 LPA)",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-4",
+      "enabled": true,
+      "icon": "🌟",
+      "title": "Priyo C. (Diamond Harbour)",
+      "action": "registered for",
+      "course": "SmartIzen Explorer (Kids 10-14)",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-5",
+      "enabled": true,
+      "icon": "🎯",
+      "title": "Pooja V. (Kolkata)",
+      "action": "completed",
+      "course": "Data Analytics & Power BI Capstone",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-6",
+      "enabled": true,
+      "icon": "🛡️",
+      "title": "Arpan M. (South 24 Pgs)",
+      "action": "joined",
+      "course": "Cybersecurity Weekend Bootcamp",
+      "linkUrl": ""
+    },
+    {
+      "id": "act-7",
+      "enabled": true,
+      "icon": "🏆",
+      "title": "WeLearn Academy",
+      "action": "officially honoured with",
+      "course": "Best Academy 2025 Award",
+      "linkUrl": ""
+    }
+  ],
+  "updatedAt": ""
+}
