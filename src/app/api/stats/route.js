@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { createConnection } from '@/lib/dbConnect';
+import { createConnection, getDatabaseName } from '@/lib/dbConnect';
 import { initDatabase } from '@/lib/dbInit';
 import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS, hasPermission } from '@/lib/rbac';
@@ -60,7 +60,7 @@ export async function GET(req) {
         recentStudents,
         recentLogs,
         dbConnected: true,
-        dbName: process.env.MYSQL_DATABASE || 'we_learn',
+        dbName: getDatabaseName(),
       },
     }, { status: 200 });
   } catch (error) {

@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import bcrypt from 'bcryptjs';
-import { createConnection } from '@/lib/dbConnect';
+import { createConnection, getDatabaseName } from '@/lib/dbConnect';
 import { initDatabase } from '@/lib/dbInit';
 import { signAuthToken } from '@/lib/auth';
 import { normalizeRole, getRoleMeta, getRolePermissions } from '@/lib/rbac';
@@ -104,9 +104,9 @@ export async function POST(req) {
     ) {
       friendly = 'Cannot connect to MySQL database. Please start MySQL in XAMPP and try again.';
     } else if (code === 'ER_ACCESS_DENIED_ERROR') {
-      friendly = 'Database access denied. Check MYSQL_USER and MYSQL_PASSWORD in .env.';
+      friendly = 'Database access denied. Check DATABASE_URL (or MYSQL_USER and MYSQL_PASSWORD in .env).';
     } else if (code === 'ER_BAD_DB_ERROR') {
-      friendly = 'Database "we_learn" does not exist yet. Create/import it in MySQL first.';
+      friendly = `Database "${getDatabaseName()}" does not exist yet. Create/import it in MySQL first.`;
     } else if (!friendly) {
       friendly = 'Authentication error. Please check that MySQL is running and try again.';
     }

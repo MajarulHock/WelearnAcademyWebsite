@@ -8,17 +8,67 @@ dotenv.config({ quiet: true });
 
 let pool = null;
 
+/**
+ * Resolve MySQL connection options from Hostinger's DATABASE_URL first,
+ * falling back to individual MYSQL_* environment variables (local .env).
+ */
+export function getDbConfig() {
+  const dbUrl = process.env.DATABASE_URL?.trim();
+  if (dbUrl) {
+    const parsed = new URL(dbUrl);
+    const config = {
+      host: parsed.hostname,
+      port: parsed.port ? Number(parsed.port) : 3306,
+      user: decodeURIComponent(parsed.username),
+      password: decodeURIComponent(parsed.password),
+      database: parsed.pathname ? decodeURIComponent(parsed.pathname.replace(/^\//, '')) : undefined,
+      charset: parsed.searchParams.get('charset') || 'utf8mb4',
+    };
+
+    const sslParam = parsed.searchParams.get('ssl');
+    if (sslParam) {
+      try {
+        const parsedSsl = JSON.parse(sslParam);
+        if (parsedSsl && typeof parsedSsl === 'object') {
+          config.ssl = parsedSsl;
+        } else if (parsedSsl === true) {
+          config.ssl = {};
+        }
+      } catch {
+        if (sslParam === 'true' || sslParam === '1') {
+          config.ssl = {};
+        }
+      }
+    }
+
+    return config;
+  }
+
+  return {
+    host: process.env.MYSQL_HOST || 'localhost',
+    port: Number(process.env.MYSQL_PORT) || 3306,
+    database: process.env.MYSQL_DATABASE || 'we_learn',
+    user: process.env.MYSQL_USER ?? 'dbuser',
+    password: process.env.MYSQL_PASSWORD ?? '',
+    charset: 'utf8mb4',
+  };
+}
+
+export function getDatabaseName() {
+  try {
+    return getDbConfig().database || 'we_learn';
+  } catch {
+    return process.env.MYSQL_DATABASE || 'we_learn';
+  }
+}
+
 export async function createConnection() {
   if (!pool) {
     pool = mysql.createPool({
-      host: process.env.MYSQL_HOST || 'localhost',
-      port: Number(process.env.MYSQL_PORT) || 3306,
-      database: process.env.MYSQL_DATABASE || 'we_learn',
-      user: process.env.MYSQL_USER ?? 'dbuser',
-      password: process.env.MYSQL_PASSWORD ?? '',
+      ...getDbConfig(),
       waitForConnections: true,
       connectionLimit: 10,
-      queueLimit: 0
+      queueLimit: 0,
     });
   }
   return pool;
