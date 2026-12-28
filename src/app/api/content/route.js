@@ -10,7 +10,7 @@ import { createBackup } from '@/lib/fileManager';
 
 const DATA_DIR = path.join(process.cwd(), 'public', 'data');
 
-export const CONTENT_STORES = [
+const CONTENT_STORES = [
   { key: 'siteConfig', file: 'siteConfig.js', label: 'Site Config & Contact', desc: 'Brand name, announcement, phones, email, address & nav links', icon: 'fluent-color:globe-24' },
   { key: 'stats', file: 'stats.js', label: 'Achievement Stats', desc: 'Homepage stat counters, labels & emojis', icon: 'fluent-color:data-area-24' },
   { key: 'testimonials', file: 'testimonials.js', label: 'Success Stories', desc: 'Student testimonials, quotes, roles & ratings', icon: 'fluent-color:star-24' },

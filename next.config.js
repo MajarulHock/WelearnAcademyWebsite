@@ -4,6 +4,10 @@ const nextConfig = {
   // Hide the floating Next.js dev indicator ("N" icon) and X-Powered-By header
   devIndicators: false,
   poweredByHeader: false,
+  // Use worker threads instead of spawned child processes if Turbopack is invoked directly
+  experimental: {
+    turbopackPluginRuntimeStrategy: 'workerThreads',
+  },
   images: {
     unoptimized: true,
   },
