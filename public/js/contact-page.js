@@ -3,13 +3,13 @@
  * Hydrates all contact info & live Google Map embed dynamically from /data/contactPage.json
  */
 import { LiveActivity } from './components/LiveActivity.js';
-import { Navbar } from './components/Navbar.js';
+import { Navbar } from './components/Navbar.js?v=20261229b';
 import { ApplyModal } from './components/modals/ApplyModal.js';
 import { DemoModal } from './components/modals/DemoModal.js';
-import { AdminModal } from './components/modals/AdminModal.js';
+import { AdminModal } from './components/modals/AdminModal.js?v=20261229b';
 import { ContactPageSection } from './sections/ContactPageSection.js';
 import { initParticleCanvas } from './utils/particleCanvas.js';
-import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js';
+import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js?v=20261229b';
 import { refreshIcons } from './utils/icons.js';
 
 async function hydrateContactPage() {
@@ -87,7 +87,7 @@ async function hydrateContactPage() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+const __wlBoot = () => {
   if (typeof window !== 'undefined' && window.AOS) {
     window.AOS.init({
       duration: 750,
@@ -107,4 +107,9 @@ document.addEventListener('DOMContentLoaded', () => {
   AdminModal.init();
   ContactPageSection.init();
   refreshIcons();
-});
+};
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', __wlBoot, { once: true });
+} else {
+  __wlBoot();
+}

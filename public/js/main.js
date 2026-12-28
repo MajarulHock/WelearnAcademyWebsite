@@ -5,11 +5,11 @@
 import { DataService } from './services/dataService.js';
 import { Toast } from './components/Toast.js';
 import { LiveActivity } from './components/LiveActivity.js';
-import { Navbar } from './components/Navbar.js';
+import { Navbar } from './components/Navbar.js?v=20261229b';
 import { CourseModal } from './components/modals/CourseModal.js';
 import { ApplyModal } from './components/modals/ApplyModal.js';
 import { DemoModal } from './components/modals/DemoModal.js';
-import { AdminModal } from './components/modals/AdminModal.js';
+import { AdminModal } from './components/modals/AdminModal.js?v=20261229b';
 import { EventModal } from './components/modals/EventModal.js';
 import { BlogModal } from './components/modals/BlogModal.js';
 
@@ -22,11 +22,11 @@ import { GallerySection } from './sections/GallerySection.js';
 import { BlogsSection } from './sections/BlogsSection.js';
 
 import { initParticleCanvas } from './utils/particleCanvas.js';
-import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js';
+import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js?v=20261229b';
 import { initCard3DTilt } from './utils/card3dTilt.js';
 import { refreshIcons } from './utils/icons.js';
 
-document.addEventListener('DOMContentLoaded', () => {
+const __wlBoot = () => {
   // 1. Initialize AOS (Animate On Scroll)
   if (typeof window !== 'undefined' && window.AOS) {
     window.AOS.init({
@@ -75,7 +75,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 9. Render Lucide Icons
   refreshIcons();
-});
+};
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', __wlBoot, { once: true });
+} else {
+  __wlBoot();
+}
 
 // Autoplay background video helper
 function initBackgroundVideos() {

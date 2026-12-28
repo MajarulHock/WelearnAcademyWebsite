@@ -3,11 +3,11 @@
  * Natural aspect-ratio masonry supporting portrait, landscape, square, and panoramic photos.
  */
 import { LiveActivity } from './components/LiveActivity.js';
-import { Navbar } from './components/Navbar.js';
+import { Navbar } from './components/Navbar.js?v=20261229b';
 import { ApplyModal } from './components/modals/ApplyModal.js';
 import { DemoModal } from './components/modals/DemoModal.js';
-import { AdminModal } from './components/modals/AdminModal.js';
-import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js';
+import { AdminModal } from './components/modals/AdminModal.js?v=20261229b';
+import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js?v=20261229b';
 import { refreshIcons } from './utils/icons.js';
 
 function escapeHtml(str) {
@@ -146,7 +146,7 @@ function stepLightbox(dir) {
   updateLightbox();
 }
 
-document.addEventListener('DOMContentLoaded', async () => {
+const __wlBoot = async () => {
   initScrollProgressAndBackToTop();
   LiveActivity.init('live-activity-container');
   Navbar.init();
@@ -190,4 +190,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   } catch (err) {
     console.warn('Gallery load error:', err);
   }
-});
+};
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', __wlBoot, { once: true });
+} else {
+  __wlBoot();
+}
