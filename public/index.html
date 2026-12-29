@@ -185,6 +185,10 @@
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="/styles.css?v=20261229" />
+  <!-- Agent Discovery Links -->
+  <link rel="alternate" type="text/markdown" href="/index.md" title="WeLearn Academy (Markdown)" />
+  <link rel="describedby" href="/llms.txt" type="text/plain" />
+  <link rel="describedby" href="/.well-known/mcp/server-card.json" type="application/json" />
 </head>
 
 <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-orange-500 selection:text-white relative">
@@ -2629,7 +2633,7 @@
         <div class="lg:col-span-2 space-y-3 text-xs">
           <div class="text-sm font-bold text-white uppercase tracking-wider mb-2">Quick Links</div>
           <ul class="space-y-2 text-slate-300">
-            <li><a href="#about" class="hover:text-orange-400 transition-colors">About Us</a></li>
+            <li><a href="/about" class="hover:text-orange-400 transition-colors">About Us</a></li>
             <li><a href="#testimonials" class="hover:text-orange-400 transition-colors">Success Stories</a></li>
             <li><a href="#gallery" class="hover:text-orange-400 transition-colors">Projects &amp; Labs</a></li>
             <li><a href="#placement" class="hover:text-orange-400 transition-colors">Placement Guarantee</a></li>
@@ -2734,11 +2738,11 @@
           © 2026 WeLearn Academy. All Rights Reserved. E-MAX Branch Code: <strong>EMAX/EK91131</strong>.
         </div>
         <div class="flex items-center gap-4">
-          <a href="#" class="hover:text-white transition">Privacy Policy</a>
+          <a href="/privacy" class="hover:text-white transition">Privacy Policy</a>
           <span>·</span>
-          <a href="#" class="hover:text-white transition">Terms of Service</a>
+          <a href="/terms" class="hover:text-white transition">Terms of Service</a>
           <span>·</span>
-          <a href="#" class="hover:text-white transition">ISO 9001:2015 Standard</a>
+          <a href="/about" class="hover:text-white transition">About Us</a>
         </div>
       </div>
 
@@ -2911,7 +2915,7 @@
         </button>
       </div>
 
-      <form id="event-reg-form" class="mt-6 space-y-4">
+      <form id="event-reg-form" toolname="register_event" tooldescription="Reserve a seat for a WeLearn Academy tech event, seminar, or hackathon." class="mt-6 space-y-4">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Attendee Name *</label>
           <input type="text" name="fullName" required placeholder="Your Name"
@@ -2961,6 +2965,7 @@
   <script src="/js/utils/reviews.js?v=20261229c" defer></script>
   <script src="/js/utils/visualDesigner.js?v=20261229c" defer></script>
   <script src="/js/utils/announcementPopup.js?v=20261229c" defer></script>
+  <script src="/js/utils/webmcp.js?v=20261229d" defer></script>
 </body>
 
 </html>

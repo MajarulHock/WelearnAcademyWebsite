@@ -24,7 +24,7 @@ function getApplyModalHtml() {
         </button>
       </div>
 
-      <form id="apply-form" class="modal-scroll-body p-5 sm:p-7 space-y-4 bg-white">
+      <form id="apply-form" toolname="submit_admission" tooldescription="Submit an online admission application for a WeLearn Academy course." class="modal-scroll-body p-5 sm:p-7 space-y-4 bg-white">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Selected Program</label>
           <input type="text" id="apply-course-input" name="courseTitle" readonly value="Free Career Counselling"

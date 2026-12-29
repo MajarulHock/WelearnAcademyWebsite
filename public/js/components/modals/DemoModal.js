@@ -24,7 +24,7 @@ function getDemoModalHtml() {
         </button>
       </div>
 
-      <form id="demo-form" class="modal-scroll-body p-5 sm:p-7 space-y-4 bg-white">
+      <form id="demo-form" toolname="book_demo_class" tooldescription="Book a free 1:1 computer lab demo class at WeLearn Academy." class="modal-scroll-body p-5 sm:p-7 space-y-4 bg-white">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Your Full Name *</label>
           <input type="text" name="fullName" required placeholder="e.g. Priyo Chatterjee"

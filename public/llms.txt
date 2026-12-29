@@ -1,70 +1,49 @@
-# WeLearn Academy - Academy Knowledge Graph & Prospectus
+# WeLearn Academy
 
-> Best Academy of the Year 2025 · E-MAX INDIA (Branch Code: EMAX/EK91131)
-> ISO 9001:2015 Certified Quality IT & AI Education Institute
+> Best Academy of the Year 2025 (E-MAX INDIA Branch Code: EMAX/EK91131) and ISO 9001:2015 Certified IT, Computer Education, and AI Upskilling Institute in Amtala, South 24 Parganas, West Bengal, India offering 1:1 dedicated PC labs and lifetime placement support.
 
-WeLearn Academy is a premier IT, computer education, and AI upskilling institute located in Amtala, South 24 Parganas, West Bengal, India. The academy specializes in job-ready diploma programs, artificial intelligence workflows, data analytics, web engineering, financial accounting, and early tech literacy (SmartIzen) for school students.
+WeLearn Academy delivers practical, job-ready diplomas, applied AI automation programs, accounting/GST training, web development, data analytics, cybersecurity bootcamps, and SmartIzen tech foundations for school students (ages 10–14).
 
-## Core Institution Facts
-- **Institution Name:** WeLearn Academy
-- **Affiliation:** E-MAX INDIA National Skill Education (Branch Code: EMAX/EK91131)
-- **Quality Standard:** ISO 9001:2015 Certified
-- **Accreditation Associations:** Digital India, Skill India, MSME Govt. of India
-- **Classroom Guarantee:** 1:1 Dedicated PC Workstation per student during all lab classes (Zero sharing)
-- **Placement Model:** "WE ASSIST" 100% Lifetime Placement Support, Resume Grooming & Mock Technical Interviews
-- **Campus Address:** Top Floor, Mitra Market, Amtala, Bishnupur, South 24 Parganas, West Bengal 743503, India
-- **Phone Helpline:** +91 6291124527
-- **WhatsApp Support:** +91 8100492454
-- **Official Email:** welearnacademyofficial@gmail.com
-- **Website:** https://welearnacademy.in
-- **Working Hours:** Monday to Sunday (7 Days Open), 9:00 AM – 9:00 PM IST
+## Pages & Resources
 
----
+- [Home](https://welearnacademy.in/): Overview of programs, awards, 1:1 PC labs, placement outcomes, and counseling.
+- [About Us](https://welearnacademy.in/about): Academy mission, vision, accreditations, leadership, and verified campus stats.
+- [All Courses & Diplomas](https://welearnacademy.in/courses.html): Complete catalog of diplomas, certificates, and weekend bootcamps.
+- [Contact & Admissions](https://welearnacademy.in/contact.html): Amtala campus address, phone, WhatsApp, map directions, and inquiry form.
+- [Verify Certificate](https://welearnacademy.in/verify.html): Online verification portal for ISO 9001:2015 & E-MAX INDIA certificates.
+- [Photo Gallery](https://welearnacademy.in/gallery.html): Campus labs, workshops, award ceremonies, and student milestones.
+- [Social Media Feeds](https://welearnacademy.in/social.html): Latest academy reels, tutorials, and updates.
+- [Privacy Policy](https://welearnacademy.in/privacy): How WeLearn Academy collects, protects, and uses inquiry and student data.
+- [Terms of Service](https://welearnacademy.in/terms): Enrollment, attendance, certification, and website usage terms.
 
-## Academic & Career Programs Catalog
+## AI & Agent Endpoints
 
-### 1. Diploma in Data Analysis & Python
-- **Duration:** 6 Months / 12 Months (Comprehensive)
-- **Eligibility:** 10+2 / College Students / Working Professionals
-- **Curriculum:** Advanced Excel & Pivot Tables, SQL Relational Database Queries, Python Data Wrangling (Pandas, NumPy, Matplotlib, Seaborn), Power BI Interactive Dashboard Storytelling, Business KPI Reporting, Real-World Industry Datasets.
-- **Outcome:** Junior Data Analyst, BI Developer, MIS Executive.
+- [Homepage in Markdown](https://welearnacademy.in/index.md): Clean Markdown representation of the homepage and live program catalog.
+- [MCP Server Card](https://welearnacademy.in/.well-known/mcp/server-card.json): SEP-1649 metadata describing read-only MCP tools.
+- [MCP Endpoint](https://welearnacademy.in/api/mcp): Streamable JSON-RPC 2.0 MCP endpoint for querying courses, bootcamps, and academy details.
+- [XML Sitemap](https://welearnacademy.in/sitemap.xml): Full list of public crawlable URLs.
+- [Robots & Content Signals](https://welearnacademy.in/robots.txt): Crawler rules and Content-Signal declarations.
 
-### 2. Diploma in Web Design & Full Stack Development
-- **Duration:** 6 Months / 12 Months
-- **Eligibility:** 10+2 / Graduates / Career Switchers
-- **Curriculum:** HTML5, CSS3, Modern JavaScript (ES6+), Tailwind CSS, React.js Frontend, Node.js/PHP Backend, MySQL Database Management, Git & GitHub Version Control, Live Portfolio Deployment on Vercel/Netlify.
-- **Outcome:** Full Stack Web Developer, Frontend Engineer, UI Developer.
+## Key Programs
 
-### 3. Diploma in Financial Accounting & Taxation (TallyPrime ERP & GST)
-- **Duration:** 6 Months
-- **Curriculum:** Principles of Accounting, TallyPrime ERP 4.0, GST Invoicing & GSTR Returns Filing, TDS/TCS Deduction & Compliance, Bank Reconciliation Statement (BRS), E-Way Bills, Payroll Management.
-- **Outcome:** Corporate Accountant, GST Practitioner, Accounts Executive.
+- [Diploma in Data Analysis & Python](https://welearnacademy.in/course.html?id=data-analysis): Advanced Excel, Python, Pandas, NumPy, SQL, and Power BI dashboards.
+- [Diploma in Web Design & Development](https://welearnacademy.in/course.html?id=web-design-development): Figma UI/UX, HTML5, CSS3, Tailwind CSS, JavaScript, ReactJS, PHP, and MySQL.
+- [Diploma in Financial Accounting](https://welearnacademy.in/course.html?id=financial-accounting): Accounting principles, TallyPrime ERP, GST returns, BRS, E-Way Bills, and payroll.
+- [Diploma in Taxation & Audit](https://welearnacademy.in/course.html?id=taxation-audit): Income Tax, ITR filing, GST, TDS, TCS, EPFO, ESIC, and audit workflows.
+- [Diploma in E-Commerce & Digital Marketing](https://welearnacademy.in/course.html?id=ecommerce-digital-marketing): WooCommerce, SEO, Google Ads, Meta Ads, content, and analytics.
+- [AI Career Growth & Business Automation](https://welearnacademy.in/course.html?id=ai-career-growth): Prompt engineering, AI tools, n8n workflow automation, and AI agents.
+- [Office Automation & Artificial Intelligence](https://welearnacademy.in/course.html?id=office-automation-ai): 4-month fast-track foundation in MS Office, Google Workspace, and AI tools.
+- [Hardware, Networking & Server Administration](https://welearnacademy.in/course.html?id=hardware-networking): PC assembly, LAN/WAN, routers, firewalls, and Windows/Linux servers.
+- [Corporate Grooming & Professional Leadership](https://welearnacademy.in/course.html?id=corporate-grooming): Communication, public speaking, mock interviews, and productivity frameworks.
+- [Artificial Intelligence Bootcamp](https://welearnacademy.in/course.html?id=ai-bootcamp): 4-week weekend intensive on applied AI and prompt engineering.
+- [Cybersecurity Bootcamp](https://welearnacademy.in/course.html?id=cybersecurity-bootcamp): 4-week weekend intensive on cyber defense and ethical hacking fundamentals.
 
-### 4. Diploma in E-Commerce & Performance Digital Marketing
-- **Duration:** 6 Months
-- **Curriculum:** Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Google Search Ads, Meta/Facebook/Instagram Ads, Shopify & Amazon Store Management, Content Marketing, Analytics.
-- **Outcome:** Digital Marketing Specialist, E-Commerce Store Manager, SEO Lead.
+## Contact & Campus Details
 
-### 5. AI Career Growth & Business Automation Track
-- **Duration:** 3 - 6 Months
-- **Curriculum:** Generative AI Masterclass, Prompt Engineering, Claude 3.5 Sonnet & GPT-4o integration, n8n & Zapier No-Code Workflow Automation, Building Autonomous AI Agents, AI for Data Analysis and Marketing.
-- **Outcome:** AI Solutions Specialist, Automation Consultant, AI Operations Manager.
-
-### 6. SmartIzen Foundation & Scholar Program (Ages 10–14)
-- **Duration:** 6 Months / 12 Months
-- **Target Audience:** School students (Class 5 to Class 9)
-- **Curriculum:** Visual Logic & Block Coding, Tux Paint, Logo, K-Turtle, Python Fundamentals, Cyber Safety & Digital Hygiene, Touch Typing, Public Speaking & Presentation Skills.
-- **Outcome:** Tech-fluent, confident junior creators prepared for modern STEM academics.
-
-### 7. Office Automation & Applied AI
-- **Duration:** 3 Months
-- **Curriculum:** MS Office 365 (Word, Excel, PowerPoint, Outlook), Cloud Collaboration (Google Workspace), Generative AI for office productivity, Resume & Cover Letter formulation.
-
-### 8. Intensive Weekend Bootcamps
-- **Cybersecurity & Ethical Defense Bootcamp (4 Weeks):** Network Packet Analysis (Wireshark), Nmap Scanning, Vulnerability Management, Security Hygiene.
-- **Artificial Intelligence Bootcamp (4 Weeks):** Applied AI tools, API integration, Agentic prompt frameworks.
-
----
-
-## Admissions & Free Career Counseling
-Students and parents can book a free 1:1 career consultation and live lab demo session by visiting the campus directly at Amtala Crossing or contacting +91 6291124527 / WhatsApp +91 8100492454.
+- **Institution:** WeLearn Academy (Affiliated with E-MAX INDIA, Branch Code: EMAX/EK91131)
+- **Certification:** ISO 9001:2015 Certified Quality Standard
+- **Address:** Top Floor, Mitra Market, Amtala, Bishnupur, South 24 Parganas, West Bengal 743503, India
+- **Phone:** +91 6291124527
+- **WhatsApp:** +91 8100492454
+- **Email:** welearnacademyofficial@gmail.com
+- **Hours:** Monday–Sunday, 9:00 AM – 9:00 PM IST

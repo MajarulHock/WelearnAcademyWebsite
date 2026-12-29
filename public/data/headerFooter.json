@@ -228,7 +228,7 @@
           },
           {
             "label": "About Us",
-            "href": "/#about",
+            "href": "/about",
             "openInNewTab": false
           },
           {
@@ -342,12 +342,12 @@
     "legalLinks": [
       {
         "label": "Privacy Policy",
-        "href": "/contact.html",
+        "href": "/privacy",
         "openInNewTab": false
       },
       {
         "label": "Terms of Service",
-        "href": "/contact.html",
+        "href": "/terms",
         "openInNewTab": false
       },
       {

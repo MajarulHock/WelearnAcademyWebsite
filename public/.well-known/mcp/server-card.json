@@ -1,0 +1,36 @@
+{
+  "name": "welearn-academy-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for WeLearn Academy programs, bootcamps, and institution information.",
+  "endpoint": "https://welearnacademy.in/api/mcp",
+  "transport": "streamable-http",
+  "serverInfo": {
+    "name": "welearn-academy-mcp",
+    "version": "1.0.0",
+    "description": "Query WeLearn Academy courses, bootcamps, and verified campus details."
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "search_courses",
+      "description": "Search WeLearn Academy diplomas, certificates, and bootcamps by keyword or category."
+    },
+    {
+      "name": "list_bootcamps",
+      "description": "List active intensive weekend bootcamps at WeLearn Academy."
+    },
+    {
+      "name": "get_academy_info",
+      "description": "Get verified institution details including mission, vision, campus address, affiliation code, and contact details."
+    }
+  ],
+  "documentation": "https://welearnacademy.in/llms.txt",
+  "contact": {
+    "email": "welearnacademyofficial@gmail.com",
+    "url": "https://welearnacademy.in/contact.html"
+  }
+}

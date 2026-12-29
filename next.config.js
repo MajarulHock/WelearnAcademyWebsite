@@ -37,6 +37,24 @@ const nextConfig = {
           { key: 'Cache-Control', value: 'public, max-age=3600, must-revalidate' },
         ],
       },
+      {
+        source: '/',
+        headers: [
+          {
+            key: 'Link',
+            value: '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"',
+          },
+          { key: 'Content-Signal', value: 'search=yes, ai-input=yes, ai-train=no' },
+          { key: 'Vary', value: 'Accept' },
+        ],
+      },
+      {
+        source: '/.well-known/mcp/server-card.json',
+        headers: [
+          { key: 'Content-Type', value: 'application/json; charset=utf-8' },
+          { key: 'Access-Control-Allow-Origin', value: '*' },
+        ],
+      },
     ];
   },
   // Explicitly map @/* -> ./src/* for Webpack (and keep Turbopack happy)
