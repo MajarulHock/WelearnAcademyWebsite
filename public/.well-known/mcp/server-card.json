@@ -2,7 +2,7 @@
   "name": "welearn-academy-mcp",
   "version": "1.0.0",
   "description": "Read-only MCP server for WeLearn Academy programs, bootcamps, and institution information.",
-  "endpoint": "https://welearnacademy.in/api/mcp",
+  "endpoint": "https://welearnacademy.net/api/mcp",
   "transport": "streamable-http",
   "serverInfo": {
     "name": "welearn-academy-mcp",
@@ -28,9 +28,9 @@
       "description": "Get verified institution details including mission, vision, campus address, affiliation code, and contact details."
     }
   ],
-  "documentation": "https://welearnacademy.in/llms.txt",
+  "documentation": "https://welearnacademy.net/llms.txt",
   "contact": {
     "email": "welearnacademyofficial@gmail.com",
-    "url": "https://welearnacademy.in/contact.html"
+    "url": "https://welearnacademy.net/contact.html"
   }
 }
