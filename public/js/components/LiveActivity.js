@@ -3,7 +3,7 @@
  * Dynamically controlled from Backend -> Live Activity Cards (/admin/live-activity)
  * via /data/liveActivity.json.
  */
-import { DataService } from '../services/dataService.js';
+import { DataService } from '../services/dataService.js?v=20261229c';
 
 function getCurrentPageKey() {
   const clean = (window.location.pathname || '/').toLowerCase();

@@ -7,7 +7,7 @@ import { Navbar } from './components/Navbar.js?v=20261229b';
 import { ApplyModal } from './components/modals/ApplyModal.js';
 import { DemoModal } from './components/modals/DemoModal.js';
 import { AdminModal } from './components/modals/AdminModal.js?v=20261229b';
-import { ContactPageSection } from './sections/ContactPageSection.js';
+import { ContactPageSection } from './sections/ContactPageSection.js?v=20261229c';
 import { initParticleCanvas } from './utils/particleCanvas.js';
 import { initScrollProgressAndBackToTop } from './utils/scrollProgress.js?v=20261229b';
 import { refreshIcons } from './utils/icons.js';

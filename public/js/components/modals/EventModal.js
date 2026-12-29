@@ -1,7 +1,7 @@
 /**
  * Academic Event & Hackathon Reservation Modal Component
  */
-import { DataService } from '../../services/dataService.js';
+import { DataService } from '../../services/dataService.js?v=20261229c';
 import { Toast } from '../Toast.js';
 import { fireConfetti } from '../../utils/confetti.js';
 
@@ -38,7 +38,7 @@ export class EventModal {
         fireConfetti();
         form.reset();
       } catch (err) {
-        Toast.show("Registration Failed", "Please contact event organizers directly.", "⚠️");
+        Toast.show("Registration Failed", err?.message || "Please contact event organizers directly.", "⚠️", 5500);
       }
     });
   }

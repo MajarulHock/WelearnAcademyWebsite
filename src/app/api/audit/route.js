@@ -4,6 +4,8 @@ import { initDatabase } from '@/lib/dbInit';
 import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS, hasPermission } from '@/lib/rbac';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req) {
   const { user, errorResponse } = await requireAuth(req, PERMISSIONS.DASHBOARD_VIEW);
   if (errorResponse) return errorResponse;

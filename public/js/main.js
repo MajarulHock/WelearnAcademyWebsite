@@ -2,7 +2,7 @@
  * WeLearn Academy - Main Application Orchestrator (ES Module)
  * Connects all modular components, sections, utilities, and data services.
  */
-import { DataService } from './services/dataService.js';
+import { DataService } from './services/dataService.js?v=20261229c';
 import { Toast } from './components/Toast.js';
 import { LiveActivity } from './components/LiveActivity.js';
 import { Navbar } from './components/Navbar.js?v=20261229b';
@@ -10,7 +10,7 @@ import { CourseModal } from './components/modals/CourseModal.js';
 import { ApplyModal } from './components/modals/ApplyModal.js';
 import { DemoModal } from './components/modals/DemoModal.js';
 import { AdminModal } from './components/modals/AdminModal.js?v=20261229b';
-import { EventModal } from './components/modals/EventModal.js';
+import { EventModal } from './components/modals/EventModal.js?v=20261229c';
 import { BlogModal } from './components/modals/BlogModal.js';
 
 import { HeroSection } from './sections/HeroSection.js';

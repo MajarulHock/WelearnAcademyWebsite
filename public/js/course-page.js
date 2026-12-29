@@ -2,7 +2,7 @@
  * WeLearn Academy - Course Detail Page Controller
  * Dynamically loads course data from JSON and hydrates the CourseDetailComponent
  */
-import { DataService } from './services/dataService.js';
+import { DataService } from './services/dataService.js?v=20261229c';
 import { CourseDetailComponent } from './components/CourseDetailComponent.js';
 import { Toast } from './components/Toast.js';
 import { Navbar } from './components/Navbar.js?v=20261229b';

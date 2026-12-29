@@ -2,7 +2,7 @@
  * Free 1:1 Lab Demo Booking Modal Component
  * Self-hydrating so it works identically on Home, Courses, Course Detail, and Contact pages.
  */
-import { DataService } from '../../services/dataService.js';
+import { DataService } from '../../services/dataService.js?v=20261229c';
 import { Toast } from '../Toast.js';
 import { fireConfetti } from '../../utils/confetti.js';
 import { refreshIcons } from '../../utils/icons.js';

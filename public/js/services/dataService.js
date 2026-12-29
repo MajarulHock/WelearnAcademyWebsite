@@ -51,7 +51,7 @@ export class DataService {
     let result = [];
     let isApiSuccess = false;
     try {
-      const res = await fetch('/api/courses');
+      const res = await fetch(`/api/courses?v=${Date.now()}`, { cache: 'no-store' });
       if (res.ok) {
         const json = await res.json();
         if (json.success && Array.isArray(json.data)) {
@@ -106,8 +106,8 @@ export class DataService {
    */
   static async getAllDetailedCourses(filter = {}) {
     const [apiRes, jsonRes] = await Promise.allSettled([
-      fetch('/api/courses').then(r => (r.ok ? r.json() : null)),
-      fetch('/data/courses.json').then(r => (r.ok ? r.json() : null)),
+      fetch(`/api/courses?v=${Date.now()}`, { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)),
+      fetch(`/data/courses.json?v=${Date.now()}`, { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)),
     ]);
 
     const dbRows =
@@ -375,7 +375,7 @@ export class DataService {
    */
   static async getBootcamps() {
     try {
-      const res = await fetch('/api/bootcamps');
+      const res = await fetch(`/api/bootcamps?v=${Date.now()}`, { cache: 'no-store' });
       if (res.ok) {
         const json = await res.json();
         if (json.success && Array.isArray(json.data) && json.data.length > 0) {
@@ -469,110 +469,143 @@ export class DataService {
    * Submit Online Admission Application
    */
   static async submitAdmission(formData) {
+    const res = await fetch('/api/students', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData)
+    });
+    let json = {};
     try {
-      const res = await fetch('/api/students', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData)
-      });
-      if (res.ok) {
-        const json = await res.json();
-        if (json.success) {
-          return {
-            success: true,
-            registrationId: json.registrationId || ('WL-' + Math.floor(100000 + Math.random() * 900000)),
-            timestamp: new Date().toISOString(),
-            data: formData
-          };
-        }
-      }
-    } catch (e) {
-      console.warn('API submission failed, falling back to local confirmation', e);
+      json = await res.json();
+    } catch {
+      json = {};
     }
-
-    const regId = 'WL-' + Math.floor(100000 + Math.random() * 900000);
-    return Promise.resolve({
+    if (!res.ok || !json.success) {
+      throw new Error(json.error || `Unable to submit admission (${res.status}).`);
+    }
+    return {
       success: true,
-      registrationId: regId,
+      registrationId: json.registrationId || `WL-${100000 + (json.insertedId || 0)}`,
       timestamp: new Date().toISOString(),
       data: formData
-    });
+    };
   }
 
   /**
    * Submit Free Demo Class Request
    */
   static async submitDemoRequest(formData) {
+    const res = await fetch('/api/students', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        ...formData,
+        status: 'Demo Request'
+      })
+    });
+    let json = {};
     try {
-      await fetch('/api/students', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          status: 'Demo Request'
-        })
-      });
-    } catch (e) {
-      // fallback
+      json = await res.json();
+    } catch {
+      json = {};
     }
-
-    const slotId = 'DEMO-' + Math.floor(1000 + Math.random() * 9000);
-    return Promise.resolve({
+    if (!res.ok || !json.success) {
+      throw new Error(json.error || `Unable to book demo request (${res.status}).`);
+    }
+    return {
       success: true,
-      slotId,
+      slotId: json.registrationId || `DEMO-${1000 + (json.insertedId || 0)}`,
       timestamp: new Date().toISOString(),
       data: formData
-    });
+    };
   }
 
   /**
    * Submit General Contact / Counseling Form
    */
   static async submitContactInquiry(formData) {
+    const res = await fetch('/api/students', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        ...formData,
+        course_enrolled: formData.course_enrolled || formData.courseTitle || formData.programInterest || 'Career Counseling',
+        status: 'Inquiry'
+      })
+    });
+    let json = {};
     try {
-      await fetch('/api/students', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          status: 'Inquiry'
-        })
-      });
-    } catch (e) {
-      // fallback
+      json = await res.json();
+    } catch {
+      json = {};
     }
-
-    return Promise.resolve({
+    if (!res.ok || !json.success) {
+      throw new Error(json.error || `Unable to submit inquiry (${res.status}).`);
+    }
+    return {
       success: true,
-      inquiryId: 'INQ-' + Math.floor(10000 + Math.random() * 90000),
+      inquiryId: json.registrationId || `INQ-${10000 + (json.insertedId || 0)}`,
       timestamp: new Date().toISOString(),
       data: formData
-    });
+    };
   }
 
   /**
-   * Authenticate Admin User
+   * Authenticate Admin User via real backend API
    */
-  static async authenticateAdmin(branchCode, password) {
-    const isValid = branchCode === 'EMAX/EK91131' || branchCode.toUpperCase().includes('EMAX');
-    return Promise.resolve({
-      success: isValid,
-      branchCode,
-      role: isValid ? 'branch_admin' : 'guest_preview'
+  static async authenticateAdmin(username, password) {
+    const res = await fetch('/api/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ username, password })
     });
+    let json = {};
+    try {
+      json = await res.json();
+    } catch {
+      json = {};
+    }
+    if (!res.ok || !json.success) {
+      return {
+        success: false,
+        error: json.error || 'Invalid username or password.'
+      };
+    }
+    return {
+      success: true,
+      user: json.user,
+      role: json.user?.role
+    };
   }
 
   /**
-   * Register for Academic Event / Hackathon
+   * Register for Academic Event / Hackathon (persists to students table)
    */
   static async registerEvent(eventId, formData) {
-    const ticketCode = 'TICKET-' + Math.floor(1000 + Math.random() * 9000);
-    return Promise.resolve({
+    const res = await fetch('/api/students', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        ...formData,
+        course_enrolled: eventId || 'Tech Event Registration',
+        status: 'Event Registration'
+      })
+    });
+    let json = {};
+    try {
+      json = await res.json();
+    } catch {
+      json = {};
+    }
+    if (!res.ok || !json.success) {
+      throw new Error(json.error || `Unable to reserve seat (${res.status}).`);
+    }
+    return {
       success: true,
-      ticketCode,
+      ticketCode: json.registrationId || `TICKET-${1000 + (json.insertedId || 0)}`,
       eventId,
       data: formData
-    });
+    };
   }
 }
 

@@ -4,7 +4,7 @@
  * Features auto-sliding horizontal loop across all 13 courses, pause on hover,
  * manual prev/next navigation, touch swipe, and direct routing to course pages.
  */
-import { DataService } from '../services/dataService.js';
+import { DataService } from '../services/dataService.js?v=20261229c';
 import { refreshIcons } from '../utils/icons.js';
 
 export const CareerPathwaysCarousel = {

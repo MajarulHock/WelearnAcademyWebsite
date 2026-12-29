@@ -1,7 +1,7 @@
 /**
  * Blogs Section Controller
  */
-import { DataService } from '../services/dataService.js';
+import { DataService } from '../services/dataService.js?v=20261229c';
 
 export class BlogsSection {
   static async render(filter = 'All') {

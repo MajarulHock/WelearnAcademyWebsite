@@ -6,6 +6,8 @@ import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS, ROLES, isValidRole, normalizeRole, getRoleMeta } from '@/lib/rbac';
 import { logAudit } from '@/lib/audit';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req) {
   const { errorResponse } = await requireAuth(req, PERMISSIONS.USERS_MANAGE);
   if (errorResponse) return errorResponse;

@@ -1,7 +1,7 @@
 /**
  * Blog Reader Modal Component
  */
-import { DataService } from '../../services/dataService.js';
+import { DataService } from '../../services/dataService.js?v=20261229c';
 
 export class BlogModal {
   static init() {

@@ -5,13 +5,15 @@ import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS } from '@/lib/rbac';
 import { logAudit } from '@/lib/audit';
 
+export const dynamic = 'force-dynamic';
+
 export async function POST(req) {
   const { user, errorResponse } = await requireAuth(req, PERMISSIONS.DATABASE_MANAGE);
   if (errorResponse) return errorResponse;
 
   try {
     const db = await createConnection();
-    const result = await initDatabase();
+    const result = await initDatabase({ force: true });
 
     await logAudit(db, {
       user,

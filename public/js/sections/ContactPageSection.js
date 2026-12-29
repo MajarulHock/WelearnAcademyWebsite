@@ -1,7 +1,7 @@
 /**
  * Contact Page & Admissions Helpdesk Controller
  */
-import { DataService } from '../services/dataService.js';
+import { DataService } from '../services/dataService.js?v=20261229c';
 import { Toast } from '../components/Toast.js';
 import { fireConfetti } from '../utils/confetti.js';
 
@@ -25,7 +25,7 @@ export class ContactPageSection {
         fireConfetti();
         form.reset();
       } catch (err) {
-        Toast.show("Inquiry Error", "Please call our hotline at +91 6291124527.", "⚠️");
+        Toast.show("Inquiry Error", err?.message || "Please call our hotline at +91 6291124527.", "⚠️", 5500);
       }
     });
 

@@ -2,7 +2,7 @@
  * WeLearn Academy - Courses Catalog Page Controller
  * Manages category filtering, live searching, and rendering course cards
  */
-import { DataService } from './services/dataService.js';
+import { DataService } from './services/dataService.js?v=20261229c';
 import { CourseCard } from './components/CourseCard.js';
 import { Toast } from './components/Toast.js';
 import { Navbar } from './components/Navbar.js?v=20261229b';

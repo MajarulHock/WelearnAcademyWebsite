@@ -1,7 +1,7 @@
 /**
  * Gallery Section Controller - Campus Life & Lab Showcase
  */
-import { DataService } from '../services/dataService.js';
+import { DataService } from '../services/dataService.js?v=20261229c';
 
 export class GallerySection {
   static async render(filter = 'All') {

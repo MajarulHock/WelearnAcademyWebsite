@@ -6,6 +6,8 @@ import { PERMISSIONS, hasPermission } from '@/lib/rbac';
 import { logAudit } from '@/lib/audit';
 import { checkRateLimit } from '@/lib/rateLimit';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req) {
   const { errorResponse } = await requireAuth(req, PERMISSIONS.STUDENTS_VIEW);
   if (errorResponse) return errorResponse;
@@ -56,7 +58,7 @@ export async function POST(req) {
     const name = (body.name || body.fullName || body.full_name || '').trim();
     const email = (body.email || '').trim();
     const phone = (body.phone || body.whatsapp || '').trim();
-    const course_enrolled = (body.course_enrolled || body.courseTitle || body.course || 'Career Counseling').trim();
+    const course_enrolled = (body.course_enrolled || body.courseTitle || body.programInterest || body.course || 'Career Counseling').trim();
     const progress_percentage = body.progress_percentage ? parseInt(body.progress_percentage, 10) : 0;
     const status = (body.status || 'Active').trim();
     const registration_date = body.registration_date || new Date().toISOString().split('T')[0];

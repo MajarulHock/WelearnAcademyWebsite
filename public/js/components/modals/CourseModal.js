@@ -2,7 +2,7 @@
  * Course Syllabus & Details Modal Component
  * Fully responsive, pinned header + smooth scrolling body + sticky action footer.
  */
-import { DataService } from '../../services/dataService.js';
+import { DataService } from '../../services/dataService.js?v=20261229c';
 
 function escapeHtml(str) {
   return String(str ?? '')

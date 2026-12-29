@@ -5,6 +5,8 @@ import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS, hasPermission } from '@/lib/rbac';
 import { logAudit } from '@/lib/audit';
 
+export const dynamic = 'force-dynamic';
+
 // PUBLIC GET: used by the public website catalog
 export async function GET(req) {
   try {

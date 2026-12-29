@@ -1,6 +1,13 @@
 import { createConnection } from './dbConnect.js';
 
-export async function initDatabase() {
+let __dbInitPromise = null;
+
+export async function initDatabase({ force = false } = {}) {
+  if (!force && __dbInitPromise) {
+    return __dbInitPromise;
+  }
+
+  const run = async () => {
   const db = await createConnection();
 
   // 1. Courses Table
@@ -221,29 +228,17 @@ export async function initDatabase() {
     }
   ];
 
-  // Seed / Sync official courses
+  // Seed official courses only when table is completely empty (never overwrite admin edits or re-add deleted courses)
   const [courseRows] = await db.query('SELECT COUNT(*) as count FROM courses');
-  if (courseRows[0].count === 0 || courseRows[0].count < officialCourses.length) {
+  if (courseRows[0].count === 0) {
     for (const c of officialCourses) {
-      const [existing] = await db.query('SELECT id FROM courses WHERE title = ?', [c.title]);
-      if (existing.length === 0) {
-        await db.query(`
-          INSERT INTO courses (title, category, duration, mode, price, rating, enrolled_count, description, topics, status, image_url, badge, badge_color, salary_range)
-          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-        `, [
-          c.title, c.category, c.duration, c.mode, c.price, c.rating, c.enrolled_count,
-          c.description, c.topics, c.status, c.image_url, c.badge, c.badge_color, c.salary_range
-        ]);
-      } else {
-        await db.query(`
-          UPDATE courses SET category = ?, duration = ?, mode = ?, price = ?, rating = ?, enrolled_count = ?, description = ?, topics = ?, status = ?, image_url = ?, badge = ?, badge_color = ?, salary_range = ?
-          WHERE id = ?
-        `, [
-          c.category, c.duration, c.mode, c.price, c.rating, c.enrolled_count,
-          c.description, c.topics, c.status, c.image_url, c.badge, c.badge_color, c.salary_range,
-          existing[0].id
-        ]);
-      }
+      await db.query(`
+        INSERT INTO courses (title, category, duration, mode, price, rating, enrolled_count, description, topics, status, image_url, badge, badge_color, salary_range)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `, [
+        c.title, c.category, c.duration, c.mode, c.price, c.rating, c.enrolled_count,
+        c.description, c.topics, c.status, c.image_url, c.badge, c.badge_color, c.salary_range
+      ]);
     }
   }
 
@@ -403,4 +398,19 @@ export async function initDatabase() {
   `);
 
   return { success: true, message: 'Database updated successfully with RBAC users, audit logs, and official 2026 WeLearn schema.' };
+  };
+
+  if (force) {
+    __dbInitPromise = run().catch((err) => {
+      __dbInitPromise = null;
+      throw err;
+    });
+    return __dbInitPromise;
+  }
+
+  __dbInitPromise = run().catch((err) => {
+    __dbInitPromise = null;
+    throw err;
+  });
+  return __dbInitPromise;
 }

@@ -5,6 +5,8 @@ import { requireAuth } from '@/lib/auth';
 import { PERMISSIONS } from '@/lib/rbac';
 import { logAudit } from '@/lib/audit';
 
+export const dynamic = 'force-dynamic';
+
 const ALLOWED_TABLES = new Set([
   'about_info',
   'admin_audit_logs',
